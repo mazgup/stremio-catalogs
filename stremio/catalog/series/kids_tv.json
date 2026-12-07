@@ -1,12 +1,31 @@
 {
   "metas": [
     {
+      "id": "tt0275137",
+      "type": "series",
+      "name": "Justice League",
+      "poster": "https://image.tmdb.org/t/p/w500/caIAQIoM9NLZofT8fz8t47W1gYe.jpg",
+      "releaseInfo": "2001",
+      "description": "Legendary DC heroes unite for thrilling, cosmic adventures every kid will love.",
+      "background": "https://image.tmdb.org/t/p/original/cR5vNlDF55vkgvj6y8aiMaiyD10.jpg",
+      "imdbRating": "8.5",
+      "rating": 8.5,
+      "ratings": {
+        "imdb": 8.5,
+        "trakt": 83,
+        "tomatoes": 95,
+        "popcorn": 95,
+        "tmdb": 82,
+        "mdblist": 88
+      }
+    },
+    {
       "id": "tt0417299",
       "type": "series",
       "name": "Avatar: The Last Airbender",
       "poster": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
       "releaseInfo": "2005",
-      "description": "Epic elemental action, deep humor, and heartfelt friendships keep kids captivated throughout.",
+      "description": "Packed with elemental martial arts, deep friendships, and an unforgettable magical journey.",
       "background": "https://image.tmdb.org/t/p/original/kU98MbVVgi72wzceyrEbClZmMFe.jpg",
       "imdbRating": "9.3",
       "rating": 9.3,
@@ -21,51 +40,12 @@
       }
     },
     {
-      "id": "tt0343314",
-      "type": "series",
-      "name": "Teen Titans",
-      "poster": "https://image.tmdb.org/t/p/w500/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
-      "releaseInfo": "2003",
-      "description": "Energetic superhero battles blend seamlessly with hilarious anime-inspired teen comedy.",
-      "background": "https://image.tmdb.org/t/p/original/ilKbbbCYjerHXQr6NRuKPu9DBsJ.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "metacriticuser": 8.6,
-        "trakt": 82,
-        "tomatoes": 92,
-        "popcorn": 91,
-        "tmdb": 83,
-        "mdblist": 85
-      }
-    },
-    {
-      "id": "tt0275137",
-      "type": "series",
-      "name": "Justice League",
-      "poster": "https://image.tmdb.org/t/p/w500/caIAQIoM9NLZofT8fz8t47W1gYe.jpg",
-      "releaseInfo": "2001",
-      "description": "Iconic DC superheroes unite for thrilling, grand-scale adventures against formidable villains.",
-      "background": "https://image.tmdb.org/t/p/original/cR5vNlDF55vkgvj6y8aiMaiyD10.jpg",
-      "imdbRating": "8.5",
-      "rating": 8.5,
-      "ratings": {
-        "imdb": 8.5,
-        "trakt": 83,
-        "tomatoes": 95,
-        "popcorn": 95,
-        "tmdb": 82,
-        "mdblist": 88
-      }
-    },
-    {
       "id": "tt1641384",
       "type": "series",
       "name": "Young Justice",
       "poster": "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
       "releaseInfo": "2010",
-      "description": "Dynamic teenage sidekicks secretly tackle dangerous covert superhero missions together.",
+      "description": "Teenage superheroes tackle covert missions with high-stakes action and team dynamics.",
       "background": "https://image.tmdb.org/t/p/original/pOKcw45cAMPu8DN7E3bN5FEvxM3.jpg",
       "imdbRating": "8.6",
       "rating": 8.6,
@@ -79,109 +59,12 @@
       }
     },
     {
-      "id": "tt0115378",
-      "type": "series",
-      "name": "Superman: The Animated Series",
-      "poster": "https://image.tmdb.org/t/p/w500/p7FauEh0yeZtIPWnD3pBvG6j8sd.jpg",
-      "releaseInfo": "1996",
-      "description": "Heroic saves and exciting battles showcase the incredible power of the Man of Steel.",
-      "background": "https://image.tmdb.org/t/p/original/yDsLb8WRHplh7X5EpHDFHl7TP8T.jpg",
-      "imdbRating": "8.1",
-      "rating": 8.1,
-      "ratings": {
-        "imdb": 8.1,
-        "trakt": 77,
-        "popcorn": 93,
-        "tmdb": 77,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt0147746",
-      "type": "series",
-      "name": "Batman Beyond",
-      "poster": "https://image.tmdb.org/t/p/w500/qAcF9tpWip7BGNad0NtUdt2ZWAz.jpg",
-      "releaseInfo": "1999",
-      "description": "Futuristic gadgetry, slick action, and a cool high-tech suit redefine Gotham's protector.",
-      "background": "https://image.tmdb.org/t/p/original/A8We2BSM6hJ1VWzncssnU2fFsft.jpg",
-      "imdbRating": "8.1",
-      "rating": 8.1,
-      "ratings": {
-        "imdb": 8.1,
-        "metacriticuser": 8.7,
-        "trakt": 80,
-        "tomatoes": 100,
-        "popcorn": 94,
-        "tmdb": 81,
-        "mdblist": 87
-      }
-    },
-    {
-      "id": "tt0247827",
-      "type": "series",
-      "name": "X-Men: Evolution",
-      "poster": "https://image.tmdb.org/t/p/w500/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg",
-      "releaseInfo": "2000",
-      "description": "Mutant teenagers balance high school drama with awesome superpower combat.",
-      "background": "https://image.tmdb.org/t/p/original/ypjekzMRMvdrx4PRA7v1DNyCmTR.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "metacriticuser": 8.0,
-        "trakt": 78,
-        "popcorn": 92,
-        "tmdb": 80,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt1626038",
-      "type": "series",
-      "name": "Avengers: Earth's Mightiest Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/r1JDhMrqCOZKh7lc0vQlRYQ46cE.jpg",
-      "releaseInfo": "2010",
-      "description": "Marvel's premier superhero team battles galactic threats with relentless heroic momentum.",
-      "background": "https://image.tmdb.org/t/p/original/vgPDKfOerEyF260CvozVEWj9T8n.jpg",
-      "imdbRating": "8.3",
-      "rating": 8.3,
-      "ratings": {
-        "imdb": 8.3,
-        "metacriticuser": 8.3,
-        "trakt": 79,
-        "tomatoes": 100,
-        "popcorn": 97,
-        "tmdb": 82,
-        "mdblist": 88
-      }
-    },
-    {
-      "id": "tt0772145",
-      "type": "series",
-      "name": "Wolverine and the X-Men",
-      "poster": "https://image.tmdb.org/t/p/w500/oSeJ2nESB77iC6SLo4qcqoadjdt.jpg",
-      "releaseInfo": "2009",
-      "description": "Wolverine leads a splintered mutant team through gripping, time-bending sci-fi conflicts.",
-      "background": "https://image.tmdb.org/t/p/original/ix5tWGa7m7qGmXOmEBJgqv91T6F.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "metacriticuser": 8.2,
-        "trakt": 75,
-        "tomatoes": 67,
-        "popcorn": 90,
-        "tmdb": 76,
-        "mdblist": 77
-      }
-    },
-    {
       "id": "tt0458290",
       "type": "series",
       "name": "Star Wars: The Clone Wars",
       "poster": "https://image.tmdb.org/t/p/w500/e1nWfnnCVqxS2LeTO3dwGyAsG2V.jpg",
       "releaseInfo": "2008",
-      "description": "Spectacular lightsaber duels and galactic starfighter battles thrill sci-fi loving kids.",
+      "description": "Jedi knights and clone troopers clash across the galaxy in epic sci-fi conflicts.",
       "background": "https://image.tmdb.org/t/p/original/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
       "imdbRating": "8.5",
       "rating": 8.5,
@@ -202,7 +85,7 @@
       "name": "Star Wars: Rebels",
       "poster": "https://image.tmdb.org/t/p/w500/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg",
       "releaseInfo": "2014",
-      "description": "A plucky rebel starship crew fights the evil Empire using bravery and Jedi skills.",
+      "description": "A ragtag crew fights the Empire with heart, humor, and thrilling Force powers.",
       "background": "https://image.tmdb.org/t/p/original/8BNjxMJMFp0BgqMh4PyuwZMXxh1.jpg",
       "imdbRating": "8.1",
       "rating": 8.1,
@@ -218,24 +101,22 @@
       }
     },
     {
-      "id": "tt12708542",
+      "id": "tt5531466",
       "type": "series",
-      "name": "Star Wars: The Bad Batch",
-      "poster": "https://image.tmdb.org/t/p/w500/5mHus672nuinyaE0FtqvD0AddcY.jpg",
-      "releaseInfo": "2021",
-      "description": "Elite clone troopers embark on daring mercenary missions across an evolving galaxy.",
-      "background": "https://image.tmdb.org/t/p/original/sjxtIUCWR74yPPcZFfTsToepfWm.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
+      "name": "DuckTales",
+      "poster": "https://image.tmdb.org/t/p/w500/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg",
+      "releaseInfo": "2017",
+      "description": "Thrilling globe-trotting treasure hunts fueled by sharp comedy and family mystery.",
+      "background": "https://image.tmdb.org/t/p/original/tco0lyOHy3bjy2hyishbuCk0Yvg.jpg",
+      "imdbRating": "8.3",
+      "rating": 8.3,
       "ratings": {
-        "imdb": 7.8,
-        "metacritic": 68,
-        "metacriticuser": 7.2,
-        "trakt": 77,
-        "tomatoes": 88,
-        "popcorn": 84,
-        "tmdb": 81,
-        "mdblist": 79
+        "imdb": 8.3,
+        "metacriticuser": 7.5,
+        "trakt": 81,
+        "popcorn": 92,
+        "tmdb": 78,
+        "mdblist": 83
       }
     },
     {
@@ -244,7 +125,7 @@
       "name": "Gravity Falls",
       "poster": "https://image.tmdb.org/t/p/w500/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
       "releaseInfo": "2012",
-      "description": "Clever humor, spooky supernatural mysteries, and twin antics deliver irresistible family fun.",
+      "description": "Twin siblings uncover hilarious supernatural mysteries in a delightfully strange small town.",
       "background": "https://image.tmdb.org/t/p/original/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
       "imdbRating": "8.9",
       "rating": 8.9,
@@ -264,7 +145,7 @@
       "name": "Amphibia",
       "poster": "https://image.tmdb.org/t/p/w500/bFCgv9iWZECWSDxNQYc9soqvwjx.jpg",
       "releaseInfo": "2019",
-      "description": "Hilarious froggy adventures and heartfelt journeys test a spirited girl's courage.",
+      "description": "A hilarious and adventurous romp through a magical world filled with talking frogs.",
       "background": "https://image.tmdb.org/t/p/original/jSTglzkXYPMOI6sNdXGqGM02AP2.jpg",
       "imdbRating": "8.3",
       "rating": 8.3,
@@ -277,22 +158,118 @@
       }
     },
     {
-      "id": "tt5531466",
+      "id": "tt0115378",
       "type": "series",
-      "name": "DuckTales",
-      "poster": "https://image.tmdb.org/t/p/w500/3klapeIKLp9IBy4uHo7szTeMTdQ.jpg",
-      "releaseInfo": "2017",
-      "description": "Treasure-hunting duck adventures packed with witty jokes and globetrotting excitement.",
-      "background": "https://image.tmdb.org/t/p/original/tco0lyOHy3bjy2hyishbuCk0Yvg.jpg",
+      "name": "Superman: The Animated Series",
+      "poster": "https://image.tmdb.org/t/p/w500/p7FauEh0yeZtIPWnD3pBvG6j8sd.jpg",
+      "releaseInfo": "1996",
+      "description": "The iconic Man of Steel protects Metropolis from powerful sci-fi supervillains.",
+      "background": "https://image.tmdb.org/t/p/original/yDsLb8WRHplh7X5EpHDFHl7TP8T.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "trakt": 77,
+        "popcorn": 93,
+        "tmdb": 77,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt0147746",
+      "type": "series",
+      "name": "Batman Beyond",
+      "poster": "https://image.tmdb.org/t/p/w500/qAcF9tpWip7BGNad0NtUdt2ZWAz.jpg",
+      "releaseInfo": "1999",
+      "description": "A high-tech teenage Batman patrols futuristic Gotham with sleek gadgets and armor.",
+      "background": "https://image.tmdb.org/t/p/original/A8We2BSM6hJ1VWzncssnU2fFsft.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "metacriticuser": 8.7,
+        "trakt": 80,
+        "tomatoes": 100,
+        "popcorn": 94,
+        "tmdb": 81,
+        "mdblist": 87
+      }
+    },
+    {
+      "id": "tt1626038",
+      "type": "series",
+      "name": "Avengers: Earth's Mightiest Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/r1JDhMrqCOZKh7lc0vQlRYQ46cE.jpg",
+      "releaseInfo": "2010",
+      "description": "Classic comic storylines come alive with Earth's greatest heroes battling ultimate threats.",
+      "background": "https://image.tmdb.org/t/p/original/vgPDKfOerEyF260CvozVEWj9T8n.jpg",
       "imdbRating": "8.3",
       "rating": 8.3,
       "ratings": {
         "imdb": 8.3,
-        "metacriticuser": 7.5,
-        "trakt": 81,
-        "popcorn": 92,
-        "tmdb": 79,
-        "mdblist": 83
+        "metacriticuser": 8.3,
+        "trakt": 79,
+        "tomatoes": 100,
+        "popcorn": 97,
+        "tmdb": 82,
+        "mdblist": 88
+      }
+    },
+    {
+      "id": "tt0772145",
+      "type": "series",
+      "name": "Wolverine and the X-Men",
+      "poster": "https://image.tmdb.org/t/p/w500/oSeJ2nESB77iC6SLo4qcqoadjdt.jpg",
+      "releaseInfo": "2009",
+      "description": "Wolverine steps up to lead the mutants against a dark, dystopian future.",
+      "background": "https://image.tmdb.org/t/p/original/ix5tWGa7m7qGmXOmEBJgqv91T6F.jpg",
+      "imdbRating": "8.0",
+      "rating": 8.0,
+      "ratings": {
+        "imdb": 8.0,
+        "metacriticuser": 8.2,
+        "trakt": 75,
+        "tomatoes": 67,
+        "popcorn": 90,
+        "tmdb": 76,
+        "mdblist": 77
+      }
+    },
+    {
+      "id": "tt0837143",
+      "type": "series",
+      "name": "Iron Man: Armored Adventures",
+      "poster": "https://image.tmdb.org/t/p/w500/kIJGgBwh37V2nfgnJFaN7zDIjdv.jpg",
+      "releaseInfo": "2009",
+      "description": "Teen Tony Stark invents awesome high-tech suits to battle high-school-era threats.",
+      "background": "https://image.tmdb.org/t/p/original/geoJ7FkV4NXAhZ7pYNCOWGYEBLV.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "trakt": 70,
+        "tomatoes": 60,
+        "popcorn": 66,
+        "tmdb": 73,
+        "mdblist": 64
+      }
+    },
+    {
+      "id": "tt5515212",
+      "type": "series",
+      "name": "Big Hero 6",
+      "poster": "https://image.tmdb.org/t/p/w500/ldG4xXImCPyv5U5gbRmlB8On842.jpg",
+      "releaseInfo": "2017",
+      "description": "Genius science heroes and cuddly Baymax protect San Fransokyo from tech villains.",
+      "background": "https://image.tmdb.org/t/p/original/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "trakt": 71,
+        "popcorn": 69,
+        "tmdb": 75,
+        "mdblist": 61
       }
     },
     {
@@ -301,7 +278,7 @@
       "name": "Phineas and Ferb",
       "poster": "https://image.tmdb.org/t/p/w500/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
       "releaseInfo": "2007",
-      "description": "Wild summer inventions, catchy songs, and secret platypus spy missions bring nonstop laughs.",
+      "description": "Endless summer inventions, witty songs, and secret-agent platypus antics bring huge laughs.",
       "background": "https://image.tmdb.org/t/p/original/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
       "imdbRating": "8.1",
       "rating": 8.1,
@@ -315,208 +292,12 @@
       }
     },
     {
-      "id": "tt7165904",
-      "type": "series",
-      "name": "Big City Greens",
-      "poster": "https://image.tmdb.org/t/p/w500/buRk2Vrz8UhF5nZUOADSRZLEU1f.jpg",
-      "releaseInfo": "2018",
-      "description": "Country country-bumpkin misadventures in a wacky metropolis create laugh-out-loud comedy.",
-      "background": "https://image.tmdb.org/t/p/original/vVGmv5mle6lCrgnx8lNv5Q1vZPw.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "trakt": 72,
-        "popcorn": 67,
-        "tmdb": 76,
-        "mdblist": 64
-      }
-    },
-    {
-      "id": "tt13622982",
-      "type": "series",
-      "name": "Star Wars: Visions",
-      "poster": "https://image.tmdb.org/t/p/w500/lG9ltUP4FwvsQBcwOJYceDbP48E.jpg",
-      "releaseInfo": "2021",
-      "description": "Visually stunning anime tales showcase thrilling, inventive perspectives on galactic battles.",
-      "background": "https://image.tmdb.org/t/p/original/m2QTmJhe36uKrkQjC1MsNV7Dcqp.jpg",
-      "imdbRating": "7.0",
-      "rating": 7.0,
-      "ratings": {
-        "imdb": 7.0,
-        "metacritic": 80,
-        "metacriticuser": 6.6,
-        "trakt": 69,
-        "tomatoes": 98,
-        "popcorn": 60,
-        "tmdb": 71,
-        "myanimelist": 7.0,
-        "mdblist": 74
-      }
-    },
-    {
-      "id": "tt20723374",
-      "type": "series",
-      "name": "Tales of the Jedi",
-      "poster": "https://image.tmdb.org/t/p/w500/k3nWQb0E8mLSR8acSkJP78VRVMv.jpg",
-      "releaseInfo": "2022",
-      "description": "Short, gripping animated Jedi stories provide rich lore and spectacular force action.",
-      "background": "https://image.tmdb.org/t/p/original/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
-      "imdbRating": "8.1",
-      "rating": 8.1,
-      "ratings": {
-        "imdb": 8.1,
-        "metacritic": 78,
-        "metacriticuser": 7.6,
-        "trakt": 78,
-        "tomatoes": 100,
-        "popcorn": 92,
-        "tmdb": 79,
-        "letterboxd": 7.8,
-        "mdblist": 84
-      }
-    },
-    {
-      "id": "tt0398417",
-      "type": "series",
-      "name": "The Batman",
-      "poster": "https://image.tmdb.org/t/p/w500/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
-      "releaseInfo": "2004",
-      "description": "A sleek, youthful Dark Knight uses awesome martial arts against reinvented rogues.",
-      "background": "https://image.tmdb.org/t/p/original/k5r2N22yTSIlLZBraf9792MK1gN.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
-      "ratings": {
-        "imdb": 7.4,
-        "metacriticuser": 8.1,
-        "trakt": 76,
-        "popcorn": 92,
-        "tmdb": 80,
-        "mdblist": 80
-      }
-    },
-    {
-      "id": "tt1213218",
-      "type": "series",
-      "name": "Batman: The Brave and the Bold",
-      "poster": "https://image.tmdb.org/t/p/w500/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
-      "releaseInfo": "2008",
-      "description": "Lighthearted, comic-book-style team-ups deliver campy fun and vibrant hero showdowns.",
-      "background": "https://image.tmdb.org/t/p/original/gPJZKiqBU5OVPhalvNDkU6NF8jQ.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
-      "ratings": {
-        "imdb": 7.4,
-        "metacriticuser": 7.5,
-        "trakt": 74,
-        "tomatoes": 96,
-        "popcorn": 90,
-        "tmdb": 76,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt1724587",
-      "type": "series",
-      "name": "Green Lantern: The Animated Series",
-      "poster": "https://image.tmdb.org/t/p/w500/xNrJgBSjVLFaQcxkFbkWtjIuq01.jpg",
-      "releaseInfo": "2011",
-      "description": "Cosmic energy constructs and thrilling outer-space dogfights illuminate deep space justice.",
-      "background": "https://image.tmdb.org/t/p/original/wajrzbvqaKbAnK4MXbPh3FsrbY5.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "trakt": 77,
-        "tomatoes": 100,
-        "popcorn": 96,
-        "tmdb": 79,
-        "mdblist": 86
-      }
-    },
-    {
-      "id": "tt0837143",
-      "type": "series",
-      "name": "Iron Man: Armored Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/kIJGgBwh37V2nfgnJFaN7zDIjdv.jpg",
-      "releaseInfo": "2009",
-      "description": "High-tech armored suit battles and clever gadgetry make teen Tony Stark relatable.",
-      "background": "https://image.tmdb.org/t/p/original/geoJ7FkV4NXAhZ7pYNCOWGYEBLV.jpg",
-      "imdbRating": "6.5",
-      "rating": 6.5,
-      "ratings": {
-        "imdb": 6.5,
-        "trakt": 70,
-        "tomatoes": 60,
-        "popcorn": 66,
-        "tmdb": 73,
-        "mdblist": 64
-      }
-    },
-    {
-      "id": "tt1722512",
-      "type": "series",
-      "name": "Ultimate Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/jK3pc8XOQT8UgdvSjMFk8xLQOxE.jpg",
-      "releaseInfo": "2012",
-      "description": "Fourth-wall breaks, slapstick humor, and SHIELD training keep Spidey adventures lively.",
-      "background": "https://image.tmdb.org/t/p/original/gXeCzYmCRBlpbbhhKrYM1ZpIDAA.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "trakt": 74,
-        "popcorn": 71,
-        "tmdb": 76,
-        "mdblist": 73
-      }
-    },
-    {
-      "id": "tt14681924",
-      "type": "series",
-      "name": "My Adventures with Superman",
-      "poster": "https://image.tmdb.org/t/p/w500/eqCGgjQJRImIZp8dUOx1YUpx1dj.jpg",
-      "releaseInfo": "2023",
-      "description": "Charming anime aesthetics and heartwarming superhero rescues revitalize Clark Kent's beginnings.",
-      "background": "https://image.tmdb.org/t/p/original/oqjqeOsF2D0APsiHdoE2VI88fbd.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "metacritic": 80,
-        "metacriticuser": 6.0,
-        "trakt": 78,
-        "tomatoes": 100,
-        "popcorn": 80,
-        "tmdb": 81,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt2580046",
-      "type": "series",
-      "name": "Miraculous: Tales of Ladybug & Cat Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
-      "releaseInfo": "2015",
-      "description": "Secret identity romance and acrobat superhero fights through Paris charm young audiences.",
-      "background": "https://image.tmdb.org/t/p/original/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
-      "ratings": {
-        "imdb": 7.5,
-        "trakt": 77,
-        "popcorn": 82,
-        "tmdb": 81,
-        "mdblist": 78
-      }
-    },
-    {
       "id": "tt0760437",
       "type": "series",
       "name": "Ben 10",
       "poster": "https://image.tmdb.org/t/p/w500/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
       "releaseInfo": "2005",
-      "description": "Transforming into ten awesome alien heroes provides endless imaginative adventure.",
+      "description": "A magical alien watch gives a young boy ten incredible superhero transformations.",
       "background": "https://image.tmdb.org/t/p/original/eIRe2cNOhvwPPtGDjFVEXGaMkVg.jpg",
       "imdbRating": "7.6",
       "rating": 7.6,
@@ -535,7 +316,7 @@
       "name": "Ben 10: Alien Force",
       "poster": "https://image.tmdb.org/t/p/w500/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
       "releaseInfo": "2008",
-      "description": "Slightly older alien-fighting heroes unite to defend Earth with powerful new forms.",
+      "description": "A teenage Ben leads a cool alien-hunting crew to save Earth.",
       "background": "https://image.tmdb.org/t/p/original/dE28FZ6HKbsM8cJxlYk4WL0vuhU.jpg",
       "imdbRating": "7.6",
       "rating": 7.6,
@@ -554,7 +335,7 @@
       "name": "Generator Rex",
       "poster": "https://image.tmdb.org/t/p/w500/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
       "releaseInfo": "2010",
-      "description": "Nanite-powered mechanical transformations create jaw-dropping, high-octane battle scenes.",
+      "description": "A nanite-powered teenager transforms his body into high-tech machines to fight monsters.",
       "background": "https://image.tmdb.org/t/p/original/jXiKtz7PPWOI4zKl5CdtrKyLUh8.jpg",
       "imdbRating": "7.7",
       "rating": 7.7,
@@ -568,87 +349,12 @@
       }
     },
     {
-      "id": "tt0366005",
-      "type": "series",
-      "name": "Danny Phantom",
-      "poster": "https://image.tmdb.org/t/p/w500/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg",
-      "releaseInfo": "2004",
-      "description": "Ghostly superpowers and comical high-school problems create an addictive action mix.",
-      "background": "https://image.tmdb.org/t/p/original/lnHFty7PsAnizaNjb509Kps6qeP.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "metacriticuser": 8.2,
-        "trakt": 73,
-        "popcorn": 85,
-        "tmdb": 83,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt0235918",
-      "type": "series",
-      "name": "The Fairly OddParents",
-      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
-      "releaseInfo": "2001",
-      "description": "Wacky magical wishes and hilarious chaos make everyday kid problems hilarious.",
-      "background": "https://image.tmdb.org/t/p/original/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "trakt": 72,
-        "popcorn": 78,
-        "tmdb": 75,
-        "mdblist": 74
-      }
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
-      "releaseInfo": "1999",
-      "description": "Absurd undersea slapstick and lovable characters deliver universal family laughs.",
-      "background": "https://image.tmdb.org/t/p/original/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "imdbRating": "8.2",
-      "rating": 8.2,
-      "ratings": {
-        "imdb": 8.2,
-        "metacriticuser": 7.5,
-        "trakt": 76,
-        "popcorn": 78,
-        "tmdb": 77,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt10436284",
-      "type": "series",
-      "name": "Kamp Koral: SpongeBob's Under Years",
-      "poster": "https://image.tmdb.org/t/p/w500/7XkNkYXiqW8sS8SHzToVo5vmzbQ.jpg",
-      "releaseInfo": "2021",
-      "description": "Silly summer camp hijinks with younger versions of iconic Bikini Bottom friends.",
-      "background": "https://image.tmdb.org/t/p/original/1qCGrhbbBLZpPY1NhyDjGymwq0X.jpg",
-      "imdbRating": "3.7",
-      "rating": 3.7,
-      "ratings": {
-        "imdb": 3.7,
-        "metacriticuser": 3.1,
-        "trakt": 53,
-        "popcorn": 63,
-        "tmdb": 72,
-        "mdblist": 56
-      }
-    },
-    {
       "id": "tt1695360",
       "type": "series",
       "name": "The Legend of Korra",
       "poster": "https://image.tmdb.org/t/p/w500/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
       "releaseInfo": "2012",
-      "description": "Stunning animation and mature elemental action follow a headstrong new Avatar's journey.",
+      "description": "Avatar Korra masters the elements in a stunning, steampunk-inspired metropolis.",
       "background": "https://image.tmdb.org/t/p/original/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
       "imdbRating": "8.3",
       "rating": 8.3,
@@ -662,12 +368,70 @@
       }
     },
     {
+      "id": "tt7042146",
+      "type": "series",
+      "name": "Carmen Sandiego",
+      "poster": "https://image.tmdb.org/t/p/w500/jpis9X6awQ1X5MBm9eHRUc0N0pu.jpg",
+      "releaseInfo": "2019",
+      "description": "A master thief uses intellect and martial arts to foil international criminal syndicates.",
+      "background": "https://image.tmdb.org/t/p/original/rpouileCT7DFfMbJoWQfOST1O8U.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "metacriticuser": 8.4,
+        "trakt": 78,
+        "popcorn": 95,
+        "tmdb": 79,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt1734135",
+      "type": "series",
+      "name": "Trollhunters: Tales of Arcadia",
+      "poster": "https://image.tmdb.org/t/p/w500/9VZmMzINVdO3ZYGsKItU39pNO2l.jpg",
+      "releaseInfo": "2016",
+      "description": "An ordinary teenager finds an ancient amulet and defends a hidden underground realm.",
+      "background": "https://image.tmdb.org/t/p/original/oyi9AeavhrKTbISf4tZ83S7xp29.jpg",
+      "imdbRating": "8.4",
+      "rating": 8.4,
+      "ratings": {
+        "imdb": 8.4,
+        "metacritic": 69,
+        "trakt": 79,
+        "popcorn": 96,
+        "tmdb": 84,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt5580664",
+      "type": "series",
+      "name": "Voltron: Legendary Defender",
+      "poster": "https://image.tmdb.org/t/p/w500/yWAGNuPuUWJT9gIQmGdZiTGJWzh.jpg",
+      "releaseInfo": "2016",
+      "description": "Space paladins pilot robotic lions that combine to battle an evil galactic empire.",
+      "background": "https://image.tmdb.org/t/p/original/A7zBjRDFh1TXG3Buhi55mmS1qSr.jpg",
+      "imdbRating": "8.0",
+      "rating": 8.0,
+      "ratings": {
+        "imdb": 8.0,
+        "metacriticuser": 7.9,
+        "trakt": 76,
+        "tomatoes": 95,
+        "popcorn": 78,
+        "tmdb": 73,
+        "mdblist": 80
+      }
+    },
+    {
       "id": "tt7745956",
       "type": "series",
       "name": "She-Ra and the Princesses of Power",
       "poster": "https://image.tmdb.org/t/p/w500/y6YLtlnV5FGh3Mhs5SUc80IQSV5.jpg",
       "releaseInfo": "2018",
-      "description": "Magical sword transformations and strong friendships triumph over mechanical villainy.",
+      "description": "Magical princesses unite to save Etheria with friendship, swords, and radiant courage.",
       "background": "https://image.tmdb.org/t/p/original/uKG6BOipnZM9XRtrRzDjoq52jab.jpg",
       "imdbRating": "8.1",
       "rating": 8.1,
@@ -687,7 +451,7 @@
       "name": "Kipo and the Age of Wonderbeasts",
       "poster": "https://image.tmdb.org/t/p/w500/4yPluNRnnaO68VOhwDTA46wDXVN.jpg",
       "releaseInfo": "2020",
-      "description": "Vibrant post-apocalyptic musical adventures feature giant mutant animals and optimistic bravery.",
+      "description": "Vibrant post-apocalyptic exploration packed with mutant animals and catchy upbeat music.",
       "background": "https://image.tmdb.org/t/p/original/uaCBOSZnFSJtOLWSvxA2NVreGv1.jpg",
       "imdbRating": "8.3",
       "rating": 8.3,
@@ -702,96 +466,233 @@
       }
     },
     {
-      "id": "tt5580664",
+      "id": "tt5626028",
       "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://image.tmdb.org/t/p/w500/yWAGNuPuUWJT9gIQmGdZiTGJWzh.jpg",
+      "name": "My Hero Academia",
+      "poster": "https://image.tmdb.org/t/p/w500/phuYuzqWW9ru8EA3HVjE9W2Rr3M.jpg",
       "releaseInfo": "2016",
-      "description": "Five robotic lions combine into an epic giant warrior defending the universe.",
-      "background": "https://image.tmdb.org/t/p/original/A7zBjRDFh1TXG3Buhi55mmS1qSr.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
+      "description": "An underdog kid trains hard at a superhero academy to save everyone.",
+      "background": "https://image.tmdb.org/t/p/original/3ILMlmC30QUnYkY3XEBOyJ82Dqu.jpg",
+      "imdbRating": "8.2",
+      "rating": 8.2,
       "ratings": {
-        "imdb": 8.0,
-        "metacriticuser": 7.9,
-        "trakt": 76,
-        "tomatoes": 95,
-        "popcorn": 78,
-        "tmdb": 73,
-        "mdblist": 80
+        "imdb": 8.2,
+        "trakt": 81,
+        "tomatoes": 100,
+        "popcorn": 88,
+        "tmdb": 85,
+        "myanimelist": 7.8,
+        "mdblist": 85
       }
     },
     {
-      "id": "tt6385540",
+      "id": "tt12708542",
       "type": "series",
-      "name": "Hilda",
-      "poster": "https://image.tmdb.org/t/p/w500/giWufGBC7uxrmK9ZESdk9D1cyGm.jpg",
+      "name": "Star Wars: The Bad Batch",
+      "poster": "https://image.tmdb.org/t/p/w500/5mHus672nuinyaE0FtqvD0AddcY.jpg",
+      "releaseInfo": "2021",
+      "description": "Elite, genetically modified clones navigate dangerous mercenary missions across a changing galaxy.",
+      "background": "https://image.tmdb.org/t/p/original/sjxtIUCWR74yPPcZFfTsToepfWm.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacritic": 68,
+        "metacriticuser": 7.2,
+        "trakt": 77,
+        "tomatoes": 88,
+        "popcorn": 84,
+        "tmdb": 81,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt8336340",
+      "type": "series",
+      "name": "Star Wars Resistance",
+      "poster": "https://image.tmdb.org/t/p/w500/xul6SG8rar3wkHPY8YusUtxcdlZ.jpg",
       "releaseInfo": "2018",
-      "description": "Cozy, imaginative Scandinavian folklore adventures filled with gentle giants and woodland spirits.",
-      "background": "https://image.tmdb.org/t/p/original/x5YFTfPDug6eF76vVuDnbaoNVQK.jpg",
-      "imdbRating": "8.6",
-      "rating": 8.6,
+      "description": "Thrilling high-speed starship racing meets secret spying missions against the First Order.",
+      "background": "https://image.tmdb.org/t/p/original/Ad2y46YKP2u81bsR4axajbbJKwS.jpg",
+      "imdbRating": "5.3",
+      "rating": 5.3,
       "ratings": {
-        "imdb": 8.6,
-        "trakt": 83,
-        "popcorn": 92,
-        "tmdb": 83,
-        "mdblist": 86
+        "imdb": 5.3,
+        "metacritic": 71,
+        "metacriticuser": 4.9,
+        "trakt": 60,
+        "tomatoes": 93,
+        "popcorn": 45,
+        "tmdb": 61,
+        "mdblist": 63
       }
     },
     {
-      "id": "tt1734135",
+      "id": "tt2580046",
       "type": "series",
-      "name": "Trollhunters: Tales of Arcadia",
-      "poster": "https://image.tmdb.org/t/p/w500/9VZmMzINVdO3ZYGsKItU39pNO2l.jpg",
-      "releaseInfo": "2016",
-      "description": "Hidden underground troll civilizations and heroic armor transformations deliver blockbuster thrills.",
-      "background": "https://image.tmdb.org/t/p/original/oyi9AeavhrKTbISf4tZ83S7xp29.jpg",
-      "imdbRating": "8.4",
-      "rating": 8.4,
+      "name": "Miraculous: Tales of Ladybug & Cat Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
+      "releaseInfo": "2015",
+      "description": "Parisian teens balance high school crushes with superhero magic and secret identities.",
+      "background": "https://image.tmdb.org/t/p/original/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
       "ratings": {
-        "imdb": 8.4,
-        "metacritic": 69,
-        "trakt": 79,
-        "popcorn": 96,
-        "tmdb": 84,
-        "mdblist": 82
+        "imdb": 7.5,
+        "trakt": 77,
+        "popcorn": 82,
+        "tmdb": 81,
+        "mdblist": 78
       }
     },
     {
-      "id": "tt7736544",
+      "id": "tt0175058",
       "type": "series",
-      "name": "3Below: Tales of Arcadia",
-      "poster": "https://image.tmdb.org/t/p/w500/eWoplw8QJhSGDnhyYCrs9OugdTj.jpg",
-      "releaseInfo": "2018",
-      "description": "Alien royal siblings crash-land in suburban Earth, dodging interstellar bounty hunters.",
-      "background": "https://image.tmdb.org/t/p/original/smryg5G3vkCImoQsPYrBSByOkOt.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
+      "name": "The Powerpuff Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
+      "releaseInfo": "1998",
+      "description": "Three superpowered kindergarten sisters save Townsville from wacky villains before bedtime.",
+      "background": "https://image.tmdb.org/t/p/original/gnK2nptRXra4RnKgGqAWFSqP5aG.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
       "ratings": {
-        "imdb": 7.6,
-        "trakt": 73,
-        "popcorn": 78,
+        "imdb": 7.3,
+        "metacriticuser": 8.0,
+        "trakt": 74,
+        "popcorn": 83,
         "tmdb": 75,
+        "mdblist": 76
+      }
+    },
+    {
+      "id": "tt0366005",
+      "type": "series",
+      "name": "Danny Phantom",
+      "poster": "https://image.tmdb.org/t/p/w500/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg",
+      "releaseInfo": "2004",
+      "description": "A half-ghost teenager protects his hometown from spectral threats with awesome powers.",
+      "background": "https://image.tmdb.org/t/p/original/lnHFty7PsAnizaNjb509Kps6qeP.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacriticuser": 8.2,
+        "trakt": 73,
+        "popcorn": 85,
+        "tmdb": 83,
+        "mdblist": 78
+      }
+    },
+    {
+      "id": "tt0115157",
+      "type": "series",
+      "name": "Dexter's Laboratory",
+      "poster": "https://image.tmdb.org/t/p/w500/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
+      "releaseInfo": "1996",
+      "description": "Boy genius Dexter invents crazy machines while constantly thwarting his annoying sister.",
+      "background": "https://image.tmdb.org/t/p/original/yqKI437ohJAF9EQYkPYH0PTBDEt.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacriticuser": 8.1,
+        "trakt": 76,
+        "popcorn": 86,
+        "tmdb": 76,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt0320808",
+      "type": "series",
+      "name": "The Adventures of Jimmy Neutron, Boy Genius",
+      "poster": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+      "releaseInfo": "2002",
+      "description": "Sci-fi inventions constantly go haywire in this hilarious, brainy suburban adventure.",
+      "background": "https://image.tmdb.org/t/p/original/yvi2WGSFbFK0PKL8WsXpTSgryc8.jpg",
+      "imdbRating": "6.7",
+      "rating": 6.7,
+      "ratings": {
+        "imdb": 6.7,
+        "metacriticuser": 7.1,
+        "trakt": 70,
+        "popcorn": 93,
+        "tmdb": 74,
         "mdblist": 75
       }
     },
     {
-      "id": "tt18783984",
+      "id": "tt0235918",
       "type": "series",
-      "name": "Kung Fu Panda: The Dragon Knight",
-      "poster": "https://image.tmdb.org/t/p/w500/7C9TKvU5dNyhvoG9kQvRFsg6vlA.jpg",
-      "releaseInfo": "2022",
-      "description": "Po embarks on a comedic globe-trotting journey alongside an English knight bear.",
-      "background": "https://image.tmdb.org/t/p/original/j7FL6KfjEjrGSXt6peQw7U3VL0R.jpg",
-      "imdbRating": "6.1",
-      "rating": 6.1,
+      "name": "Fairly OddParents",
+      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+      "releaseInfo": "2001",
+      "description": "A young boy's magical fairy godparents grant crazy wishes with unintended consequences.",
+      "background": "https://image.tmdb.org/t/p/original/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
       "ratings": {
-        "imdb": 6.1,
-        "trakt": 65,
-        "popcorn": 47,
+        "imdb": 7.2,
+        "trakt": 72,
+        "popcorn": 78,
         "tmdb": 75,
-        "mdblist": 56
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://image.tmdb.org/t/p/w500/5h0EU2lqBb03dp5vtRuUHJwqzem.jpg",
+      "releaseInfo": "1999",
+      "description": "Irreverent, timeless underwater comedy about an eternally optimistic yellow sponge.",
+      "background": "https://image.tmdb.org/t/p/original/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "imdbRating": "8.2",
+      "rating": 8.2,
+      "ratings": {
+        "imdb": 8.2,
+        "metacriticuser": 7.5,
+        "trakt": 76,
+        "popcorn": 78,
+        "tmdb": 77,
+        "mdblist": 78
+      }
+    },
+    {
+      "id": "tt1877889",
+      "type": "series",
+      "name": "Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
+      "releaseInfo": "2012",
+      "description": "Four ninja turtle brothers fight ninja clans and mutant freaks in New York.",
+      "background": "https://image.tmdb.org/t/p/original/9Iq5c65TQrr73zzPGQuiwHLfeb9.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "metacriticuser": 8.1,
+        "trakt": 76,
+        "popcorn": 87,
+        "tmdb": 83,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt6601082",
+      "type": "series",
+      "name": "Rise of the Teenage Mutant Ninja Turtles",
+      "poster": "https://image.tmdb.org/t/p/w500/4LZxcn6nWG1yWBKG0RD98HY13b4.jpg",
+      "releaseInfo": "2018",
+      "description": "Ultra-dynamic animation and mystical ninja weapons bring lightning-fast comedic action.",
+      "background": "https://image.tmdb.org/t/p/original/tyMkJH0YvK6uBydUbN1nkW4Ad3f.jpg",
+      "imdbRating": "6.0",
+      "rating": 6.0,
+      "ratings": {
+        "imdb": 6.0,
+        "trakt": 71,
+        "popcorn": 86,
+        "tmdb": 76,
+        "mdblist": 64
       }
     },
     {
@@ -800,7 +701,7 @@
       "name": "Kung Fu Panda: Legends of Awesomeness",
       "poster": "https://image.tmdb.org/t/p/w500/rkq5Jt7boR5v65bDbELHz3DW7sv.jpg",
       "releaseInfo": "2011",
-      "description": "Hilarious martial arts misadventures continue Po's training as the legendary Dragon Warrior.",
+      "description": "Po the Dragon Warrior trains, eats noodles, and defends the Valley of Peace.",
       "background": "https://image.tmdb.org/t/p/original/abmwQvkZh6yufaodYwnOV15EST0.jpg",
       "imdbRating": "7.0",
       "rating": 7.0,
@@ -813,21 +714,39 @@
       }
     },
     {
-      "id": "tt10687134",
+      "id": "tt18783984",
       "type": "series",
-      "name": "Dragons: Rescue Riders",
-      "poster": "https://image.tmdb.org/t/p/w500/gk588hozezLty9l2CLGO2JE9b8w.jpg",
-      "releaseInfo": "2019",
-      "description": "Dragon-talking twin heroes embark on friendly, preschool-accessible village rescue operations.",
-      "background": "https://image.tmdb.org/t/p/original/laV8ZR4g1bx9X2yo4lUtx0532S7.jpg",
-      "imdbRating": "5.8",
-      "rating": 5.8,
+      "name": "Kung Fu Panda: The Dragon Knight",
+      "poster": "https://image.tmdb.org/t/p/w500/7C9TKvU5dNyhvoG9kQvRFsg6vlA.jpg",
+      "releaseInfo": "2022",
+      "description": "Po teams up with an English knight bear on a global martial arts quest.",
+      "background": "https://image.tmdb.org/t/p/original/j7FL6KfjEjrGSXt6peQw7U3VL0R.jpg",
+      "imdbRating": "6.1",
+      "rating": 6.1,
       "ratings": {
-        "imdb": 5.8,
-        "trakt": 57,
-        "popcorn": 64,
-        "tmdb": 66,
-        "mdblist": 29
+        "imdb": 6.1,
+        "trakt": 65,
+        "popcorn": 47,
+        "tmdb": 75,
+        "mdblist": 56
+      }
+    },
+    {
+      "id": "tt4816058",
+      "type": "series",
+      "name": "Dragons: Race to the Edge",
+      "poster": "https://image.tmdb.org/t/p/w500/y5sNfaTvWR3ObILyf9uV6deAcKT.jpg",
+      "releaseInfo": "2015",
+      "description": "Hiccup and Toothless discover uncharted islands and new dragon species with ancient tech.",
+      "background": "https://image.tmdb.org/t/p/original/vyhmiHVWUvmH6jrfvtPdcwYc2I8.jpg",
+      "imdbRating": "8.2",
+      "rating": 8.2,
+      "ratings": {
+        "imdb": 8.2,
+        "trakt": 77,
+        "popcorn": 90,
+        "tmdb": 83,
+        "mdblist": 83
       }
     },
     {
@@ -836,7 +755,7 @@
       "name": "Dragons: The Nine Realms",
       "poster": "https://image.tmdb.org/t/p/w500/4iVAFGq8KhFdvsP5dHVvVqs5ALu.jpg",
       "releaseInfo": "2021",
-      "description": "Modern kids discover hidden fissure worlds where legendary dragons still thrive secretly.",
+      "description": "Modern kids discover a hidden fissure hiding real dragons in the modern world.",
       "background": "https://image.tmdb.org/t/p/original/jRN6Qbrqm9hpiX8s1Ie90l1mxnF.jpg",
       "imdbRating": "5.2",
       "rating": 5.2,
@@ -849,132 +768,209 @@
       }
     },
     {
-      "id": "tt3807022",
+      "id": "tt8322592",
       "type": "series",
-      "name": "All Hail King Julien",
-      "poster": "https://image.tmdb.org/t/p/w500/tsE6Dbx7aejDDmAy4DX55YxE8pT.jpg",
-      "releaseInfo": "2014",
-      "description": "Madcap jungle parties and wacky lemur dance routines bring side-splitting cartoon humor.",
-      "background": "https://image.tmdb.org/t/p/original/dODynuJvFtLSmyTiiMqRxEKf7t1.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
+      "name": "Fast & Furious Spy Racers",
+      "poster": "https://image.tmdb.org/t/p/w500/cI7zYWuYTmKEdXITcUKPzjc2EW5.jpg",
+      "releaseInfo": "2019",
+      "description": "Teen racers infiltrate an elite racing league fronting a dangerous criminal organization.",
+      "background": "https://image.tmdb.org/t/p/original/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg",
+      "imdbRating": "5.9",
+      "rating": 5.9,
       "ratings": {
-        "imdb": 7.2,
-        "metacriticuser": 7.7,
-        "trakt": 68,
-        "popcorn": 94,
-        "tmdb": 67,
-        "mdblist": 67
-      }
-    },
-    {
-      "id": "tt0892700",
-      "type": "series",
-      "name": "The Penguins of Madagascar",
-      "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
-      "releaseInfo": "2008",
-      "description": "Clever covert military tactics by zoo penguins cause delightful slapstick mayhem.",
-      "background": "https://image.tmdb.org/t/p/original/tdDRR3qnwwicr2DJbaaF8CDW168.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
-      "ratings": {
-        "imdb": 7.5,
-        "metacriticuser": 8.1,
-        "trakt": 75,
-        "popcorn": 88,
-        "tmdb": 75,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt3807034",
-      "type": "series",
-      "name": "The Adventures of Puss in Boots",
-      "poster": "https://image.tmdb.org/t/p/w500/uHpUlyWCqXXUDY7zekQdJmf6QkP.jpg",
-      "releaseInfo": "2015",
-      "description": "Charming sword fights and heroic bravado protect an enchanted mystical town.",
-      "background": "https://image.tmdb.org/t/p/original/nd11dhqVr4r2UVlIVjq17Sums04.jpg",
-      "imdbRating": "6.5",
-      "rating": 6.5,
-      "ratings": {
-        "imdb": 6.5,
-        "trakt": 66,
-        "popcorn": 89,
-        "tmdb": 71,
+        "imdb": 5.9,
+        "trakt": 67,
+        "popcorn": 66,
+        "tmdb": 69,
         "mdblist": 65
       }
     },
     {
-      "id": "tt13961348",
+      "id": "tt1724587",
       "type": "series",
-      "name": "Sonic Prime",
-      "poster": "https://image.tmdb.org/t/p/w500/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",
-      "releaseInfo": "2022",
-      "description": "Speedy multiversal adventures feature alternate Sonic variants in thrilling high-energy battles.",
-      "background": "https://image.tmdb.org/t/p/original/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
+      "name": "Green Lantern: The Animated Series",
+      "poster": "https://image.tmdb.org/t/p/w500/xNrJgBSjVLFaQcxkFbkWtjIuq01.jpg",
+      "releaseInfo": "2011",
+      "description": "Hal Jordan pilots through deep space wielding power ring willpower against red lanterns.",
+      "background": "https://image.tmdb.org/t/p/original/wajrzbvqaKbAnK4MXbPh3FsrbY5.jpg",
+      "imdbRating": "8.0",
+      "rating": 8.0,
+      "ratings": {
+        "imdb": 8.0,
+        "trakt": 77,
+        "tomatoes": 100,
+        "popcorn": 96,
+        "tmdb": 79,
+        "mdblist": 86
+      }
+    },
+    {
+      "id": "tt0398417",
+      "type": "series",
+      "name": "The Batman",
+      "poster": "https://image.tmdb.org/t/p/w500/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
+      "releaseInfo": "2004",
+      "description": "A young Bruce Wayne uses acrobatic martial arts and cutting-edge tech.",
+      "background": "https://image.tmdb.org/t/p/original/k5r2N22yTSIlLZBraf9792MK1gN.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "metacriticuser": 8.1,
+        "trakt": 76,
+        "popcorn": 92,
+        "tmdb": 80,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt1213218",
+      "type": "series",
+      "name": "Batman: The Brave and the Bold",
+      "poster": "https://image.tmdb.org/t/p/w500/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg",
+      "releaseInfo": "2008",
+      "description": "Lighthearted, Silver-Age style superhero adventures featuring colorful guest stars every week.",
+      "background": "https://image.tmdb.org/t/p/original/gPJZKiqBU5OVPhalvNDkU6NF8jQ.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "metacriticuser": 7.5,
+        "trakt": 74,
+        "tomatoes": 96,
+        "popcorn": 90,
+        "tmdb": 76,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt8041658",
+      "type": "series",
+      "name": "Marvel's Moon Girl and Devil Dinosaur",
+      "poster": "https://image.tmdb.org/t/p/w500/1oFkjiF9fT2asKWjRiJtlbhu3hn.jpg",
+      "releaseInfo": "2023",
+      "description": "A super-genius 13-year-old girl and her giant T-Rex protect the Lower East Side.",
+      "background": "https://image.tmdb.org/t/p/original/ieZ9AdB3yJF9jZSVO39zZ9d4D1y.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "metacriticuser": 4.5,
+        "trakt": 73,
+        "tomatoes": 100,
+        "popcorn": 93,
+        "tmdb": 74,
+        "mdblist": 70
+      }
+    },
+    {
+      "id": "tt1722512",
+      "type": "series",
+      "name": "Ultimate Spider-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/jK3pc8XOQT8UgdvSjMFk8xLQOxE.jpg",
+      "releaseInfo": "2012",
+      "description": "Spidey leads S.H.I.E.L.D.'s teen superhero training team with hilarious fourth-wall breaks.",
+      "background": "https://image.tmdb.org/t/p/original/gXeCzYmCRBlpbbhhKrYM1ZpIDAA.jpg",
       "imdbRating": "7.2",
       "rating": 7.2,
       "ratings": {
         "imdb": 7.2,
-        "metacriticuser": 8.0,
-        "trakt": 72,
-        "popcorn": 81,
-        "tmdb": 82,
-        "mdblist": 77
+        "trakt": 74,
+        "popcorn": 71,
+        "tmdb": 76,
+        "mdblist": 73
       }
     },
     {
-      "id": "tt3232262",
+      "id": "tt2455514",
       "type": "series",
-      "name": "Sonic Boom",
-      "poster": "https://image.tmdb.org/t/p/w500/d8m6CBrCjcLsIH8iGV3sKdLkoAg.jpg",
-      "releaseInfo": "2014",
-      "description": "Witty, self-aware comedy and breezy action make every hedgehog adventure hilarious.",
-      "background": "https://image.tmdb.org/t/p/original/wkiP6KZIE9HiB13k8R8l6XmkKgi.jpg",
-      "imdbRating": "6.9",
-      "rating": 6.9,
-      "ratings": {
-        "imdb": 6.9,
-        "trakt": 68,
-        "popcorn": 74,
-        "tmdb": 75,
-        "mdblist": 71
-      }
-    },
-    {
-      "id": "tt2771780",
-      "type": "series",
-      "name": "Teen Titans Go!",
-      "poster": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+      "name": "Hulk and the Agents of S.M.A.S.H.",
+      "poster": "https://image.tmdb.org/t/p/w500/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg",
       "releaseInfo": "2013",
-      "description": "Ridiculous superhero silliness, musical numbers, and wacky food obsessions delight kids.",
-      "background": "https://image.tmdb.org/t/p/original/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
-      "imdbRating": "5.8",
-      "rating": 5.8,
+      "description": "Smash-filled family fun as multiple gamma-powered heroes take down giant monsters.",
+      "background": "https://image.tmdb.org/t/p/original/7p0QLfjFx1iJzJ6iB82mp7E9qIH.jpg",
+      "imdbRating": "6.1",
+      "rating": 6.1,
       "ratings": {
-        "imdb": 5.8,
-        "trakt": 64,
-        "popcorn": 47,
-        "tmdb": 64,
+        "imdb": 6.1,
+        "trakt": 63,
+        "popcorn": 75,
+        "tmdb": 62,
         "mdblist": 58
       }
     },
     {
-      "id": "tt6965802",
+      "id": "tt9248538",
       "type": "series",
-      "name": "OK K.O.! Let's Be Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
-      "releaseInfo": "2017",
-      "description": "Video-game combat inspired comedy follows an optimistic trainee hero earning combat levels.",
-      "background": "https://image.tmdb.org/t/p/original/sdYoyoGDqonny18r7drUEJirgSG.jpg",
-      "imdbRating": "6.9",
-      "rating": 6.9,
+      "name": "Kid Cosmic",
+      "poster": "https://image.tmdb.org/t/p/w500/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg",
+      "releaseInfo": "2021",
+      "description": "An imaginative young boy forms an unconventional superhero team using cosmic space rings.",
+      "background": "https://image.tmdb.org/t/p/original/3twr9PEWUxb6FHVZ8hzOaBpSh8u.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
       "ratings": {
-        "imdb": 6.9,
+        "imdb": 7.9,
+        "trakt": 75,
+        "popcorn": 90,
+        "tmdb": 78,
+        "mdblist": 65
+      }
+    },
+    {
+      "id": "tt13433814",
+      "type": "series",
+      "name": "My Dad the Bounty Hunter",
+      "poster": "https://image.tmdb.org/t/p/w500/cWSPHOTFFf5hs77gamKeLDhxNvm.jpg",
+      "releaseInfo": "2023",
+      "description": "Siblings accidentally hitchhike into outer space and discover their dad's alien-chasing job.",
+      "background": "https://image.tmdb.org/t/p/original/b9DLPEpoeXH4CGgOAXVIXW9cd8p.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "trakt": 77,
+        "tomatoes": 100,
+        "popcorn": 87,
+        "tmdb": 81,
+        "mdblist": 73
+      }
+    },
+    {
+      "id": "tt7697062",
+      "type": "series",
+      "name": "Glitch Techs",
+      "poster": "https://image.tmdb.org/t/p/w500/hQMgyyCihjbzgLy7WwtQ3dAvRzm.jpg",
+      "releaseInfo": "2020",
+      "description": "Teens work as undercover video game console techs capturing rogue gaming glitches.",
+      "background": "https://image.tmdb.org/t/p/original/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
         "trakt": 74,
-        "popcorn": 74,
-        "tmdb": 79,
-        "mdblist": 64
+        "popcorn": 92,
+        "tmdb": 81,
+        "mdblist": 66
+      }
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://image.tmdb.org/t/p/w500/m3lU8n7WxzMecxKZcqhq5y5ESy.jpg",
+      "releaseInfo": "2014",
+      "description": "Two lost brothers wander through a mysterious, autumnal fairy-tale woods called the Unknown.",
+      "background": "https://image.tmdb.org/t/p/original/hozufHEzqIRpqJrlyGDqnsyFrAQ.jpg",
+      "imdbRating": "8.7",
+      "rating": 8.7,
+      "ratings": {
+        "imdb": 8.7,
+        "trakt": 87,
+        "popcorn": 98,
+        "tmdb": 85,
+        "letterboxd": 9.2,
+        "mdblist": 89
       }
     },
     {
@@ -983,7 +979,7 @@
       "name": "Adventure Time",
       "poster": "https://image.tmdb.org/t/p/w500/qk3eQ8jW4opJ48gFWYUXWaMT4l.jpg",
       "releaseInfo": "2010",
-      "description": "Bizarre post-apocalyptic fantasy quests filled with candy royalty, magic, and boundless imagination.",
+      "description": "Finn the human and Jake the dog explore surreal post-apocalyptic lands with magic.",
       "background": "https://image.tmdb.org/t/p/original/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
       "imdbRating": "8.7",
       "rating": 8.7,
@@ -1003,7 +999,7 @@
       "name": "Craig of the Creek",
       "poster": "https://image.tmdb.org/t/p/w500/u4LaONJSBi0khRe2L8nqBk81dlc.jpg",
       "releaseInfo": "2018",
-      "description": "Imaginative outdoor playground games turn everyday suburban woods into an epic kingdom.",
+      "description": "Neighborhood kids turn their local creek into an imaginative haven of untamed fun.",
       "background": "https://image.tmdb.org/t/p/original/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
       "imdbRating": "7.6",
       "rating": 7.6,
@@ -1021,7 +1017,7 @@
       "name": "We Bare Bears",
       "poster": "https://image.tmdb.org/t/p/w500/3xWzlLZ0kAD6SkVZTekFM9lxZyP.jpg",
       "releaseInfo": "2015",
-      "description": "Three lovable brother bears try awkwardly to assimilate into modern human society.",
+      "description": "Three bear brothers try their best to integrate into modern human society.",
       "background": "https://image.tmdb.org/t/p/original/cl5FVcBEgddaC7dUL8HDMH6m2tp.jpg",
       "imdbRating": "7.8",
       "rating": 7.8,
@@ -1039,7 +1035,7 @@
       "name": "We Baby Bears",
       "poster": "https://image.tmdb.org/t/p/w500/cXJ1m6f8KORhoIcrPSOYap56aAe.jpg",
       "releaseInfo": "2022",
-      "description": "Cuteness overload as tiny teleporting bear cubs search for their perfect home.",
+      "description": "Adorable baby bear brothers travel through magical worlds seeking the perfect home.",
       "background": "https://image.tmdb.org/t/p/original/A1g8X7atNe7sjIEDJIyGbmaDfJn.jpg",
       "imdbRating": "5.6",
       "rating": 5.6,
@@ -1052,12 +1048,50 @@
       }
     },
     {
+      "id": "tt6385540",
+      "type": "series",
+      "name": "Hilda",
+      "poster": "https://image.tmdb.org/t/p/w500/giWufGBC7uxrmK9ZESdk9D1cyGm.jpg",
+      "releaseInfo": "2018",
+      "description": "A fearless blue-haired girl befriends trolls, giants, and mythical creatures in Scandinavian wilderness.",
+      "background": "https://image.tmdb.org/t/p/original/x5YFTfPDug6eF76vVuDnbaoNVQK.jpg",
+      "imdbRating": "8.6",
+      "rating": 8.6,
+      "ratings": {
+        "imdb": 8.6,
+        "trakt": 83,
+        "popcorn": 92,
+        "tmdb": 83,
+        "mdblist": 86
+      }
+    },
+    {
+      "id": "tt10919290",
+      "type": "series",
+      "name": "Centaurworld",
+      "poster": "https://image.tmdb.org/t/p/w500/2klp8BwNDbmV5pfBSWhNjr1MktC.jpg",
+      "releaseInfo": "2021",
+      "description": "A warhorse gets transported to a delightfully eccentric, song-filled land of magical centaurs.",
+      "background": "https://image.tmdb.org/t/p/original/oDOGL42BM7bbUcroJcYp9xsw07v.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "metacriticuser": 7.9,
+        "trakt": 74,
+        "tomatoes": 100,
+        "popcorn": 61,
+        "tmdb": 74,
+        "mdblist": 73
+      }
+    },
+    {
       "id": "tt1942683",
       "type": "series",
       "name": "The Amazing World of Gumball",
       "poster": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
       "releaseInfo": "2011",
-      "description": "Dazzling mixed-media animation delivers brilliantly chaotic and hyperactive suburban family satire.",
+      "description": "Frenetic mixed-media animated comedy following the absurd misadventures of a blue cat.",
       "background": "https://image.tmdb.org/t/p/original/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
       "imdbRating": "8.4",
       "rating": 8.4,
@@ -1070,319 +1104,44 @@
       }
     },
     {
-      "id": "tt0115157",
+      "id": "tt10436228",
       "type": "series",
-      "name": "Dexter's Laboratory",
-      "poster": "https://image.tmdb.org/t/p/w500/inJJn8lUPWdvdy2h259UnoHWVqC.jpg",
-      "releaseInfo": "1996",
-      "description": "A boy genius builds secret giant robots while evading his annoying sister.",
-      "background": "https://image.tmdb.org/t/p/original/yqKI437ohJAF9EQYkPYH0PTBDEt.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "metacriticuser": 8.1,
-        "trakt": 76,
-        "popcorn": 86,
-        "tmdb": 76,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt0175058",
-      "type": "series",
-      "name": "The Powerpuff Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
-      "releaseInfo": "1998",
-      "description": "Sugar, spice, and superpower punches keep the city of Townsville safe daily.",
-      "background": "https://image.tmdb.org/t/p/original/gnK2nptRXra4RnKgGqAWFSqP5aG.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
-      "ratings": {
-        "imdb": 7.3,
-        "metacriticuser": 8.0,
-        "trakt": 74,
-        "popcorn": 83,
-        "tmdb": 75,
-        "mdblist": 76
-      }
-    },
-    {
-      "id": "tt0312109",
-      "type": "series",
-      "name": "Codename: Kids Next Door",
-      "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
-      "releaseInfo": "2002",
-      "description": "Treehouse spy operatives use wacky junkyard technology against oppressive adult rules.",
-      "background": "https://image.tmdb.org/t/p/original/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "metacriticuser": 9.1,
-        "trakt": 74,
-        "popcorn": 96,
-        "tmdb": 81,
-        "mdblist": 80
-      }
-    },
-    {
-      "id": "tt0419326",
-      "type": "series",
-      "name": "Foster's Home for Imaginary Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/aerZJVODYwji4BnyWrHFmF3JxhX.jpg",
-      "releaseInfo": "2004",
-      "description": "A mansion full of retired imaginary creatures generates endless colorful mischief.",
-      "background": "https://image.tmdb.org/t/p/original/r6NeRD3diZI7dWEFrRhrwYWoxyB.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
-      "ratings": {
-        "imdb": 7.5,
-        "metacriticuser": 8.1,
-        "trakt": 73,
-        "popcorn": 96,
-        "tmdb": 78,
-        "mdblist": 80
-      }
-    },
-    {
-      "id": "tt1140100",
-      "type": "series",
-      "name": "Chowder",
-      "poster": "https://image.tmdb.org/t/p/w500/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
-      "releaseInfo": "2007",
-      "description": "Surreal culinary comedy full of fourth-wall breaking jokes and bizarre food dishes.",
-      "background": "https://image.tmdb.org/t/p/original/zzaV28kJHg87Gw0aWHmYy5qjnXC.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
-      "ratings": {
-        "imdb": 7.3,
-        "metacriticuser": 7.7,
-        "trakt": 71,
-        "popcorn": 93,
-        "tmdb": 82,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt1178180",
-      "type": "series",
-      "name": "The Marvelous Misadventures of Flapjack",
-      "poster": "https://image.tmdb.org/t/p/w500/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
-      "releaseInfo": "2008",
-      "description": "Goofy seafaring escapades in search of Candied Island bring quirky slapstick entertainment.",
-      "background": "https://image.tmdb.org/t/p/original/80KgNNF0bpoDvU5iNXT07Lgb2wL.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "metacriticuser": 7.9,
-        "trakt": 76,
-        "popcorn": 93,
-        "tmdb": 80,
-        "mdblist": 83
-      }
-    },
-    {
-      "id": "tt1660055",
-      "type": "series",
-      "name": "Scooby-Doo! Mystery Incorporated",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
-      "releaseInfo": "2010",
-      "description": "Spooky monster investigations and an overarching town conspiracy provide fantastic mystery thrills.",
-      "background": "https://image.tmdb.org/t/p/original/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
-      "imdbRating": "8.2",
-      "rating": 8.2,
-      "ratings": {
-        "imdb": 8.2,
-        "trakt": 82,
-        "popcorn": 96,
-        "tmdb": 82,
-        "mdblist": 85
-      }
-    },
-    {
-      "id": "tt0306274",
-      "type": "series",
-      "name": "What's New, Scooby-Doo?",
-      "poster": "https://image.tmdb.org/t/p/w500/qP3DZrKLSPe5WR2N066BIfB2dIq.jpg",
-      "releaseInfo": "2002",
-      "description": "Classic ghost-chasing mysteries with catchy pop-rock chase songs and funny unmaskings.",
-      "background": "https://image.tmdb.org/t/p/original/azYkdfJEkhn94jozR87t46LeCst.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
-      "ratings": {
-        "imdb": 7.4,
-        "trakt": 77,
-        "popcorn": 96,
-        "tmdb": 78,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt0063950",
-      "type": "series",
-      "name": "Scooby-Doo, Where Are You!",
-      "poster": "https://image.tmdb.org/t/p/w500/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
-      "releaseInfo": "1969",
-      "description": "The timeless comedy of cowardly Scooby and Shaggy solving spooky puzzle mysteries.",
-      "background": "https://image.tmdb.org/t/p/original/tZq2fV8nmbVcjB7jEAh9Trog0P7.jpg",
-      "imdbRating": "7.9",
-      "rating": 7.9,
-      "ratings": {
-        "imdb": 7.9,
-        "trakt": 77,
-        "popcorn": 92,
-        "tmdb": 78,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt8543208",
-      "type": "series",
-      "name": "Looney Tunes Cartoons",
-      "poster": "https://image.tmdb.org/t/p/w500/2pDQfZMJq95hckoaez9ou93Hmqy.jpg",
+      "name": "Camp Cretaceous",
+      "poster": "https://image.tmdb.org/t/p/w500/pwte1p4ZySI1qAVSVdSTRKjuIAa.jpg",
       "releaseInfo": "2020",
-      "description": "Classic cartoon slapstick returns with Bugs Bunny outsmarting his rivals brilliantly.",
-      "background": "https://image.tmdb.org/t/p/original/kxHkP4YnRIWEcW08CpCRqnxiMSH.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "metacritic": 71,
-        "metacriticuser": 7.7,
-        "trakt": 74,
-        "tmdb": 77,
-        "mdblist": 61
-      }
-    },
-    {
-      "id": "tt0112123",
-      "type": "series",
-      "name": "Pinky and the Brain",
-      "poster": "https://image.tmdb.org/t/p/w500/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
-      "releaseInfo": "1995",
-      "description": "Two laboratory mice hatch insanely clever yet doomed daily plans for global domination.",
-      "background": "https://image.tmdb.org/t/p/original/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "metacriticuser": 8.7,
-        "trakt": 75,
-        "tomatoes": 75,
-        "popcorn": 88,
-        "tmdb": 77,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt0098929",
-      "type": "series",
-      "name": "Tiny Toon Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/j9B9RmerM2b39s7xzW6g4vN5B1m.jpg",
-      "releaseInfo": "1990",
-      "description": "Junior cartoon characters learn the fine craft of comedic cartooning at Acme Looniversity.",
-      "background": "https://image.tmdb.org/t/p/original/svFh88hKUiH8W5P936noyLC9L6F.jpg",
+      "description": "Campers get stranded on Isla Nublar running from terrifying genetically engineered dinosaurs.",
+      "background": "https://image.tmdb.org/t/p/original/4WIglfr4lDFVjCEcXzCeu6cJsOh.jpg",
       "imdbRating": "7.5",
       "rating": 7.5,
       "ratings": {
         "imdb": 7.5,
-        "trakt": 74,
-        "popcorn": 74,
-        "tmdb": 77,
-        "mdblist": 75
+        "metacriticuser": 6.9,
+        "trakt": 76,
+        "tomatoes": 92,
+        "popcorn": 76,
+        "tmdb": 80,
+        "mdblist": 79
       }
     },
     {
-      "id": "tt13362852",
+      "id": "tt9795876",
       "type": "series",
-      "name": "Tiny Toons Looniversity",
-      "poster": "https://image.tmdb.org/t/p/w500/siC9LhWsSTpUvuSGNsCQZGE8zcI.jpg",
-      "releaseInfo": "2023",
-      "description": "Fresh collegiate adventures feature wild cartoon classes taught by veteran classic characters.",
-      "background": "https://image.tmdb.org/t/p/original/nRWIpNayk6lyk5Acm60qditaa3H.jpg",
-      "imdbRating": "6.4",
-      "rating": 6.4,
+      "name": "Star Trek: Prodigy",
+      "poster": "https://image.tmdb.org/t/p/w500/Aqub3PSzLm2F398vitkbkxjopjO.jpg",
+      "releaseInfo": "2021",
+      "description": "Young alien runaways find an abandoned Starfleet ship and learn federation ideals.",
+      "background": "https://image.tmdb.org/t/p/original/9WXRqIyNIV1J272dC3RdlT5aAOb.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
       "ratings": {
-        "imdb": 6.4,
-        "metacriticuser": 5.1,
-        "trakt": 63,
-        "popcorn": 53,
-        "tmdb": 76,
-        "mdblist": 35
-      }
-    },
-    {
-      "id": "tt2136138",
-      "type": "series",
-      "name": "Sofia the First",
-      "poster": "https://image.tmdb.org/t/p/w500/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
-      "releaseInfo": "2012",
-      "description": "A kindhearted young princess learns royal manners, empathy, and spells with animal friends.",
-      "background": "https://image.tmdb.org/t/p/original/5tLsZoolMwqkCMUwEXYfh61Pajn.jpg",
-      "imdbRating": "6.9",
-      "rating": 6.9,
-      "ratings": {
-        "imdb": 6.9,
-        "trakt": 68,
-        "popcorn": 86,
+        "imdb": 7.6,
+        "metacritic": 68,
+        "metacriticuser": 5.9,
+        "trakt": 77,
+        "tomatoes": 97,
+        "popcorn": 87,
         "tmdb": 72,
-        "mdblist": 73
-      }
-    },
-    {
-      "id": "tt12695540",
-      "type": "series",
-      "name": "Tangled",
-      "poster": "https://image.tmdb.org/t/p/w500/7LSqlgaxzKKG1bprvfxjxWKzqI2.jpg",
-      "releaseInfo": "2017",
-      "description": "Rapunzel explores her kingdom's borders with magical glowing hair and thrilling songs.",
-      "background": "https://image.tmdb.org/t/p/w500/7LSqlgaxzKKG1bprvfxjxWKzqI2.jpg",
-      "imdbRating": "6.5",
-      "rating": 6.5,
-      "ratings": {
-        "imdb": 6.5,
-        "trakt": 80,
-        "popcorn": 83,
-        "tmdb": 20,
-        "mdblist": 0
-      }
-    },
-    {
-      "id": "tt5515212",
-      "type": "series",
-      "name": "Big Hero 6",
-      "poster": "https://image.tmdb.org/t/p/w500/ldG4xXImCPyv5U5gbRmlB8On842.jpg",
-      "releaseInfo": "2017",
-      "description": "Brilliant young tech inventors use robotics and superhero gadgets to protect San Fransokyo.",
-      "background": "https://image.tmdb.org/t/p/original/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "trakt": 70,
-        "popcorn": 69,
-        "tmdb": 75,
-        "mdblist": 60
-      }
-    },
-    {
-      "id": "tt3793630",
-      "type": "series",
-      "name": "The Lion Guard",
-      "poster": "https://image.tmdb.org/t/p/w500/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg",
-      "releaseInfo": "2016",
-      "description": "Kion and diverse animal friends protect the Pride Lands through teamwork and bravery.",
-      "background": "https://image.tmdb.org/t/p/original/4Hpw6RzaIjEotwc7vLv3cgZ9GST.jpg",
-      "imdbRating": "6.4",
-      "rating": 6.4,
-      "ratings": {
-        "imdb": 6.4,
-        "trakt": 68,
-        "popcorn": 70,
-        "tmdb": 76,
-        "mdblist": 58
+        "mdblist": 79
       }
     },
     {
@@ -1391,7 +1150,7 @@
       "name": "Monsters at Work",
       "poster": "https://image.tmdb.org/t/p/w500/2gxgwhcuSmI5xtexb0t9zGj43FS.jpg",
       "releaseInfo": "2021",
-      "description": "Monster mechanics adapt hilariously to harvesting children's laughter instead of terrifying screams.",
+      "description": "Monsters transition from harvesting screams to generating power from kids' laughter.",
       "background": "https://image.tmdb.org/t/p/original/2O3ZRECju00Jod6LrVB3uRgZMXK.jpg",
       "imdbRating": "7.0",
       "rating": 7.0,
@@ -1407,12 +1166,1123 @@
       }
     },
     {
+      "id": "tt1105469",
+      "type": "series",
+      "name": "Super Why!",
+      "poster": "https://image.tmdb.org/t/p/w500/lJttSVfKx56a2wN2pg2yR4IHzwy.jpg",
+      "releaseInfo": "2007",
+      "description": "Storybook heroes jump inside classic fairytales to solve problems through reading skills.",
+      "background": "https://image.tmdb.org/t/p/original/U9VKLLo9IeQU1aQAOA6s4Na5Pc.jpg",
+      "imdbRating": "6.1",
+      "rating": 6.1,
+      "ratings": {
+        "imdb": 6.1,
+        "trakt": 53,
+        "popcorn": 68,
+        "tmdb": 72,
+        "mdblist": 39
+      }
+    },
+    {
+      "id": "tt9288860",
+      "type": "series",
+      "name": "Trash Truck",
+      "poster": "https://image.tmdb.org/t/p/w500/5uY9N0H4m0HCHaOJTgkD4Mz5g2f.jpg",
+      "releaseInfo": "2020",
+      "description": "Gentle stories of a boy and his giant, rumbling best friend truck.",
+      "background": "https://image.tmdb.org/t/p/original/73Y7FV2Qf7rrE022vrCzoamQJFY.jpg",
+      "imdbRating": "8.6",
+      "rating": 8.6,
+      "ratings": {
+        "imdb": 8.6,
+        "trakt": 68,
+        "popcorn": 100,
+        "tmdb": 63,
+        "mdblist": 40
+      }
+    },
+    {
+      "id": "tt6688750",
+      "type": "series",
+      "name": "Puppy Dog Pals",
+      "poster": "https://image.tmdb.org/t/p/w500/Aa6Bo1lcuFxT3D1twy7DVX7pY03.jpg",
+      "releaseInfo": "2017",
+      "description": "Pug brothers go on exciting neighborhood and worldwide missions for their owner.",
+      "background": "https://image.tmdb.org/t/p/original/mlNvIrBV1bEvE7s8PFGuBHULaqq.jpg",
+      "imdbRating": "6.7",
+      "rating": 6.7,
+      "ratings": {
+        "imdb": 6.7,
+        "trakt": 60,
+        "popcorn": 64,
+        "tmdb": 55,
+        "mdblist": 34
+      }
+    },
+    {
+      "id": "tt4781350",
+      "type": "series",
+      "name": "Llama Llama",
+      "poster": "https://image.tmdb.org/t/p/w500/g8LyD1eN1R5D2ZiATb3IoeIkP5P.jpg",
+      "releaseInfo": "2018",
+      "description": "Emotional preschool milestones handled with sweet parental reassurance, kindness, and understanding.",
+      "background": "https://image.tmdb.org/t/p/original/s0Wnq1lsrlTC1tMIAu9T53wiOIy.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "trakt": 54,
+        "popcorn": 55,
+        "tmdb": 67,
+        "mdblist": 0
+      }
+    },
+    {
+      "id": "tt10380896",
+      "type": "series",
+      "name": "City of Ghosts",
+      "poster": "https://image.tmdb.org/t/p/w500/rGSNlbq14XAn92SH22j3kao7CbS.jpg",
+      "releaseInfo": "2021",
+      "description": "Gentle mockumentary where kids discover local Los Angeles history by interviewing friendly spirits.",
+      "background": "https://image.tmdb.org/t/p/original/qdQPYZc6MYnmmzxhmccCnQZI6NA.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "trakt": 66,
+        "tomatoes": 100,
+        "popcorn": 91,
+        "tmdb": 66,
+        "mdblist": 53
+      }
+    },
+    {
+      "id": "tt14035218",
+      "type": "series",
+      "name": "Waffles + Mochi",
+      "poster": "https://image.tmdb.org/t/p/w500/oPpA8DMcMThacHlAo5az83WxwBr.jpg",
+      "releaseInfo": "2021",
+      "description": "Puppets travel the globe discovering healthy ingredients, diverse cultures, and food science.",
+      "background": "https://image.tmdb.org/t/p/original/6YiBTAPjp9ia7tsxDbcc4xQ2SgB.jpg",
+      "imdbRating": "7.1",
+      "rating": 7.1,
+      "ratings": {
+        "imdb": 7.1,
+        "metacritic": 82,
+        "trakt": 65,
+        "tomatoes": 95,
+        "popcorn": 64,
+        "tmdb": 69,
+        "mdblist": 54
+      }
+    },
+    {
+      "id": "tt12397680",
+      "type": "series",
+      "name": "Fraggle Rock: Back to the Rock",
+      "poster": "https://image.tmdb.org/t/p/w500/p8gN7DQMUTRXj9tnkhoCpOXu7vH.jpg",
+      "releaseInfo": "2022",
+      "description": "Musical subterranean puppet creatures celebrate community interdependence, empathy, and joy.",
+      "background": "https://image.tmdb.org/t/p/original/d4Nb1ZUI4A5cRZKvuio75pBv5Cx.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "metacritic": 89,
+        "metacriticuser": 6.5,
+        "trakt": 71,
+        "tomatoes": 100,
+        "popcorn": 87,
+        "tmdb": 78,
+        "mdblist": 58
+      }
+    },
+    {
+      "id": "tt0063951",
+      "type": "series",
+      "name": "Sesame Street",
+      "poster": "https://image.tmdb.org/t/p/w500/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
+      "releaseInfo": "1969",
+      "description": "The quintessential educational show teaching letters, kindness, and life lessons with Muppets.",
+      "background": "https://image.tmdb.org/t/p/original/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "metacritic": 79,
+        "metacriticuser": 2.8,
+        "trakt": 68,
+        "tmdb": 71,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt21942724",
+      "type": "series",
+      "name": "Slumberkins",
+      "poster": "https://image.tmdb.org/t/p/w500/u2IiG2DF5KGrXnpKXtZKAuRbTRA.jpg",
+      "releaseInfo": "2022",
+      "description": "Gentle stories supporting social-emotional growth, big feelings, and family bonding through puppets.",
+      "background": "https://image.tmdb.org/t/p/original/qVAflzDOKTLkqj340DbkX8i3TMt.jpg",
+      "imdbRating": "8.5",
+      "rating": 8.5,
+      "ratings": {
+        "imdb": 8.5,
+        "trakt": 52,
+        "popcorn": 88,
+        "tmdb": 75,
+        "mdblist": 0
+      }
+    },
+    {
+      "id": "tt0983983",
+      "type": "series",
+      "name": "Shaun the Sheep",
+      "poster": "https://image.tmdb.org/t/p/w500/z2gPfTQd3I0JLWOAEdKYMQRLoun.jpg",
+      "releaseInfo": "2007",
+      "description": "Hilarious visual slapstick comedy where clever barnyard sheep constantly outsmart their farmer.",
+      "background": "https://image.tmdb.org/t/p/original/onwny8s0VTTN7te9TJnItgvyWHy.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "metacriticuser": 8.7,
+        "trakt": 75,
+        "popcorn": 88,
+        "tmdb": 77,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt0098929",
+      "type": "series",
+      "name": "Tiny Toon Adventures",
+      "poster": "https://image.tmdb.org/t/p/w500/j9B9RmerM2b39s7xzW6g4vN5B1m.jpg",
+      "releaseInfo": "1990",
+      "description": "Next-generation cartoon characters attend Acme Looniversity to learn slapstick comedy craft.",
+      "background": "https://image.tmdb.org/t/p/original/svFh88hKUiH8W5P936noyLC9L6F.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "trakt": 74,
+        "popcorn": 74,
+        "tmdb": 77,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt0112123",
+      "type": "series",
+      "name": "Pinky and the Brain",
+      "poster": "https://image.tmdb.org/t/p/w500/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
+      "releaseInfo": "1995",
+      "description": "Genius mouse Brain hatches elaborate world-domination plans constantly foiled by goofy Pinky.",
+      "background": "https://image.tmdb.org/t/p/original/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacriticuser": 8.7,
+        "trakt": 75,
+        "tomatoes": 75,
+        "popcorn": 88,
+        "tmdb": 77,
+        "mdblist": 78
+      }
+    },
+    {
+      "id": "tt0111970",
+      "type": "series",
+      "name": "Freakazoid!",
+      "poster": "https://image.tmdb.org/t/p/w500/ig0pc2AhY5d3GEghcxEWwo9AUtg.jpg",
+      "releaseInfo": "1995",
+      "description": "Wildly eccentric superhero with internet-speed chaotic humor and hilarious superhero satire.",
+      "background": "https://image.tmdb.org/t/p/original/t9owI1MGsFCIamNQmPkjUFh8b5T.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "trakt": 75,
+        "tomatoes": 100,
+        "popcorn": 91,
+        "tmdb": 77,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt0098924",
+      "type": "series",
+      "name": "TaleSpin",
+      "poster": "https://image.tmdb.org/t/p/w500/gObO6CMSRbQNehvJyF4CwOHC5VI.jpg",
+      "releaseInfo": "1990",
+      "description": "Baloo pilots a cargo seaplane through thrilling air pirate dogfights and adventures.",
+      "background": "https://image.tmdb.org/t/p/original/pxMzrCToVhp0VEyNFh1JZMVxJ2M.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "metacriticuser": 8.1,
+        "trakt": 73,
+        "popcorn": 67,
+        "tmdb": 73,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt0101076",
+      "type": "series",
+      "name": "Darkwing Duck",
+      "poster": "https://image.tmdb.org/t/p/w500/1gJMSXS0gwM8gDJnzVSITcxbQc.jpg",
+      "releaseInfo": "1991",
+      "description": "Egotistical caped superhero mallard fights crime in St. Canard with wacky gadgets.",
+      "background": "https://image.tmdb.org/t/p/original/kijrwXzg2LayIFUJIreIgT1iyeh.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "metacriticuser": 8.5,
+        "trakt": 74,
+        "popcorn": 94,
+        "tmdb": 74,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt0108783",
+      "type": "series",
+      "name": "Gargoyles",
+      "poster": "https://image.tmdb.org/t/p/w500/yDTZYbiRUapeWRJL6EU3ZtLUAYA.jpg",
+      "releaseInfo": "1994",
+      "description": "Ancient stone warriors awaken in modern Manhattan to protect it with honor.",
+      "background": "https://image.tmdb.org/t/p/original/2HZuIQfSTcay8eoVIqeaGEwUWaB.jpg",
+      "imdbRating": "8.0",
+      "rating": 8.0,
+      "ratings": {
+        "imdb": 8.0,
+        "metacriticuser": 8.9,
+        "trakt": 80,
+        "popcorn": 84,
+        "tmdb": 80,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt0278238",
+      "type": "series",
+      "name": "Samurai Jack",
+      "poster": "https://image.tmdb.org/t/p/w500/ddZ7Q2WZ0xAHkVXYvcEgNGFgVkw.jpg",
+      "releaseInfo": "2001",
+      "description": "A time-displaced samurai traverses a futuristic wasteland with breathtaking cinematic swordplay.",
+      "background": "https://image.tmdb.org/t/p/original/CrVAqxtdmvelqVcj8pVeQg7wNV.jpg",
+      "imdbRating": "8.5",
+      "rating": 8.5,
+      "ratings": {
+        "imdb": 8.5,
+        "metacritic": 93,
+        "metacriticuser": 8.8,
+        "trakt": 83,
+        "tomatoes": 93,
+        "popcorn": 95,
+        "tmdb": 84,
+        "mdblist": 88
+      }
+    },
+    {
+      "id": "tt1812523",
+      "type": "series",
+      "name": "Tron: Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/dgajee1p38rJo6ndgvJRti4eqcp.jpg",
+      "releaseInfo": "2012",
+      "description": "A young program leads a digital rebellion inside the glowing Grid with lightcycles.",
+      "background": "https://image.tmdb.org/t/p/original/b3HNbmtOfskwhD9TMMbcyVa3xWm.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "trakt": 78,
+        "tomatoes": 100,
+        "popcorn": 93,
+        "tmdb": 75,
+        "letterboxd": 7.8,
+        "mdblist": 85
+      }
+    },
+    {
+      "id": "tt1055136",
+      "type": "series",
+      "name": "Speed Racer: The Next Generation",
+      "poster": "https://image.tmdb.org/t/p/w500/9nV963lVukOhnJA8mb4eS2WODCi.jpg",
+      "releaseInfo": "2008",
+      "description": "Orphan Speed Racer Jr. builds a high-tech Mach 6 at racing academy.",
+      "background": "https://image.tmdb.org/t/p/original/4AhMJb9SZikQgfYfUOQkYFdMZFX.jpg",
+      "imdbRating": "4.2",
+      "rating": 4.2,
+      "ratings": {
+        "imdb": 4.2,
+        "trakt": 62,
+        "tomatoes": 17,
+        "popcorn": 70,
+        "tmdb": 36,
+        "mdblist": 0
+      }
+    },
+    {
+      "id": "tt0235923",
+      "type": "series",
+      "name": "Invader Zim",
+      "poster": "https://image.tmdb.org/t/p/w500/7ARG0kS9LD4Xp8eYJoHpbXcRiZp.jpg",
+      "releaseInfo": "2001",
+      "description": "An inept alien invader tries ridiculously to conquer Earth while thwarted by a schoolboy.",
+      "background": "https://image.tmdb.org/t/p/original/eCefaxvMxisEJHahp8Az2eBpwud.jpg",
+      "imdbRating": "8.4",
+      "rating": 8.4,
+      "ratings": {
+        "imdb": 8.4,
+        "trakt": 81,
+        "tomatoes": 100,
+        "popcorn": 92,
+        "tmdb": 85,
+        "mdblist": 88
+      }
+    },
+    {
+      "id": "tt0154061",
+      "type": "series",
+      "name": "CatDog",
+      "poster": "https://image.tmdb.org/t/p/w500/fkSCg9negcHAVO3gXohqEidqrsX.jpg",
+      "releaseInfo": "1998",
+      "description": "Conjoined dog and cat brothers deal with contrasting personalities in hilarious slapstick situations.",
+      "background": "https://image.tmdb.org/t/p/original/ujmeZPV9A5AdwfTEuRWR1eqOMDR.jpg",
+      "imdbRating": "6.5",
+      "rating": 6.5,
+      "ratings": {
+        "imdb": 6.5,
+        "trakt": 65,
+        "popcorn": 77,
+        "tmdb": 70,
+        "mdblist": 69
+      }
+    },
+    {
+      "id": "tt0167743",
+      "type": "series",
+      "name": "The Wild Thornberrys",
+      "poster": "https://image.tmdb.org/t/p/w500/6SHAvvwmOFJwFhbkAqa6MjsiO7P.jpg",
+      "releaseInfo": "1998",
+      "description": "A girl with secret animal communication powers travels the globe with wildlife filmmakers.",
+      "background": "https://image.tmdb.org/t/p/original/nVj1LYX8uOsdGVb9LcLN4YUTkDs.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "trakt": 66,
+        "popcorn": 97,
+        "tmdb": 69,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0244926",
+      "type": "series",
+      "name": "Rocket Power",
+      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
+      "releaseInfo": "1999",
+      "description": "Four beach town friends surf, skate, rollerblade, and celebrate extreme sports camaraderie.",
+      "background": "https://image.tmdb.org/t/p/original/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 69,
+        "popcorn": 85,
+        "tmdb": 76,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0115200",
+      "type": "series",
+      "name": "Hey Arnold!",
+      "poster": "https://image.tmdb.org/t/p/w500/c1Yv042okfvMdT1Ulwlat9Tj70B.jpg",
+      "releaseInfo": "1996",
+      "description": "A compassionate inner-city kid helps eccentric neighbors and classmates solve life struggles.",
+      "background": "https://image.tmdb.org/t/p/original/6neiLkVRYIVbbRTLhlSLtt8o5di.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "trakt": 73,
+        "popcorn": 95,
+        "tmdb": 80,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt0101188",
+      "type": "series",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "releaseInfo": "1991",
+      "description": "Imaginative toddlers turn everyday household rooms into epic adventure lands together.",
+      "background": "https://image.tmdb.org/t/p/original/fKpfCR3l0WukHTkI6Z2ySX1if4P.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "metacriticuser": 6.5,
+        "trakt": 71,
+        "popcorn": 89,
+        "tmdb": 76,
+        "mdblist": 77
+      }
+    },
+    {
+      "id": "tt0387714",
+      "type": "series",
+      "name": "All Grown Up!",
+      "poster": "https://image.tmdb.org/t/p/w500/e950CuuRk3MdRytXJ9cE905QrLS.jpg",
+      "releaseInfo": "2003",
+      "description": "The Rugrats toddlers face the humor and trials of teenage middle-school life.",
+      "background": "https://image.tmdb.org/t/p/original/5GMQBGCiDUOKAsJeldusezidedt.jpg",
+      "imdbRating": "5.5",
+      "rating": 5.5,
+      "ratings": {
+        "imdb": 5.5,
+        "trakt": 61,
+        "popcorn": 81,
+        "tmdb": 76,
+        "mdblist": 63
+      }
+    },
+    {
+      "id": "tt0318233",
+      "type": "series",
+      "name": "My Life as a Teenage Robot",
+      "poster": "https://image.tmdb.org/t/p/w500/fH1eFx0FgQ6EoGhitzvfvT1hgGV.jpg",
+      "releaseInfo": "2003",
+      "description": "A state-of-the-art superbot balances saving the planet with being a regular teen girl.",
+      "background": "https://image.tmdb.org/t/p/original/cCy8zz9QcI3bzzfMtbvixk7hYmq.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 69,
+        "popcorn": 76,
+        "tmdb": 74,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt0805837",
+      "type": "series",
+      "name": "El Tigre: The Adventures of Manny Rivera",
+      "poster": "https://image.tmdb.org/t/p/w500/vHnqmtAoEN8vaA6O8fd0n95Qcru.jpg",
+      "releaseInfo": "2007",
+      "description": "A superhero kid constantly chooses between following his hero father or villain grandfather.",
+      "background": "https://image.tmdb.org/t/p/original/nO8mpH4yWL5D7X2x1fusAt9WxxL.jpg",
+      "imdbRating": "6.3",
+      "rating": 6.3,
+      "ratings": {
+        "imdb": 6.3,
+        "trakt": 65,
+        "tomatoes": 100,
+        "popcorn": 81,
+        "tmdb": 78,
+        "mdblist": 62
+      }
+    },
+    {
+      "id": "tt0203268",
+      "type": "series",
+      "name": "Silver Surfer",
+      "poster": "https://image.tmdb.org/t/p/w500/18rhdRDXAAHUTsbWtIQn2ZkjRL9.jpg",
+      "releaseInfo": "1998",
+      "description": "A cosmic hero wanders the galaxy seeking his homeworld while defying Galactus.",
+      "background": "https://image.tmdb.org/t/p/original/jTupUx9wdoIKe8BFoP5Z1xzEtno.jpg",
+      "imdbRating": "7.1",
+      "rating": 7.1,
+      "ratings": {
+        "imdb": 7.1,
+        "trakt": 67,
+        "popcorn": 70,
+        "tmdb": 74,
+        "mdblist": 62
+      }
+    },
+    {
+      "id": "tt0775372",
+      "type": "series",
+      "name": "Legion of Super Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/bz92ox9DKUTJr1Or1CqJ8zWffi2.jpg",
+      "releaseInfo": "2006",
+      "description": "A young Superman is pulled into the 31st century to lead superhero defenders.",
+      "background": "https://image.tmdb.org/t/p/original/2CsVkDPeCs0VZ3pTE6aLFlW1lUp.jpg",
+      "imdbRating": "7.0",
+      "rating": 7.0,
+      "ratings": {
+        "imdb": 7.0,
+        "metacriticuser": 6.5,
+        "trakt": 67,
+        "popcorn": 78,
+        "tmdb": 78,
+        "mdblist": 54
+      }
+    },
+    {
+      "id": "tt7165904",
+      "type": "series",
+      "name": "Big City Greens",
+      "poster": "https://image.tmdb.org/t/p/w500/buRk2Vrz8UhF5nZUOADSRZLEU1f.jpg",
+      "releaseInfo": "2018",
+      "description": "A country family relocates to an eccentric modern metropolis with hilarious farm antics.",
+      "background": "https://image.tmdb.org/t/p/original/vVGmv5mle6lCrgnx8lNv5Q1vZPw.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "trakt": 72,
+        "popcorn": 67,
+        "tmdb": 76,
+        "mdblist": 64
+      }
+    },
+    {
+      "id": "tt10684374",
+      "type": "series",
+      "name": "The Ghost and Molly McGee",
+      "poster": "https://image.tmdb.org/t/p/w500/u86g1KKPwsysQx6gA9LJt93xrtA.jpg",
+      "releaseInfo": "2021",
+      "description": "An exuberant girl forms an unlikely friendship with a perpetually grumpy phantom.",
+      "background": "https://image.tmdb.org/t/p/original/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 75,
+        "popcorn": 85,
+        "tmdb": 81,
+        "mdblist": 61
+      }
+    },
+    {
+      "id": "tt2758770",
+      "type": "series",
+      "name": "Star vs. the Forces of Evil",
+      "poster": "https://image.tmdb.org/t/p/w500/dKFL1AOdKNoazqZDg1zq2z69Lx1.jpg",
+      "releaseInfo": "2015",
+      "description": "A magical dimension-hopping princess lives with a human boy fighting monster invaders.",
+      "background": "https://image.tmdb.org/t/p/original/2UElp7Dkm3SiB9ZEdKEWNmAOijB.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "trakt": 79,
+        "popcorn": 80,
+        "tmdb": 83,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt5439480",
+      "type": "series",
+      "name": "Milo Murphy's Law",
+      "poster": "https://image.tmdb.org/t/p/w500/cUoMoeOm2ALLtPrbP4WwEzj4lO3.jpg",
+      "releaseInfo": "2016",
+      "description": "Whatever can go wrong goes wrong around cheerful Milo, sparking crazy solutions.",
+      "background": "https://image.tmdb.org/t/p/original/qqYXPgDiYtcjaTGQ6l6BfWtVjNK.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "trakt": 75,
+        "popcorn": 87,
+        "tmdb": 74,
+        "mdblist": 70
+      }
+    },
+    {
+      "id": "tt2252938",
+      "type": "series",
+      "name": "Wander Over Yonder",
+      "poster": "https://image.tmdb.org/t/p/w500/ow88KmFUXMb6S4EKOWyTBy8ta7O.jpg",
+      "releaseInfo": "2013",
+      "description": "An overly optimistic space traveler helps people defeat bad guys using sheer kindness.",
+      "background": "https://image.tmdb.org/t/p/original/1Be0q7wRrSADtXTQueGWOggxpEm.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 76,
+        "popcorn": 90,
+        "tmdb": 75,
+        "mdblist": 68
+      }
+    },
+    {
+      "id": "tt8146754",
+      "type": "series",
+      "name": "Infinity Train",
+      "poster": "https://image.tmdb.org/t/p/w500/wEhc48kGjoWw8qcHu2Lar7NFrgG.jpg",
+      "releaseInfo": "2019",
+      "description": "Passengers explore puzzle-filled train cars to resolve their emotional burdens and grow.",
+      "background": "https://image.tmdb.org/t/p/original/xMFRoCMrpEeS5cl7gXpJqC4PhIN.jpg",
+      "imdbRating": "8.4",
+      "rating": 8.4,
+      "ratings": {
+        "imdb": 8.4,
+        "metacriticuser": 8.9,
+        "trakt": 83,
+        "tomatoes": 100,
+        "popcorn": 93,
+        "tmdb": 84,
+        "mdblist": 88
+      }
+    },
+    {
+      "id": "tt8146760",
+      "type": "series",
+      "name": "Summer Camp Island",
+      "poster": "https://image.tmdb.org/t/p/w500/syipk7iIpV4DTvGuBuEqrVbAbaY.jpg",
+      "releaseInfo": "2018",
+      "description": "Gentle, magical summer camp staffed by witches, yeti camp counselors, and talking moonbeams.",
+      "background": "https://image.tmdb.org/t/p/original/AqCZow3yUrQn8ltGgS0p1dcBqLo.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "trakt": 80,
+        "popcorn": 89,
+        "tmdb": 77,
+        "mdblist": 65
+      }
+    },
+    {
+      "id": "tt16152776",
+      "type": "series",
+      "name": "Hailey's On It!",
+      "poster": "https://image.tmdb.org/t/p/w500/tvsCloZWT4o9erWNOi643I265R3.jpg",
+      "releaseInfo": "2023",
+      "description": "A risk-averse teen must complete an ambitious checklist to save the entire future.",
+      "background": "https://image.tmdb.org/t/p/original/zLUMUgWeoVwXXZXRSQEtPr5B3JV.jpg",
+      "imdbRating": "7.1",
+      "rating": 7.1,
+      "ratings": {
+        "imdb": 7.1,
+        "trakt": 66,
+        "popcorn": 85,
+        "tmdb": 83,
+        "mdblist": 34
+      }
+    },
+    {
+      "id": "tt4859164",
+      "type": "series",
+      "name": "The Loud House",
+      "poster": "https://image.tmdb.org/t/p/w500/v0xMCeZIkgBUQtiije0IDc8ReHr.jpg",
+      "releaseInfo": "2016",
+      "description": "One boy survives daily chaotic hijinks growing up with ten unique sisters.",
+      "background": "https://image.tmdb.org/t/p/original/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 68,
+        "popcorn": 70,
+        "mdblist": 69
+      }
+    },
+    {
+      "id": "tt3481544",
+      "type": "series",
+      "name": "Breadwinners",
+      "poster": "https://image.tmdb.org/t/p/w500/eOWAf4jeNPQX2JLMdJ3T1ad1kqR.jpg",
+      "releaseInfo": "2014",
+      "description": "Two high-energy ducks deliver bread across aquatic ponds in a rocket-powered van.",
+      "background": "https://image.tmdb.org/t/p/original/gIXG4e2T8LmQckDlWnNjaBIt7GL.jpg",
+      "imdbRating": "3.1",
+      "rating": 3.1,
+      "ratings": {
+        "imdb": 3.1,
+        "trakt": 53,
+        "popcorn": 75,
+        "tmdb": 46,
+        "mdblist": 39
+      }
+    },
+    {
+      "id": "tt1299440",
+      "type": "series",
+      "name": "Fanboy & Chum Chum",
+      "poster": "https://image.tmdb.org/t/p/w500/gLNfvdVOuwsTWMHXsrmYn07NIA2.jpg",
+      "releaseInfo": "2009",
+      "description": "Two hyperactive superhero enthusiasts turn everyday kid routines into loud costumed fantasies.",
+      "background": "https://image.tmdb.org/t/p/original/aFFC2qk2dECi8v5rxt13suS4gWD.jpg",
+      "imdbRating": "3.5",
+      "rating": 3.5,
+      "ratings": {
+        "imdb": 3.5,
+        "trakt": 53,
+        "popcorn": 59,
+        "tmdb": 55,
+        "mdblist": 42
+      }
+    },
+    {
+      "id": "tt0417311",
+      "type": "series",
+      "name": "Code Lyoko",
+      "poster": "https://image.tmdb.org/t/p/w500/w4iGG4COxCPnSDKkN7lhYA2KCxW.jpg",
+      "releaseInfo": "2003",
+      "description": "Boarding school friends virtualize inside a digital supercomputer to fight a rogue AI.",
+      "background": "https://image.tmdb.org/t/p/original/oSBOivU2VjjrLlslo5Hdixygneo.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "trakt": 77,
+        "popcorn": 80,
+        "tmdb": 76,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt14681924",
+      "type": "series",
+      "name": "My Adventures with Superman",
+      "poster": "https://image.tmdb.org/t/p/w500/eqCGgjQJRImIZp8dUOx1YUpx1dj.jpg",
+      "releaseInfo": "2023",
+      "description": "Thrilling anime-inspired superhero action with great heart and humor.",
+      "background": "https://image.tmdb.org/t/p/original/oqjqeOsF2D0APsiHdoE2VI88fbd.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "metacritic": 80,
+        "metacriticuser": 6.0,
+        "trakt": 78,
+        "tomatoes": 100,
+        "popcorn": 80,
+        "tmdb": 81,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt20723374",
+      "type": "series",
+      "name": "Star Wars: Tales of the Jedi",
+      "poster": "https://image.tmdb.org/t/p/w500/k3nWQb0E8mLSR8acSkJP78VRVMv.jpg",
+      "releaseInfo": "2022",
+      "description": "Exciting animated galactic adventures exploring beloved Jedi heroes.",
+      "background": "https://image.tmdb.org/t/p/original/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
+      "imdbRating": "8.1",
+      "rating": 8.1,
+      "ratings": {
+        "imdb": 8.1,
+        "metacritic": 78,
+        "metacriticuser": 7.6,
+        "trakt": 78,
+        "tomatoes": 100,
+        "popcorn": 92,
+        "tmdb": 79,
+        "letterboxd": 7.8,
+        "mdblist": 84
+      }
+    },
+    {
+      "id": "tt32019314",
+      "type": "series",
+      "name": "Star Wars: Tales of the Empire",
+      "poster": "https://image.tmdb.org/t/p/w500/qA28nLteurVboSSzltuyYt1lvlC.jpg",
+      "releaseInfo": "2024",
+      "description": "Fast-paced space battles and dynamic animated Star Wars lore.",
+      "background": "https://image.tmdb.org/t/p/original/sMxOqjwaHHXuBnHkvVyzqcOPMVF.jpg",
+      "imdbRating": "7.0",
+      "rating": 7.0,
+      "ratings": {
+        "imdb": 7.0,
+        "metacritic": 76,
+        "metacriticuser": 5.4,
+        "trakt": 70,
+        "tmdb": 73,
+        "letterboxd": 6.4,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt13622982",
+      "type": "series",
+      "name": "Star Wars: Visions",
+      "poster": "https://image.tmdb.org/t/p/w500/lG9ltUP4FwvsQBcwOJYceDbP48E.jpg",
+      "releaseInfo": "2021",
+      "description": "Spectacular animated lightsaber duels and imaginative cosmic storytelling.",
+      "background": "https://image.tmdb.org/t/p/original/m2QTmJhe36uKrkQjC1MsNV7Dcqp.jpg",
+      "imdbRating": "7.0",
+      "rating": 7.0,
+      "ratings": {
+        "imdb": 7.0,
+        "metacritic": 80,
+        "metacriticuser": 6.6,
+        "trakt": 69,
+        "tomatoes": 98,
+        "popcorn": 60,
+        "tmdb": 71,
+        "myanimelist": 7.0,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt14681596",
+      "type": "series",
+      "name": "Batman: Caped Crusader",
+      "poster": "https://image.tmdb.org/t/p/w500/zCHmmoqtLsIsou866osiWtIWmoA.jpg",
+      "releaseInfo": "2024",
+      "description": "Captivating noir detective mysteries featuring Gotham's greatest champion.",
+      "background": "https://image.tmdb.org/t/p/original/vTqkpDUe1DUUPcHDpcf0RT0gIQ0.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacritic": 74,
+        "metacriticuser": 5.1,
+        "trakt": 72,
+        "tomatoes": 91,
+        "popcorn": 69,
+        "tmdb": 73,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt0247827",
+      "type": "series",
+      "name": "X-Men: Evolution",
+      "poster": "https://image.tmdb.org/t/p/w500/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg",
+      "releaseInfo": "2000",
+      "description": "Teen mutant heroes balancing high school with awesome superpowered battles.",
+      "background": "https://image.tmdb.org/t/p/original/ypjekzMRMvdrx4PRA7v1DNyCmTR.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacriticuser": 8.0,
+        "trakt": 78,
+        "popcorn": 92,
+        "tmdb": 80,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt0187635",
+      "type": "series",
+      "name": "Fantastic Four",
+      "poster": "https://image.tmdb.org/t/p/w500/jPVGruDYZtImosRkNv7eZhqxT1p.jpg",
+      "releaseInfo": "1994",
+      "description": "Cosmic family science adventures loaded with Marvel superhero action.",
+      "background": "https://image.tmdb.org/t/p/original/mYKYwihv940xGyDt2XckkBryNnP.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "trakt": 62,
+        "popcorn": 73,
+        "tmdb": 65,
+        "mdblist": 58
+      }
+    },
+    {
+      "id": "tt0207120",
+      "type": "series",
+      "name": "Spider-Man Unlimited",
+      "poster": "https://image.tmdb.org/t/p/w500/hNdf1WmFil9IV7rabBe6PnAmYnI.jpg",
+      "releaseInfo": "1999",
+      "description": "High-tech web-slinging action set in an imaginative alternate futuristic Earth.",
+      "background": "https://image.tmdb.org/t/p/original/z0szinMWegbR2cH9zIxaBKy2C5b.jpg",
+      "imdbRating": "6.3",
+      "rating": 6.3,
+      "ratings": {
+        "imdb": 6.3,
+        "metacriticuser": 6.5,
+        "trakt": 61,
+        "tomatoes": 50,
+        "popcorn": 64,
+        "tmdb": 75,
+        "mdblist": 60
+      }
+    },
+    {
+      "id": "tt0364774",
+      "type": "series",
+      "name": "Lilo & Stitch",
+      "poster": "https://image.tmdb.org/t/p/w500/hmNpwSKZzStqO4bfOFeYNTn2B7.jpg",
+      "releaseInfo": "2003",
+      "description": "Capturing mischievous alien genetic experiments across sunny tropical Hawaii.",
+      "background": "https://image.tmdb.org/t/p/original/e3F1DhLs90kk1hWZhoTUanrxjMu.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "metacriticuser": 6.9,
+        "trakt": 73,
+        "popcorn": 84,
+        "tmdb": 74,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0465327",
+      "type": "series",
+      "name": "The Emperor's New School",
+      "poster": "https://image.tmdb.org/t/p/w500/g1TlTdWPcofNIklBdInaJFp7NkF.jpg",
+      "releaseInfo": "2006",
+      "description": "Llama transformations and laugh-out-loud slapstick high school adventures.",
+      "background": "https://image.tmdb.org/t/p/original/hibm0a7FMZcVHfskLowF5xLuqtp.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "metacriticuser": 6.4,
+        "trakt": 69,
+        "popcorn": 60,
+        "tmdb": 72,
+        "mdblist": 63
+      }
+    },
+    {
+      "id": "tt0105935",
+      "type": "series",
+      "name": "Aladdin",
+      "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
+      "releaseInfo": "1994",
+      "description": "Enchanting magic carpet rides and mystical Arabian desert mysteries.",
+      "background": "https://image.tmdb.org/t/p/original/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "metacriticuser": 6.8,
+        "trakt": 73,
+        "popcorn": 85,
+        "tmdb": 70,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt0103477",
+      "type": "series",
+      "name": "The Little Mermaid",
+      "poster": "https://image.tmdb.org/t/p/w500/32Tb6HZc8yAWqHesMSMnMozr6pi.jpg",
+      "releaseInfo": "1992",
+      "description": "Charming musical underwater quests with friendly colorful sea creatures.",
+      "background": "https://image.tmdb.org/t/p/original/9XCRhni0n5qbs9CkcOh4TMHiR4J.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "trakt": 70,
+        "popcorn": 85,
+        "tmdb": 70,
+        "mdblist": 73
+      }
+    },
+    {
+      "id": "tt0112197",
+      "type": "series",
+      "name": "Timon & Pumbaa",
+      "poster": "https://image.tmdb.org/t/p/w500/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+      "releaseInfo": "1995",
+      "description": "Worry-free slapstick comedy traveling worldwide with beloved savanna pals.",
+      "background": "https://image.tmdb.org/t/p/original/px5mLaDKXmRAp9MxVGaXswmzDyh.jpg",
+      "imdbRating": "7.1",
+      "rating": 7.1,
+      "ratings": {
+        "imdb": 7.1,
+        "trakt": 72,
+        "popcorn": 68,
+        "tmdb": 72,
+        "mdblist": 70
+      }
+    },
+    {
+      "id": "tt3793630",
+      "type": "series",
+      "name": "The Lion Guard",
+      "poster": "https://image.tmdb.org/t/p/w500/AtDL8ZrOZxW1jakT2R3LcMdLvQD.jpg",
+      "releaseInfo": "2016",
+      "description": "Heroic animal squad keeping peace and harmony in the Pride Lands.",
+      "background": "https://image.tmdb.org/t/p/original/4Hpw6RzaIjEotwc7vLv3cgZ9GST.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "trakt": 68,
+        "popcorn": 70,
+        "tmdb": 76,
+        "mdblist": 58
+      }
+    },
+    {
+      "id": "tt12695540",
+      "type": "series",
+      "name": "Tangled",
+      "poster": "https://image.tmdb.org/t/p/w500/7LSqlgaxzKKG1bprvfxjxWKzqI2.jpg",
+      "releaseInfo": "2017",
+      "description": "Bravery, magic, and heartwarming kingdom adventures with Rapunzel.",
+      "background": "https://image.tmdb.org/t/p/w500/7LSqlgaxzKKG1bprvfxjxWKzqI2.jpg",
+      "imdbRating": "6.5",
+      "rating": 6.5,
+      "ratings": {
+        "imdb": 6.5,
+        "trakt": 80,
+        "popcorn": 83,
+        "tmdb": 20,
+        "mdblist": 0
+      }
+    },
+    {
+      "id": "tt2136138",
+      "type": "series",
+      "name": "Sofia the First",
+      "poster": "https://image.tmdb.org/t/p/w500/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
+      "releaseInfo": "2012",
+      "description": "Delightful royal academy lessons with magical tiaras and classic princesses.",
+      "background": "https://image.tmdb.org/t/p/original/5tLsZoolMwqkCMUwEXYfh61Pajn.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 68,
+        "popcorn": 86,
+        "tmdb": 72,
+        "mdblist": 73
+      }
+    },
+    {
+      "id": "tt13622958",
+      "type": "series",
+      "name": "Baymax!",
+      "poster": "https://image.tmdb.org/t/p/w500/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
+      "releaseInfo": "2022",
+      "description": "Sweet, helpful robot nursing adventures around modern San Fransokyo.",
+      "background": "https://image.tmdb.org/t/p/original/4cc6nqWpwe6V7ivixpcLFWhuiIm.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "trakt": 74,
+        "tomatoes": 86,
+        "popcorn": 57,
+        "tmdb": 75,
+        "letterboxd": 7.2,
+        "mdblist": 72
+      }
+    },
+    {
       "id": "tt11981568",
       "type": "series",
       "name": "Cars on the Road",
       "poster": "https://image.tmdb.org/t/p/w500/6QXirTPUQecr1BAEfgVSXPD1np0.jpg",
       "releaseInfo": "2022",
-      "description": "Lightning McQueen and Mater embark on an entertaining cross-country road trip together.",
+      "description": "Wacky cross-country highway road trips with Lightning McQueen and Mater.",
       "background": "https://image.tmdb.org/t/p/original/u2s4grihC8ayQFf9y9bc7fM7PUq.jpg",
       "imdbRating": "6.9",
       "rating": 6.9,
@@ -1433,7 +2303,7 @@
       "name": "Dug Days",
       "poster": "https://image.tmdb.org/t/p/w500/e5kT33XH2gX7xBFIK1uUJAvU5dj.jpg",
       "releaseInfo": "2021",
-      "description": "The lovable talking dog Dug experiences cute, heartwarming misadventures in his backyard.",
+      "description": "Adorable, laugh-out-loud backyard dog thoughts and puppy mischief.",
       "background": "https://image.tmdb.org/t/p/original/pgWgB8AfFOtwKSSoGYbmWsO5Mfq.jpg",
       "imdbRating": "7.9",
       "rating": 7.9,
@@ -1449,119 +2319,24 @@
       }
     },
     {
-      "id": "tt13622958",
+      "id": "tt10167284",
       "type": "series",
-      "name": "Baymax!",
-      "poster": "https://image.tmdb.org/t/p/w500/muzgYvvFniQnwiTdAvfMCEkHsT4.jpg",
-      "releaseInfo": "2022",
-      "description": "Gentle inflatable healthcare robot Baymax helps everyday city citizens heal with kindness.",
-      "background": "https://image.tmdb.org/t/p/original/4cc6nqWpwe6V7ivixpcLFWhuiIm.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
+      "name": "Forky Asks a Question",
+      "poster": "https://image.tmdb.org/t/p/w500/kd8Tuc1110dkhdWELC3APLvIJOK.jpg",
+      "releaseInfo": "2019",
+      "description": "Curious, silly, and funny answers to life's biggest little questions.",
+      "background": "https://image.tmdb.org/t/p/original/kdnIvDYDXTSJeEtEVzihVl7VtKu.jpg",
+      "imdbRating": "6.5",
+      "rating": 6.5,
       "ratings": {
-        "imdb": 7.2,
-        "trakt": 74,
-        "tomatoes": 86,
-        "popcorn": 57,
-        "tmdb": 75,
-        "letterboxd": 7.2,
-        "mdblist": 72
-      }
-    },
-    {
-      "id": "tt13622956",
-      "type": "series",
-      "name": "Zootopia+",
-      "poster": "https://image.tmdb.org/t/p/w500/inzPPPr2BsE92m4rHhQn3sf2yPk.jpg",
-      "releaseInfo": "2022",
-      "description": "Bite-sized comedy shorts follow quirky animal citizens across various mammal metropolis districts.",
-      "background": "https://image.tmdb.org/t/p/original/kq4IbjT5LRWVHEafDzLVZZEAf0O.jpg",
-      "imdbRating": "6.8",
-      "rating": 6.8,
-      "ratings": {
-        "imdb": 6.8,
-        "trakt": 70,
-        "tomatoes": 100,
-        "popcorn": 65,
-        "tmdb": 71,
-        "letterboxd": 6.8,
-        "mdblist": 74
-      }
-    },
-    {
-      "id": "tt0364774",
-      "type": "series",
-      "name": "Lilo & Stitch",
-      "poster": "https://image.tmdb.org/t/p/w500/hmNpwSKZzStqO4bfOFeYNTn2B7.jpg",
-      "releaseInfo": "2003",
-      "description": "Catching and rehabilitating mischievous alien genetic experiments brings heartwarming Hawaiian family fun.",
-      "background": "https://image.tmdb.org/t/p/original/e3F1DhLs90kk1hWZhoTUanrxjMu.jpg",
-      "imdbRating": "6.8",
-      "rating": 6.8,
-      "ratings": {
-        "imdb": 6.8,
-        "metacriticuser": 6.9,
-        "trakt": 73,
-        "popcorn": 84,
-        "tmdb": 74,
-        "mdblist": 74
-      }
-    },
-    {
-      "id": "tt0108783",
-      "type": "series",
-      "name": "Gargoyles",
-      "poster": "https://image.tmdb.org/t/p/w500/yDTZYbiRUapeWRJL6EU3ZtLUAYA.jpg",
-      "releaseInfo": "1994",
-      "description": "Ancient stone warriors awaken to protect modern Manhattan in dark, thrilling adventures.",
-      "background": "https://image.tmdb.org/t/p/original/2HZuIQfSTcay8eoVIqeaGEwUWaB.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "metacriticuser": 8.9,
-        "trakt": 80,
-        "popcorn": 84,
-        "tmdb": 80,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt0098924",
-      "type": "series",
-      "name": "TaleSpin",
-      "poster": "https://image.tmdb.org/t/p/w500/gObO6CMSRbQNehvJyF4CwOHC5VI.jpg",
-      "releaseInfo": "1990",
-      "description": "Daredevil seaplane cargo deliveries battle air pirates in high-flying tropical skies.",
-      "background": "https://image.tmdb.org/t/p/original/pxMzrCToVhp0VEyNFh1JZMVxJ2M.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
-      "ratings": {
-        "imdb": 7.5,
-        "metacriticuser": 8.1,
-        "trakt": 73,
-        "popcorn": 67,
-        "tmdb": 73,
-        "mdblist": 71
-      }
-    },
-    {
-      "id": "tt0101076",
-      "type": "series",
-      "name": "Darkwing Duck",
-      "poster": "https://image.tmdb.org/t/p/w500/1gJMSXS0gwM8gDJnzVSITcxbQc.jpg",
-      "releaseInfo": "1991",
-      "description": "A bumbling, egotistical masked mallard fights bizarre supervillains with gas guns and gadgets.",
-      "background": "https://image.tmdb.org/t/p/original/kijrwXzg2LayIFUJIreIgT1iyeh.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "metacriticuser": 8.5,
-        "trakt": 74,
-        "popcorn": 94,
-        "tmdb": 74,
-        "mdblist": 79
+        "imdb": 6.5,
+        "metacritic": 64,
+        "metacriticuser": 5.7,
+        "trakt": 63,
+        "tomatoes": 85,
+        "popcorn": 62,
+        "tmdb": 47,
+        "mdblist": 47
       }
     },
     {
@@ -1570,7 +2345,7 @@
       "name": "The Proud Family",
       "poster": "https://image.tmdb.org/t/p/w500/wcfbfActZ9VZ3anFqe3YYNWOHsG.jpg",
       "releaseInfo": "2001",
-      "description": "Relatable family chaos, eccentric relatives, and teen friendships spark laughs and lessons.",
+      "description": "Relatable, energetic family comedy with wacky friends and memorable tunes.",
       "background": "https://image.tmdb.org/t/p/original/1HZpsTp3N8QQDSNDu5yEmBAb7s1.jpg",
       "imdbRating": "6.6",
       "rating": 6.6,
@@ -1588,7 +2363,7 @@
       "name": "The Proud Family: Louder and Prouder",
       "poster": "https://image.tmdb.org/t/p/w500/iCJm3sBf6QfRwJvSJSGvn5GdPZN.jpg",
       "releaseInfo": "2022",
-      "description": "Modernized family adventures bring snappy contemporary humor and positive, vibrant life lessons.",
+      "description": "Modern family misadventures full of heart, laughs, and catchy music.",
       "background": "https://image.tmdb.org/t/p/original/xkiVOPSXWB1qKHVEC5leq7RoXQl.jpg",
       "imdbRating": "3.3",
       "rating": 3.3,
@@ -1602,768 +2377,114 @@
       }
     },
     {
-      "id": "tt5439480",
+      "id": "tt0816401",
       "type": "series",
-      "name": "Milo Murphy's Law",
-      "poster": "https://image.tmdb.org/t/p/w500/cUoMoeOm2ALLtPrbP4WwEzj4lO3.jpg",
-      "releaseInfo": "2016",
-      "description": "Disaster strikes constantly around optimistic Milo, turning daily life into thrilling adventures.",
-      "background": "https://image.tmdb.org/t/p/original/qqYXPgDiYtcjaTGQ6l6BfWtVjNK.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
+      "name": "The Replacements",
+      "poster": "https://image.tmdb.org/t/p/w500/dEzojA3nQF5zhBGVRdx16EF8OZj.jpg",
+      "releaseInfo": "2006",
+      "description": "Magical spy phone swaps bringing hilarious new parental figures home.",
+      "background": "https://image.tmdb.org/t/p/original/lPAmzKTyRBcsF3n3R0KGifGCHXH.jpg",
+      "imdbRating": "5.9",
+      "rating": 5.9,
       "ratings": {
-        "imdb": 7.5,
-        "trakt": 74,
-        "popcorn": 87,
-        "tmdb": 74,
+        "imdb": 5.9,
+        "trakt": 62,
+        "popcorn": 86,
+        "tmdb": 66,
+        "mdblist": 57
+      }
+    },
+    {
+      "id": "tt1600757",
+      "type": "series",
+      "name": "Kick Buttowski: Suburban Daredevil",
+      "poster": "https://image.tmdb.org/t/p/w500/fkkpMA6EBCxwVP7niDeJVlRACp3.jpg",
+      "releaseInfo": "2010",
+      "description": "High-octane stunt riding and epic daredevil backyard ambition.",
+      "background": "https://image.tmdb.org/t/p/original/gzoDeOxJ1mvtoBQdk94l5HzVil2.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "trakt": 70,
+        "popcorn": 92,
+        "tmdb": 81,
+        "mdblist": 77
+      }
+    },
+    {
+      "id": "tt0429305",
+      "type": "series",
+      "name": "American Dragon: Jake Long",
+      "poster": "https://image.tmdb.org/t/p/w500/sAgoJOdvuMa3DD0JDpos9bdaF9S.jpg",
+      "releaseInfo": "2005",
+      "description": "Exciting secret dragon transformations protecting magical New York City.",
+      "background": "https://image.tmdb.org/t/p/original/5LU77x2BK2IFn0hhyA8GbqjzMt4.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "metacriticuser": 6.7,
+        "trakt": 71,
+        "popcorn": 63,
+        "tmdb": 78,
         "mdblist": 69
       }
     },
     {
-      "id": "tt2252938",
+      "id": "tt2341339",
       "type": "series",
-      "name": "Wander Over Yonder",
-      "poster": "https://image.tmdb.org/t/p/w500/ow88KmFUXMb6S4EKOWyTBy8ta7O.jpg",
-      "releaseInfo": "2013",
-      "description": "An overly optimistic space traveler spreads cheerful friendship across the galaxy despite villains.",
-      "background": "https://image.tmdb.org/t/p/original/1Be0q7wRrSADtXTQueGWOggxpEm.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
+      "name": "Randy Cunningham: 9th Grade Ninja",
+      "poster": "https://image.tmdb.org/t/p/w500/uy864Z278ijIfCxQGmPMSp6eKkP.jpg",
+      "releaseInfo": "2012",
+      "description": "Super ninja suit battles against evil high school sorcery.",
+      "background": "https://image.tmdb.org/t/p/original/sPt4zHJYBfRAJVdUfbedzKCOU1q.jpg",
+      "imdbRating": "6.7",
+      "rating": 6.7,
       "ratings": {
-        "imdb": 7.4,
-        "trakt": 76,
-        "popcorn": 90,
-        "tmdb": 75,
-        "mdblist": 68
-      }
-    },
-    {
-      "id": "tt2758770",
-      "type": "series",
-      "name": "Star vs. the Forces of Evil",
-      "poster": "https://image.tmdb.org/t/p/w500/dKFL1AOdKNoazqZDg1zq2z69Lx1.jpg",
-      "releaseInfo": "2015",
-      "description": "An energetic magical princess battles monster forces while living with an Earth family.",
-      "background": "https://image.tmdb.org/t/p/original/2UElp7Dkm3SiB9ZEdKEWNmAOijB.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "trakt": 79,
-        "popcorn": 80,
-        "tmdb": 83,
-        "mdblist": 80
-      }
-    },
-    {
-      "id": "tt1751105",
-      "type": "series",
-      "name": "My Little Pony: Friendship Is Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
-      "releaseInfo": "2010",
-      "description": "Magical ponies learn valuable interpersonal lessons about kindness, honesty, and loyalty.",
-      "background": "https://image.tmdb.org/t/p/original/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
-      "imdbRating": "7.8",
-      "rating": 7.8,
-      "ratings": {
-        "imdb": 7.8,
-        "trakt": 73,
-        "popcorn": 78,
+        "imdb": 6.7,
+        "trakt": 70,
+        "popcorn": 75,
         "tmdb": 82,
-        "mdblist": 77
-      }
-    },
-    {
-      "id": "tt1105469",
-      "type": "series",
-      "name": "Super Why!",
-      "poster": "https://image.tmdb.org/t/p/w500/lJttSVfKx56a2wN2pg2yR4IHzwy.jpg",
-      "releaseInfo": "2007",
-      "description": "Fairytale superhero kids jump into storybooks to solve problems through reading mastery.",
-      "background": "https://image.tmdb.org/t/p/original/U9VKLLo9IeQU1aQAOA6s4Na5Pc.jpg",
-      "imdbRating": "6.1",
-      "rating": 6.1,
-      "ratings": {
-        "imdb": 6.1,
-        "trakt": 53,
-        "popcorn": 68,
-        "tmdb": 72,
-        "mdblist": 39
-      }
-    },
-    {
-      "id": "tt0439349",
-      "type": "series",
-      "name": "The Backyardigans",
-      "poster": "https://image.tmdb.org/t/p/w500/dIB32UlWZ81M2HDtQVp72LGq8v8.jpg",
-      "releaseInfo": "2004",
-      "description": "Imaginative backyard pretend play transforms five animal pals into musical genre adventures.",
-      "background": "https://image.tmdb.org/t/p/original/fLI3GFGDjYXIXO5ehdQkeE0zeS0.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "metacriticuser": 7.6,
-        "trakt": 62,
-        "popcorn": 69,
-        "tmdb": 80,
-        "mdblist": 66
-      }
-    },
-    {
-      "id": "tt9288860",
-      "type": "series",
-      "name": "Trash Truck",
-      "poster": "https://image.tmdb.org/t/p/w500/5uY9N0H4m0HCHaOJTgkD4Mz5g2f.jpg",
-      "releaseInfo": "2020",
-      "description": "Heartwarming childhood friendship between an adventurous little boy and a giant garbage truck.",
-      "background": "https://image.tmdb.org/t/p/original/73Y7FV2Qf7rrE022vrCzoamQJFY.jpg",
-      "imdbRating": "8.6",
-      "rating": 8.6,
-      "ratings": {
-        "imdb": 8.6,
-        "trakt": 68,
-        "popcorn": 100,
-        "tmdb": 63,
-        "mdblist": 40
-      }
-    },
-    {
-      "id": "tt19382854",
-      "type": "series",
-      "name": "Not Quite Narwhal",
-      "poster": "https://image.tmdb.org/t/p/w500/ldlcEzhWtVIrX1YGmkQsWHC8FmY.jpg",
-      "releaseInfo": "2023",
-      "description": "A sweet creature discovers he belongs happily to both narwhal and unicorn families.",
-      "background": "https://image.tmdb.org/t/p/original/hq0t8s5tY7TgtZBUBg0J6WdnNAV.jpg",
-      "imdbRating": "6.3",
-      "rating": 6.3,
-      "ratings": {
-        "imdb": 6.3,
-        "trakt": 48,
-        "popcorn": 100,
-        "tmdb": 67,
-        "mdblist": 32
-      }
-    },
-    {
-      "id": "tt21942724",
-      "type": "series",
-      "name": "Slumberkins",
-      "poster": "https://image.tmdb.org/t/p/w500/u2IiG2DF5KGrXnpKXtZKAuRbTRA.jpg",
-      "releaseInfo": "2022",
-      "description": "Charming Jim Henson puppets teach emotional literacy and self-soothing techniques to preschoolers.",
-      "background": "https://image.tmdb.org/t/p/original/qVAflzDOKTLkqj340DbkX8i3TMt.jpg",
-      "imdbRating": "8.5",
-      "rating": 8.5,
-      "ratings": {
-        "imdb": 8.5,
-        "trakt": 52,
-        "popcorn": 88,
-        "tmdb": 75,
-        "mdblist": 0
-      }
-    },
-    {
-      "id": "tt12397680",
-      "type": "series",
-      "name": "Fraggle Rock: Back to the Rock",
-      "poster": "https://image.tmdb.org/t/p/w500/p8gN7DQMUTRXj9tnkhoCpOXu7vH.jpg",
-      "releaseInfo": "2022",
-      "description": "Joyful musical puppet celebrations explore subterranean caves and cross-cultural friendship and harmony.",
-      "background": "https://image.tmdb.org/t/p/original/d4Nb1ZUI4A5cRZKvuio75pBv5Cx.jpg",
-      "imdbRating": "7.9",
-      "rating": 7.9,
-      "ratings": {
-        "imdb": 7.9,
-        "metacritic": 89,
-        "metacriticuser": 6.5,
-        "trakt": 71,
-        "tomatoes": 100,
-        "popcorn": 87,
-        "tmdb": 78,
-        "mdblist": 58
-      }
-    },
-    {
-      "id": "tt0074028",
-      "type": "series",
-      "name": "The Muppet Show",
-      "poster": "https://image.tmdb.org/t/p/w500/6UNPGS6RCmChcZO0ehouZRFiVRs.jpg",
-      "releaseInfo": "1976",
-      "description": "Timeless vaudeville chaos, celebrity guests, and hilarious puppet sketches entertain the whole family.",
-      "background": "https://image.tmdb.org/t/p/original/9UyPl2zR9dckpnmBWP6Xz4E6P3G.jpg",
-      "imdbRating": "8.4",
-      "rating": 8.4,
-      "ratings": {
-        "imdb": 8.4,
-        "metacriticuser": 8.2,
-        "trakt": 80,
-        "tomatoes": 100,
-        "popcorn": 90,
-        "tmdb": 79,
-        "mdblist": 86
-      }
-    },
-    {
-      "id": "tt10857210",
-      "type": "series",
-      "name": "Muppets Now",
-      "poster": "https://image.tmdb.org/t/p/w500/vLVG99uRkETkMQkh5tN82S1CByI.jpg",
-      "releaseInfo": "2020",
-      "description": "Unscripted, modern streaming antics feature Kermit, Piggy, and friends in chaotic segments.",
-      "background": "https://image.tmdb.org/t/p/original/pUG8saIHhLOakv7VOdGJndNbBEE.jpg",
-      "imdbRating": "5.9",
-      "rating": 5.9,
-      "ratings": {
-        "imdb": 5.9,
-        "metacritic": 68,
-        "metacriticuser": 5.9,
-        "trakt": 55,
-        "tomatoes": 70,
-        "popcorn": 47,
-        "tmdb": 59,
-        "mdblist": 49
-      }
-    },
-    {
-      "id": "tt7042146",
-      "type": "series",
-      "name": "Carmen Sandiego",
-      "poster": "https://image.tmdb.org/t/p/w500/jpis9X6awQ1X5MBm9eHRUc0N0pu.jpg",
-      "releaseInfo": "2019",
-      "description": "A master thief steals back stolen historic artifacts while teaching globe-trotting geography.",
-      "background": "https://image.tmdb.org/t/p/original/rpouileCT7DFfMbJoWQfOST1O8U.jpg",
-      "imdbRating": "7.9",
-      "rating": 7.9,
-      "ratings": {
-        "imdb": 7.9,
-        "metacriticuser": 8.4,
-        "trakt": 78,
-        "popcorn": 95,
-        "tmdb": 79,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt13206602",
-      "type": "series",
-      "name": "The Snoopy Show",
-      "poster": "https://image.tmdb.org/t/p/w500/qgB5CZwqrnZ99f8NHUL7ogPrgi3.jpg",
-      "releaseInfo": "2021",
-      "description": "The world's most imaginative beagle lives out vivid, joyful daydreams with Woodstock.",
-      "background": "https://image.tmdb.org/t/p/original/o04090TAInK18zXAkp71Duq8Qbx.jpg",
-      "imdbRating": "8.1",
-      "rating": 8.1,
-      "ratings": {
-        "imdb": 8.1,
-        "metacritic": 73,
-        "trakt": 74,
-        "popcorn": 89,
-        "tmdb": 78,
-        "mdblist": 60
-      }
-    },
-    {
-      "id": "tt10659366",
-      "type": "series",
-      "name": "Snoopy in Space",
-      "poster": "https://image.tmdb.org/t/p/w500/ssAYRDytRsA8S0TAYMrr8dJgrlT.jpg",
-      "releaseInfo": "2019",
-      "description": "Snoopy fulfills his dream of becoming a NASA astronaut exploring interstellar science.",
-      "background": "https://image.tmdb.org/t/p/original/rKAMgHfUpT7Xc5jFMOuG9G6jumG.jpg",
-      "imdbRating": "7.5",
-      "rating": 7.5,
-      "ratings": {
-        "imdb": 7.5,
-        "trakt": 73,
-        "tomatoes": 100,
-        "popcorn": 85,
-        "tmdb": 76,
-        "mdblist": 62
-      }
-    },
-    {
-      "id": "tt14035218",
-      "type": "series",
-      "name": "Waffles + Mochi",
-      "poster": "https://image.tmdb.org/t/p/w500/oPpA8DMcMThacHlAo5az83WxwBr.jpg",
-      "releaseInfo": "2021",
-      "description": "Puppet kitchen adventurers travel the globe learning how wonderful food ingredients grow.",
-      "background": "https://image.tmdb.org/t/p/original/6YiBTAPjp9ia7tsxDbcc4xQ2SgB.jpg",
-      "imdbRating": "7.1",
-      "rating": 7.1,
-      "ratings": {
-        "imdb": 7.1,
-        "metacritic": 82,
-        "trakt": 65,
-        "tomatoes": 95,
-        "popcorn": 64,
-        "tmdb": 69,
         "mdblist": 54
       }
     },
     {
-      "id": "tt3900614",
+      "id": "tt6779076",
       "type": "series",
-      "name": "Odd Squad",
-      "poster": "https://image.tmdb.org/t/p/w500/yRVaHKUbUF7e97po0fulgG4yM3h.jpg",
-      "releaseInfo": "2014",
-      "description": "Kid agents solve intensely absurd paranormal cases using elementary mathematics and logic.",
-      "background": "https://image.tmdb.org/t/p/original/4PehC4usZ8PoChlUP3Y5TI4KaQF.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
-      "ratings": {
-        "imdb": 7.3,
-        "trakt": 68,
-        "popcorn": 78,
-        "tmdb": 67,
-        "mdblist": 49
-      }
-    },
-    {
-      "id": "tt11004134",
-      "type": "series",
-      "name": "Ghostwriter",
-      "poster": "https://image.tmdb.org/t/p/w500/cylPAXqLws5yM9oJa47MsHItBy8.jpg",
-      "releaseInfo": "2019",
-      "description": "Literary characters escape into the real world, prompting young sleuths to read clues.",
-      "background": "https://image.tmdb.org/t/p/original/fCxjr9HRpZnE1f9IfYrDUBQHQCR.jpg",
-      "imdbRating": "5.9",
-      "rating": 5.9,
-      "ratings": {
-        "imdb": 5.9,
-        "metacriticuser": 6.0,
-        "trakt": 67,
-        "popcorn": 84,
-        "tmdb": 73,
-        "mdblist": 52
-      }
-    },
-    {
-      "id": "tt8690518",
-      "type": "series",
-      "name": "The Baby-Sitters Club",
-      "poster": "https://image.tmdb.org/t/p/w500/afyG6cPl0jeV3SwNwyZxRG0Q9wd.jpg",
-      "releaseInfo": "2020",
-      "description": "Warm, empowering friendships and entrepreneurship guide a tight-knit group of young teens.",
-      "background": "https://image.tmdb.org/t/p/original/lNt9YMy8kBg7D7aqnIcKRqu5Jnd.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
-      "ratings": {
-        "imdb": 7.3,
-        "metacritic": 87,
-        "metacriticuser": 7.1,
-        "trakt": 72,
-        "tomatoes": 100,
-        "popcorn": 76,
-        "tmdb": 79,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt4834206",
-      "type": "series",
-      "name": "A Series of Unfortunate Events",
-      "poster": "https://image.tmdb.org/t/p/w500/qg7WXAatXyQq6zO3SnWnRJEayeZ.jpg",
+      "name": "Star Wars: Forces of Destiny",
+      "poster": "https://image.tmdb.org/t/p/w500/7xe9Hx4sVxuRa3uPGXYvPclTcnq.jpg",
       "releaseInfo": "2017",
-      "description": "Clever orphan siblings outsmart their eccentric, disguised villainous guardian with immense wit.",
-      "background": "https://image.tmdb.org/t/p/original/scQYe3wMt98baZAPhuBcewEqns7.jpg",
-      "imdbRating": "7.7",
-      "rating": 7.7,
+      "description": "Inspiring galactic heroics spotlighting iconic Star Wars female leaders.",
+      "background": "https://image.tmdb.org/t/p/original/iHfyFYYFtceiJ5Zq7S6qMpmRggm.jpg",
+      "imdbRating": "5.4",
+      "rating": 5.4,
       "ratings": {
-        "imdb": 7.7,
-        "metacritic": 81,
-        "trakt": 76,
-        "tomatoes": 96,
-        "popcorn": 87,
-        "tmdb": 74,
-        "mdblist": 81
+        "imdb": 5.4,
+        "trakt": 56,
+        "popcorn": 38,
+        "tmdb": 52,
+        "mdblist": 45
       }
     },
     {
-      "id": "tt5421602",
+      "id": "tt7018644",
       "type": "series",
-      "name": "Anne with an E",
-      "poster": "https://image.tmdb.org/t/p/w500/6P6tXhjT5tK3qOXzxF9OMLlG7iz.jpg",
-      "releaseInfo": "2017",
-      "description": "A spirited, imaginative orphan girl transforms a rural community with passion and optimism.",
-      "background": "https://image.tmdb.org/t/p/original/70YdbMELM4b8x8VXjlubymb2bQ0.jpg",
-      "imdbRating": "8.6",
-      "rating": 8.6,
-      "ratings": {
-        "imdb": 8.6,
-        "metacritic": 79,
-        "metacriticuser": 7.7,
-        "trakt": 86,
-        "tomatoes": 63,
-        "popcorn": 91,
-        "tmdb": 86,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "releaseInfo": "2023",
-      "description": "A modern demigod embarks on a quest across America to prevent mythological war.",
-      "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "imdbRating": "7.0",
-      "rating": 7.0,
-      "ratings": {
-        "imdb": 7.0,
-        "metacritic": 73,
-        "metacriticuser": 7.1,
-        "trakt": 75,
-        "tomatoes": 97,
-        "popcorn": 87,
-        "tmdb": 72,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt11875316",
-      "type": "series",
-      "name": "The Mysterious Benedict Society",
-      "poster": "https://image.tmdb.org/t/p/w500/1DVum8mKqi1YNwtSpix1kSOV5d4.jpg",
-      "releaseInfo": "2021",
-      "description": "Gifted orphan kids use their unique intellects to foil an insidious global telepathic plot.",
-      "background": "https://image.tmdb.org/t/p/original/7tYEwnG9c8lk4JQD5xWxWHMDx3.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "metacritic": 66,
-        "metacriticuser": 6.5,
-        "trakt": 74,
-        "tomatoes": 86,
-        "popcorn": 88,
-        "tmdb": 75,
-        "mdblist": 77
-      }
-    },
-    {
-      "id": "tt3007572",
-      "type": "series",
-      "name": "Locke & Key",
-      "poster": "https://image.tmdb.org/t/p/w500/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
-      "releaseInfo": "2020",
-      "description": "Magical keys unlock mind-bending house powers, blending fantasy mystery with family adventure.",
-      "background": "https://image.tmdb.org/t/p/original/nYxqUQaYGUv3pgMfe9BQ2WtUMQu.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
-      "ratings": {
-        "imdb": 7.3,
-        "metacritic": 61,
-        "metacriticuser": 6.6,
-        "trakt": 74,
-        "tomatoes": 68,
-        "popcorn": 56,
-        "tmdb": 77,
-        "mdblist": 68
-      }
-    },
-    {
-      "id": "tt12809988",
-      "type": "series",
-      "name": "Sweet Tooth",
-      "poster": "https://image.tmdb.org/t/p/w500/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg",
-      "releaseInfo": "2021",
-      "description": "A charming deer-boy journeys across a post-apocalyptic world seeking home and family.",
-      "background": "https://image.tmdb.org/t/p/original/xpba0Dxz3sxV3QgYLR8UIe1LAAX.jpg",
-      "imdbRating": "7.7",
-      "rating": 7.7,
-      "ratings": {
-        "imdb": 7.7,
-        "metacritic": 77,
-        "metacriticuser": 7.0,
-        "trakt": 76,
-        "tomatoes": 92,
-        "popcorn": 78,
-        "tmdb": 77,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt5232792",
-      "type": "series",
-      "name": "Lost in Space",
-      "poster": "https://image.tmdb.org/t/p/w500/y8NJnTXzb4rio9uvVYFVrXEMofU.jpg",
+      "name": "Grown-ish",
+      "poster": "https://image.tmdb.org/t/p/w500/nq09OaG43ZESp8uwdkFEBC7iFbk.jpg",
       "releaseInfo": "2018",
-      "description": "A resilient family survives alien planets and space hazards with ingenuity and courage.",
-      "background": "https://image.tmdb.org/t/p/original/tJAGIHi7tzyVwOhfuoLkJPubj3b.jpg",
-      "imdbRating": "7.3",
-      "rating": 7.3,
+      "description": "Fun coming-of-age campus comedy about growing up and independence.",
+      "background": "https://image.tmdb.org/t/p/original/6kFHosHtE5cUYt2Jq4DuSPYYz2t.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
       "ratings": {
-        "imdb": 7.3,
-        "metacritic": 58,
-        "metacriticuser": 6.3,
-        "trakt": 75,
-        "tomatoes": 84,
-        "popcorn": 78,
-        "tmdb": 74,
-        "mdblist": 73
-      }
-    },
-    {
-      "id": "tt7826108",
-      "type": "series",
-      "name": "Raising Dion",
-      "poster": "https://image.tmdb.org/t/p/w500/nydKXBiLn4vpL1d5o1utbPKYdii.jpg",
-      "releaseInfo": "2019",
-      "description": "A protective mom navigates the challenges of raising a young son with burgeoning superpowers.",
-      "background": "https://image.tmdb.org/t/p/original/nn37nj8LsJLmhxZIZWhVFzuiwVr.jpg",
-      "imdbRating": "7.1",
-      "rating": 7.1,
-      "ratings": {
-        "imdb": 7.1,
-        "metacritic": 61,
+        "imdb": 6.6,
+        "metacritic": 71,
         "metacriticuser": 5.1,
-        "trakt": 71,
-        "tomatoes": 91,
-        "popcorn": 53,
-        "tmdb": 75,
-        "mdblist": 70
-      }
-    },
-    {
-      "id": "tt3952746",
-      "type": "series",
-      "name": "Just Add Magic",
-      "poster": "https://image.tmdb.org/t/p/w500/v7olj5StoSFVsgkBhOihDaR56eJ.jpg",
-      "releaseInfo": "2015",
-      "description": "Three best friends cook magical recipes from a mystical cookbook to solve mysteries.",
-      "background": "https://image.tmdb.org/t/p/original/fPksNJggRWtEvgcaKccYMZEYrug.jpg",
-      "imdbRating": "8.3",
-      "rating": 8.3,
-      "ratings": {
-        "imdb": 8.3,
-        "trakt": 77,
-        "popcorn": 98,
-        "tmdb": 77,
-        "mdblist": 77
-      }
-    },
-    {
-      "id": "tt3496764",
-      "type": "series",
-      "name": "Gortimer Gibbon's Life on Normal Street",
-      "poster": "https://image.tmdb.org/t/p/w500/7rg22mGHtJkirhVEOTbcxTdWiqB.jpg",
-      "releaseInfo": "2014",
-      "description": "Suburban middle-school friends experience gentle magical realism and deep bonds of growing up.",
-      "background": "https://image.tmdb.org/t/p/original/tmUC8gjuJ2GSXAvq5ZrMOgN8xSv.jpg",
-      "imdbRating": "8.3",
-      "rating": 8.3,
-      "ratings": {
-        "imdb": 8.3,
-        "metacritic": 76,
-        "metacriticuser": 8.1,
-        "trakt": 78,
-        "popcorn": 100,
-        "tmdb": 83,
-        "mdblist": 58
-      }
-    },
-    {
-      "id": "tt11252090",
-      "type": "series",
-      "name": "The Hardy Boys",
-      "poster": "https://image.tmdb.org/t/p/w500/zO24XYR7pxsRHJJG9zzA5SRz48B.jpg",
-      "releaseInfo": "2020",
-      "description": "Brothers investigate dark town secrets and unexplained mysteries in this classic detective adaptation.",
-      "background": "https://image.tmdb.org/t/p/original/ds3ioEzMhugec5rw2HkMnReahAZ.jpg",
-      "imdbRating": "7.0",
-      "rating": 7.0,
-      "ratings": {
-        "imdb": 7.0,
-        "trakt": 68,
-        "popcorn": 76,
-        "tmdb": 72,
-        "mdblist": 68
-      }
-    },
-    {
-      "id": "tt10473306",
-      "type": "series",
-      "name": "Are You Afraid of the Dark?",
-      "poster": "https://image.tmdb.org/t/p/w500/3WUw41k7F0KClpJMyvwBgVVRmbb.jpg",
-      "releaseInfo": "2019",
-      "description": "Kid members of the Midnight Society face thrilling, spooky supernatural curses together.",
-      "background": "https://image.tmdb.org/t/p/original/2s6eEUCzGhRl0yef4VGcHNKpKvy.jpg",
-      "imdbRating": "7.1",
-      "rating": 7.1,
-      "ratings": {
-        "imdb": 7.1,
-        "trakt": 69,
-        "popcorn": 77,
-        "tmdb": 76,
+        "trakt": 64,
+        "popcorn": 45,
+        "tmdb": 78,
         "mdblist": 64
-      }
-    },
-    {
-      "id": "tt0111987",
-      "type": "series",
-      "name": "Goosebumps",
-      "poster": "https://image.tmdb.org/t/p/w500/km7uuxaU4mzp49Hpt5hxnLx7p6F.jpg",
-      "releaseInfo": "1995",
-      "description": "Campy, spooky episodic horror tales feature living dummies, monsters, and twist endings.",
-      "background": "https://image.tmdb.org/t/p/original/gN3gG8m1QfdKiQ5crRO5a0J7ObL.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "metacriticuser": 5.7,
-        "trakt": 72,
-        "popcorn": 87,
-        "tmdb": 80,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt10329642",
-      "type": "series",
-      "name": "Secrets of Sulphur Springs",
-      "poster": "https://image.tmdb.org/t/p/w500/30MqitTOgIfeOhvwdMHkrM9p5mD.jpg",
-      "releaseInfo": "2021",
-      "description": "A secret time-travel portal inside a haunted hotel reveals town mysteries across decades.",
-      "background": "https://image.tmdb.org/t/p/original/naudQkDg4MY2OFlYLBFU8Gq18Yt.jpg",
-      "imdbRating": "7.6",
-      "rating": 7.6,
-      "ratings": {
-        "imdb": 7.6,
-        "metacriticuser": 6.1,
-        "trakt": 75,
-        "popcorn": 90,
-        "tmdb": 80,
-        "mdblist": 75
-      }
-    },
-    {
-      "id": "tt11238096",
-      "type": "series",
-      "name": "Big Shot",
-      "poster": "https://image.tmdb.org/t/p/w500/yBFqTVoQsFg53ein34BKbn7SU8Z.jpg",
-      "releaseInfo": "2021",
-      "description": "A fiery basketball coach learns emotional growth while guiding a dedicated girls' high-school team.",
-      "background": "https://image.tmdb.org/t/p/original/oNw5yVJLF8ouKHjXZlIVhseVcyv.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
-      "ratings": {
-        "imdb": 7.4,
-        "metacritic": 65,
-        "metacriticuser": 7.8,
-        "trakt": 71,
-        "tomatoes": 78,
-        "popcorn": 86,
-        "tmdb": 78,
-        "mdblist": 75
-      }
-    },
-    {
-      "id": "tt7939768",
-      "type": "series",
-      "name": "The Mighty Ducks: Game Changers",
-      "poster": "https://image.tmdb.org/t/p/w500/ohfKOxy4028jm2XQL7Wy6cVMKhm.jpg",
-      "releaseInfo": "2021",
-      "description": "Underdog youth hockey players build confidence, team spirit, and fun on the ice.",
-      "background": "https://image.tmdb.org/t/p/original/69I9hAcwE8KZPZxtbOB7zZ6Z9BY.jpg",
-      "imdbRating": "7.2",
-      "rating": 7.2,
-      "ratings": {
-        "imdb": 7.2,
-        "metacritic": 72,
-        "metacriticuser": 4.7,
-        "trakt": 70,
-        "tomatoes": 87,
-        "popcorn": 68,
-        "tmdb": 78,
-        "mdblist": 73
-      }
-    },
-    {
-      "id": "tt17047510",
-      "type": "series",
-      "name": "The Santa Clauses",
-      "poster": "https://image.tmdb.org/t/p/w500/fWTQBoKfGdn6n2UaD7TQp9WxeHO.jpg",
-      "releaseInfo": "2022",
-      "description": "Scott Calvin searches for a worthy successor to keep North Pole holiday magic thriving.",
-      "background": "https://image.tmdb.org/t/p/original/wDXz9MtI5yNNC7R8LF02rk1BXJR.jpg",
-      "imdbRating": "6.4",
-      "rating": 6.4,
-      "ratings": {
-        "imdb": 6.4,
-        "metacritic": 55,
-        "metacriticuser": 4.3,
-        "trakt": 65,
-        "tomatoes": 57,
-        "popcorn": 65,
-        "tmdb": 70,
-        "mdblist": 62
-      }
-    },
-    {
-      "id": "tt12580982",
-      "type": "series",
-      "name": "National Treasure: Edge of History",
-      "poster": "https://image.tmdb.org/t/p/w500/9VW8wF6KpG01fMY4erZ9bw7A4Er.jpg",
-      "releaseInfo": "2022",
-      "description": "Clever puzzle-solving friends hunt for historic treasures hidden across North American landmarks.",
-      "background": "https://image.tmdb.org/t/p/original/rAZj3toS3GErvpRgoK4R4fFaGFq.jpg",
-      "imdbRating": "5.8",
-      "rating": 5.8,
-      "ratings": {
-        "imdb": 5.8,
-        "metacritic": 46,
-        "metacriticuser": 2.5,
-        "trakt": 62,
-        "tomatoes": 38,
-        "popcorn": 48,
-        "tmdb": 67,
-        "mdblist": 53
-      }
-    },
-    {
-      "id": "tt10183988",
-      "type": "series",
-      "name": "Julie and the Phantoms",
-      "poster": "https://image.tmdb.org/t/p/w500/m6uNY62Rx6gpUkC7urCOrOTlaj2.jpg",
-      "releaseInfo": "2020",
-      "description": "Catchy pop-rock music and ghostly bandmates help a teen singer reclaim her passion.",
-      "background": "https://image.tmdb.org/t/p/original/zIML9hklxKu9qbESWrSPwD25f4H.jpg",
-      "imdbRating": "8.4",
-      "rating": 8.4,
-      "ratings": {
-        "imdb": 8.4,
-        "metacritic": 77,
-        "metacriticuser": 8.7,
-        "trakt": 83,
-        "tomatoes": 93,
-        "popcorn": 98,
-        "tmdb": 84,
-        "mdblist": 86
-      }
-    },
-    {
-      "id": "tt8510382",
-      "type": "series",
-      "name": "High School Musical: The Musical",
-      "poster": "https://image.tmdb.org/t/p/w500/2KmbFkZD42I8Q7IZy4WxmZm9W6O.jpg",
-      "releaseInfo": "2019",
-      "description": "Theater students navigate auditions, backstage romance, and incredible musical performances with humor.",
-      "background": "https://image.tmdb.org/t/p/original/uUojnsT9WVrGG4eiQheaDkPUI9M.jpg",
-      "imdbRating": "7.1",
-      "rating": 7.1,
-      "ratings": {
-        "imdb": 7.1,
-        "metacritic": 69,
-        "metacriticuser": 6.2,
-        "trakt": 71,
-        "tomatoes": 87,
-        "popcorn": 83,
-        "tmdb": 80,
-        "mdblist": 76
       }
     },
     {
@@ -2372,7 +2493,7 @@
       "name": "Wizards of Waverly Place",
       "poster": "https://image.tmdb.org/t/p/w500/spVI8Zns4Ep30zzxcoO7f7nwfck.jpg",
       "releaseInfo": "2007",
-      "description": "Sibling rivalry and misfired magical spells make everyday family sandwich-shop life hysterical.",
+      "description": "Magical sibling competition and clever spellbinding family laughs.",
       "background": "https://image.tmdb.org/t/p/original/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg",
       "imdbRating": "7.0",
       "rating": 7.0,
@@ -2391,7 +2512,7 @@
       "name": "Good Luck Charlie",
       "poster": "https://image.tmdb.org/t/p/w500/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
       "releaseInfo": "2010",
-      "description": "Relatable family chaos and heartwarming video diaries capture chaotic suburban household dynamics.",
+      "description": "Heartwarming, hilarious baby sister video diaries and chaotic family life.",
       "background": "https://image.tmdb.org/t/p/original/u1jUHmL3oKM48HVGmwrscdRK5hy.jpg",
       "imdbRating": "7.1",
       "rating": 7.1,
@@ -2410,7 +2531,7 @@
       "name": "The Suite Life of Zack & Cody",
       "poster": "https://image.tmdb.org/t/p/w500/wAYjFO8TPn7qVtD0nMykFyFQ9XL.jpg",
       "releaseInfo": "2005",
-      "description": "Twin brothers turn a luxury hotel into their personal playground of comedic pranks.",
+      "description": "Twin brothers wreaking harmless, funny havoc in a fancy hotel.",
       "background": "https://image.tmdb.org/t/p/original/8Il5j5hPlsBfSX9jKPCRHoAiA9p.jpg",
       "imdbRating": "6.7",
       "rating": 6.7,
@@ -2424,12 +2545,50 @@
       }
     },
     {
+      "id": "tt1181917",
+      "type": "series",
+      "name": "The Suite Life on Deck",
+      "poster": "https://image.tmdb.org/t/p/w500/1qfSlnVLvgWqV4XlFB8YNvtKTSy.jpg",
+      "releaseInfo": "2008",
+      "description": "High-seas hotel high school voyages packed with wacky physical humor.",
+      "background": "https://image.tmdb.org/t/p/original/zclNcr7DdxJqt3Xq6eGeuF1QFqz.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "metacriticuser": 7.4,
+        "trakt": 69,
+        "popcorn": 76,
+        "tmdb": 77,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt0493093",
+      "type": "series",
+      "name": "Hannah Montana",
+      "poster": "https://image.tmdb.org/t/p/w500/usJAQAA7s9lJGGOGehIZdzKPCke.jpg",
+      "releaseInfo": "2006",
+      "description": "Secret popstar double-identity adventures filled with catchy music and jokes.",
+      "background": "https://image.tmdb.org/t/p/original/r7tiRgwCz4orOoYZIdbRdIGkfU3.jpg",
+      "imdbRating": "5.5",
+      "rating": 5.5,
+      "ratings": {
+        "imdb": 5.5,
+        "metacriticuser": 6.3,
+        "trakt": 69,
+        "popcorn": 81,
+        "tmdb": 71,
+        "mdblist": 69
+      }
+    },
+    {
       "id": "tt1865769",
       "type": "series",
       "name": "Jessie",
       "poster": "https://image.tmdb.org/t/p/w500/tspQe0FuiaUj0U1R1norNbiYTe4.jpg",
       "releaseInfo": "2011",
-      "description": "A small-town nanny navigates eccentric Manhattan penthouse living and lively billionaire kids.",
+      "description": "Charming Texas nanny managing four wealthy, mischievous penthouse kids.",
       "background": "https://image.tmdb.org/t/p/original/jDEvpKn1Ry8U7KM4kgC2Iw6ZCJ1.jpg",
       "imdbRating": "6.2",
       "rating": 6.2,
@@ -2442,177 +2601,21 @@
       }
     },
     {
-      "id": "tt0972534",
+      "id": "tt1830491",
       "type": "series",
-      "name": "iCarly",
-      "poster": "https://image.tmdb.org/t/p/w500/zswxst53aM8g2LysdVbtQNJAiKM.jpg",
-      "releaseInfo": "2007",
-      "description": "Teen friends produce a wildly popular, wacky web show from their apartment loft.",
-      "background": "https://image.tmdb.org/t/p/original/u3rph1KVUOKbOtrPIgCb27H08Fy.jpg",
-      "imdbRating": "6.8",
-      "rating": 6.8,
-      "ratings": {
-        "imdb": 6.8,
-        "metacriticuser": 6.3,
-        "trakt": 72,
-        "popcorn": 73,
-        "tmdb": 79,
-        "mdblist": 73
-      }
-    },
-    {
-      "id": "tt1604099",
-      "type": "series",
-      "name": "Victorious",
-      "poster": "https://image.tmdb.org/t/p/w500/2Jc4L48qEwN9HyzqsdaSX1BCGMJ.jpg",
-      "releaseInfo": "2010",
-      "description": "Talented performing arts students sing, act, and navigate wonderfully eccentric high school antics.",
-      "background": "https://image.tmdb.org/t/p/original/jpR7mT5nFAzWSGPseLpfFisoUtN.jpg",
-      "imdbRating": "7.0",
-      "rating": 7.0,
-      "ratings": {
-        "imdb": 7.0,
-        "metacriticuser": 6.6,
-        "trakt": 74,
-        "popcorn": 70,
-        "tmdb": 82,
-        "mdblist": 74
-      }
-    },
-    {
-      "id": "tt1131746",
-      "type": "series",
-      "name": "Big Time Rush",
-      "poster": "https://image.tmdb.org/t/p/w500/34y5JjZYj2paoxA0RXEppU5LRpb.jpg",
-      "releaseInfo": "2009",
-      "description": "Four hockey players become a chaotic boy band in Hollywood, accompanied by slapstick.",
-      "background": "https://image.tmdb.org/t/p/original/v8NIhg212wWoW4wb3Psqvjzbwfr.jpg",
-      "imdbRating": "6.6",
-      "rating": 6.6,
-      "ratings": {
-        "imdb": 6.6,
-        "metacriticuser": 6.4,
-        "trakt": 75,
-        "popcorn": 89,
-        "tmdb": 85,
-        "mdblist": 78
-      }
-    },
-    {
-      "id": "tt0405576",
-      "type": "series",
-      "name": "Ned's Declassified School Survival Guide",
-      "poster": "https://image.tmdb.org/t/p/w500/3kUXoJFmj6vOdmqMMoiYZj0eY2F.jpg",
-      "releaseInfo": "2004",
-      "description": "Essential, comical survival tips help middle-schoolers conquer locker mishaps and hallway dilemmas.",
-      "background": "https://image.tmdb.org/t/p/original/uxpYsuTkfSMdTzR2LIkkjMiaybv.jpg",
-      "imdbRating": "7.4",
-      "rating": 7.4,
-      "ratings": {
-        "imdb": 7.4,
-        "metacriticuser": 7.1,
-        "trakt": 73,
-        "popcorn": 86,
-        "tmdb": 84,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt3596174",
-      "type": "series",
-      "name": "Henry Danger",
-      "poster": "https://image.tmdb.org/t/p/w500/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
-      "releaseInfo": "2014",
-      "description": "A sidekick balances ordinary middle school with goofy superhero crime-fighting secret missions.",
-      "background": "https://image.tmdb.org/t/p/original/1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg",
-      "imdbRating": "6.5",
-      "rating": 6.5,
-      "ratings": {
-        "imdb": 6.5,
-        "trakt": 75,
-        "popcorn": 79,
-        "tmdb": 82,
-        "mdblist": 75
-      }
-    },
-    {
-      "id": "tt2712516",
-      "type": "series",
-      "name": "The Thundermans",
-      "poster": "https://image.tmdb.org/t/p/w500/1tIYEyjK1LLcX0jYK3ZouT7601o.jpg",
-      "releaseInfo": "2013",
-      "description": "A family of eccentric superheroes tries comically to blend into normal suburban life.",
-      "background": "https://image.tmdb.org/t/p/original/7Z4mwfQGoARtNxxQEPp5hKNclJi.jpg",
+      "name": "Austin & Ally",
+      "poster": "https://image.tmdb.org/t/p/w500/73LDHDdvpKNc8RXNPciTWFTEDIV.jpg",
+      "releaseInfo": "2011",
+      "description": "Musical partnerships, songwriting fun, and silly buddy comedy teamwork.",
+      "background": "https://image.tmdb.org/t/p/original/eR4bBMJOoSdb9CtiDtp8axHqP7I.jpg",
       "imdbRating": "6.1",
       "rating": 6.1,
       "ratings": {
         "imdb": 6.1,
-        "metacritic": 43,
-        "metacriticuser": 4.2,
-        "trakt": 72,
-        "popcorn": 80,
-        "tmdb": 80,
-        "mdblist": 67
-      }
-    },
-    {
-      "id": "tt3986586",
-      "type": "series",
-      "name": "Fuller House",
-      "poster": "https://image.tmdb.org/t/p/w500/n4ZZB471d2UueUFEaOWnKetCxnY.jpg",
-      "releaseInfo": "2016",
-      "description": "Multi-generational family hugs, upbeat life lessons, and goofy sitcom nostalgia fill every episode.",
-      "background": "https://image.tmdb.org/t/p/original/aiXDRO3jglLdpkBjTJTJ1o8yQbL.jpg",
-      "imdbRating": "6.7",
-      "rating": 6.7,
-      "ratings": {
-        "imdb": 6.7,
-        "metacritic": 35,
-        "metacriticuser": 6.3,
-        "trakt": 66,
-        "popcorn": 78,
-        "tmdb": 73,
-        "mdblist": 63
-      }
-    },
-    {
-      "id": "tt0092359",
-      "type": "series",
-      "name": "Full House",
-      "poster": "https://image.tmdb.org/t/p/w500/7g0EyKsIaYjYw3gCIBKMHHE0Kcu.jpg",
-      "releaseInfo": "1987",
-      "description": "Three unconventional dads raise three daughters with warm humor, hugs, and life lessons.",
-      "background": "https://image.tmdb.org/t/p/original/btUwsz9ttVBVyqtEyZvFBQFyJgv.jpg",
-      "imdbRating": "6.8",
-      "rating": 6.8,
-      "ratings": {
-        "imdb": 6.8,
-        "metacritic": 31,
-        "metacriticuser": 7.2,
-        "trakt": 72,
-        "popcorn": 81,
-        "tmdb": 75,
-        "mdblist": 64
-      }
-    },
-    {
-      "id": "tt0105958",
-      "type": "series",
-      "name": "Boy Meets World",
-      "poster": "https://image.tmdb.org/t/p/w500/bS2ZDv7vVIuyWMOiMn9R6CF35jY.jpg",
-      "releaseInfo": "1993",
-      "description": "Growing up from childhood to college with wisdom, hilarious friends, and beloved mentors.",
-      "background": "https://image.tmdb.org/t/p/original/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg",
-      "imdbRating": "8.1",
-      "rating": 8.1,
-      "ratings": {
-        "imdb": 8.1,
-        "metacritic": 52,
-        "metacriticuser": 8.8,
-        "trakt": 80,
-        "popcorn": 84,
-        "tmdb": 82,
-        "mdblist": 75
+        "trakt": 74,
+        "popcorn": 61,
+        "tmdb": 78,
+        "mdblist": 68
       }
     },
     {
@@ -2621,7 +2624,7 @@
       "name": "Girl Meets World",
       "poster": "https://image.tmdb.org/t/p/w500/8E1i8j6GVT7wMzw8CtqzifRpr5R.jpg",
       "releaseInfo": "2014",
-      "description": "Cory and Topanga's daughter navigates friendship, family, and growing up in New York.",
+      "description": "Life lessons and heartfelt middle school friendships exploring modern challenges.",
       "background": "https://image.tmdb.org/t/p/original/pJvLprQwTVEOSBPs25y4rM214ch.jpg",
       "imdbRating": "7.0",
       "rating": 7.0,
@@ -2636,233 +2639,1123 @@
       }
     },
     {
-      "id": "tt0096579",
+      "id": "tt0105958",
       "type": "series",
-      "name": "Family Matters",
-      "poster": "https://image.tmdb.org/t/p/w500/tT7C8BLZSNQJnjNCz9ZLohIHJAz.jpg",
-      "releaseInfo": "1989",
-      "description": "Nerdy neighbor Steve Urkel invents sci-fi gadgets while annoying the Winslow family delightfully.",
-      "background": "https://image.tmdb.org/t/p/original/vIeMoVqSqhEr2AaG9feqKBjeb8z.jpg",
-      "imdbRating": "6.6",
-      "rating": 6.6,
-      "ratings": {
-        "imdb": 6.6,
-        "metacritic": 51,
-        "metacriticuser": 7.3,
-        "trakt": 68,
-        "tmdb": 68,
-        "mdblist": 63
-      }
-    },
-    {
-      "id": "tt6025022",
-      "type": "series",
-      "name": "Justice League Unlimited",
-      "poster": "https://image.tmdb.org/t/p/w500/vRRvCUREeqqnp3hHdqep83eQjdP.jpg",
-      "releaseInfo": "2004",
-      "description": "Dozens of colorful DC heroes team up for fast-paced, high-stakes comic book action.",
-      "background": "https://image.tmdb.org/t/p/original/ySxWguK7c9iB8VLoARu94n4yZn3.jpg",
-      "imdbRating": "8.7",
-      "rating": 8.7,
-      "ratings": {
-        "imdb": 8.7,
-        "metacriticuser": 8.5,
-        "trakt": 83,
-        "tmdb": 83,
-        "mdblist": 84
-      }
-    },
-    {
-      "id": "tt0290983",
-      "type": "series",
-      "name": "Spider-Man: The Animated Series",
-      "poster": "https://image.tmdb.org/t/p/w500/9g1YPyKtpB0aNlgVb0N8YASKLZN.jpg",
-      "releaseInfo": "1994",
-      "description": "Classic web-slinging action and memorable supervillains make every episode intensely thrilling.",
-      "background": "https://image.tmdb.org/t/p/original/nVHovBi2yqZAYW17273ytA8SE7c.jpg",
-      "imdbRating": "6.9",
-      "rating": 6.9,
-      "ratings": {
-        "imdb": 6.9,
-        "trakt": 66,
-        "tmdb": 72,
-        "mdblist": 69
-      }
-    },
-    {
-      "id": "tt8050756",
-      "type": "series",
-      "name": "The Owl House",
-      "poster": "https://image.tmdb.org/t/p/w500/cZLxKTslrf9gzRomVy8BhaYjg7n.jpg",
-      "releaseInfo": "2020",
-      "description": "Whimsical magical worlds and bizarre quirky creatures spark boundless kid imagination.",
-      "background": "https://image.tmdb.org/t/p/original/bGqKaVROpz7pWUNuBxgU8hbcXYn.jpg",
-      "imdbRating": "8.6",
-      "rating": 8.6,
-      "ratings": {
-        "imdb": 8.6,
-        "trakt": 88,
-        "tmdb": 86,
-        "mdblist": 86
-      }
-    },
-    {
-      "id": "tt20674124",
-      "type": "series",
-      "name": "Star Wars: Young Jedi Adventures",
-      "poster": "https://image.tmdb.org/t/p/w500/bC2Mix1WPUiY6pldh77oiFl1MvI.jpg",
-      "releaseInfo": "2023",
-      "description": "Adorable young initiates learn teamwork and kindness using fun training lightsabers.",
-      "background": "https://image.tmdb.org/t/p/original/7SJctp269UEMvRGt9d3eddSpcLL.jpg",
-      "imdbRating": "5.5",
-      "rating": 5.5,
-      "ratings": {
-        "imdb": 5.5,
-        "metacriticuser": 3.1,
-        "trakt": 55,
-        "tmdb": 46,
-        "mdblist": 32
-      }
-    },
-    {
-      "id": "tt0103584",
-      "type": "series",
-      "name": "X-Men",
-      "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
-      "releaseInfo": "1992",
-      "description": "Iconic comic book stories filled with electrifying mutant powers and heroic battles.",
-      "background": "https://image.tmdb.org/t/p/original/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
-      "imdbRating": "8.4",
-      "rating": 8.4,
-      "ratings": {
-        "imdb": 8.4,
-        "metacriticuser": 8.5,
-        "trakt": 80,
-        "tmdb": 82,
-        "letterboxd": 7.4,
-        "mdblist": 82
-      }
-    },
-    {
-      "id": "tt6135682",
-      "type": "series",
-      "name": "Spider-Man",
-      "poster": "https://image.tmdb.org/t/p/w500/dKdcyyHUR5WTMnrbPdYN5y9xPVp.jpg",
-      "releaseInfo": "2017",
-      "description": "Science-focused Peter Parker juggles high-school projects with web-slinging city defense.",
-      "background": "https://image.tmdb.org/t/p/original/qDum1yhNftUMaIB3pPiZ7PLsIto.jpg",
-      "imdbRating": "6.2",
-      "rating": 6.2,
-      "ratings": {
-        "imdb": 6.2,
-        "trakt": 67,
-        "tmdb": 75,
-        "mdblist": 68
-      }
-    },
-    {
-      "id": "tt10862280",
-      "type": "series",
-      "name": "Spidey and His Amazing Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/etO5jDS5WgR4Y1lTyXhQcilJ6u2.jpg",
-      "releaseInfo": "2021",
-      "description": "Preschool-friendly superhero rescues teach helpful cooperation with colorful web gadgets.",
-      "background": "https://image.tmdb.org/t/p/original/7CvmnHAVxhDbYE7jPp0PbKunqqs.jpg",
-      "imdbRating": "5.7",
-      "rating": 5.7,
-      "ratings": {
-        "imdb": 5.7,
-        "trakt": 54,
-        "tmdb": 71,
-        "mdblist": 39
-      }
-    },
-    {
-      "id": "tt1291662",
-      "type": "series",
-      "name": "The Secret Saturdays",
-      "poster": "https://image.tmdb.org/t/p/w500/A6ulaU7kehrXmMOhuaBW98qx2aL.jpg",
-      "releaseInfo": "2008",
-      "description": "Globetrotting cryptozoologist families discover legendary monsters on thrilling secret missions.",
-      "background": "https://image.tmdb.org/t/p/original/pmfDPxanEVZ2qFiNJvuKtuwYeoX.jpg",
-      "imdbRating": "7.0",
-      "rating": 7.0,
-      "ratings": {
-        "imdb": 7.0,
-        "trakt": 67,
-        "tmdb": 69,
-        "mdblist": 48
-      }
-    },
-    {
-      "id": "tt12915960",
-      "type": "series",
-      "name": "The Patrick Star Show",
-      "poster": "https://image.tmdb.org/t/p/w500/44zbV1t35gxgcSN7sTlkUY85GC9.jpg",
-      "releaseInfo": "2021",
-      "description": "Zany variety-style cartoon antics bring goofy, unpredictable fun to younger kids.",
-      "background": "https://image.tmdb.org/t/p/original/kP7pCxfml6erWC9aB72ALtNawJq.jpg",
-      "imdbRating": "3.6",
-      "rating": 3.6,
-      "ratings": {
-        "imdb": 3.6,
-        "metacriticuser": 2.9,
-        "trakt": 51,
-        "tmdb": 58,
-        "mdblist": 29
-      }
-    },
-    {
-      "id": "tt8688814",
-      "type": "series",
-      "name": "The Dragon Prince",
-      "poster": "https://image.tmdb.org/t/p/w500/d7PIRa6ez7ZEl9D4JUrnSsmcnVD.jpg",
-      "releaseInfo": "2018",
-      "description": "Enchanting magical quests, baby dragons, and deep friendships cross warring fantasy kingdoms.",
-      "background": "https://image.tmdb.org/t/p/original/sD3OAmfxHRXWmZFROjRRL3HcPXj.jpg",
-      "imdbRating": "8.2",
-      "rating": 8.2,
-      "ratings": {
-        "imdb": 8.2,
-        "metacriticuser": 7.9,
-        "trakt": 79,
-        "tmdb": 82,
-        "mdblist": 81
-      }
-    },
-    {
-      "id": "tt7736558",
-      "type": "series",
-      "name": "Wizards: Tales of Arcadia",
-      "poster": "https://image.tmdb.org/t/p/w500/aAMcPNLzCML40q7qmuB0jrZIcsI.jpg",
-      "releaseInfo": "2020",
-      "description": "Time-traveling magical battles reunite familiar heroes across medieval Camelot's mystical history.",
-      "background": "https://image.tmdb.org/t/p/original/sBOfH2ZK5JSTsgNmbVSSJcnVO2G.jpg",
-      "imdbRating": "8.0",
-      "rating": 8.0,
-      "ratings": {
-        "imdb": 8.0,
-        "trakt": 77,
-        "tmdb": 81,
-        "letterboxd": 7.2,
-        "mdblist": 79
-      }
-    },
-    {
-      "id": "tt3061046",
-      "type": "series",
-      "name": "Steven Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/8zRstOgaipruJPlsHK2diMx4lPy.jpg",
-      "releaseInfo": "2013",
-      "description": "Emotional warmth, catchy tunes, and magical gem powers promote empathy and courage.",
-      "background": "https://image.tmdb.org/t/p/original/e5YSF0Inv9eL77jv2WQtNOOB3Bg.jpg",
+      "name": "Boy Meets World",
+      "poster": "https://image.tmdb.org/t/p/w500/bS2ZDv7vVIuyWMOiMn9R6CF35jY.jpg",
+      "releaseInfo": "1993",
+      "description": "Classic growing-up wisdom, unforgettable teacher advice, and family love.",
+      "background": "https://image.tmdb.org/t/p/original/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg",
       "imdbRating": "8.1",
       "rating": 8.1,
       "ratings": {
         "imdb": 8.1,
+        "metacritic": 52,
+        "metacriticuser": 8.8,
+        "trakt": 80,
+        "popcorn": 84,
+        "tmdb": 82,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt0273366",
+      "type": "series",
+      "name": "Lizzie McGuire",
+      "poster": "https://image.tmdb.org/t/p/w500/1ZOelP1XNP8eCwkhJvwRyVU9Ymd.jpg",
+      "releaseInfo": "2001",
+      "description": "Charming tween thoughts voiced through a funny animated inner monologue.",
+      "background": "https://image.tmdb.org/t/p/original/9TDtNdKwwJKAbddufpFlfUgBiCl.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "metacriticuser": 8.4,
+        "trakt": 71,
+        "tomatoes": 90,
+        "popcorn": 73,
+        "tmdb": 72,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt5195114",
+      "type": "series",
+      "name": "Andi Mack",
+      "poster": "https://image.tmdb.org/t/p/w500/wP0zaZVBNhZIoHgnZfv86rM0YUh.jpg",
+      "releaseInfo": "2017",
+      "description": "Thoughtful, heartwarming stories exploring family identity and middle school friendships.",
+      "background": "https://image.tmdb.org/t/p/original/n4x0Rub4MaEW0d0YOBnbjzfESw.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "trakt": 72,
+        "popcorn": 68,
+        "tmdb": 80,
+        "mdblist": 59
+      }
+    },
+    {
+      "id": "tt16389768",
+      "type": "series",
+      "name": "Villains of Valley View",
+      "poster": "https://image.tmdb.org/t/p/w500/7Q4QWFm2SOyjeJniHi8ncTRc2iU.jpg",
+      "releaseInfo": "2022",
+      "description": "Undercover supervillain family hiding their powers in a normal suburb.",
+      "background": "https://image.tmdb.org/t/p/original/mkURABplvSw2TFUzWoUnILMDHYJ.jpg",
+      "imdbRating": "5.9",
+      "rating": 5.9,
+      "ratings": {
+        "imdb": 5.9,
+        "trakt": 65,
+        "popcorn": 88,
+        "tmdb": 72,
+        "mdblist": 50
+      }
+    },
+    {
+      "id": "tt0247729",
+      "type": "series",
+      "name": "Static Shock",
+      "poster": "https://image.tmdb.org/t/p/w500/c4bMyE2SZv9B6rS0Anvlwej14R1.jpg",
+      "releaseInfo": "2000",
+      "description": "Cool electromagnetic powers used to protect the city with style.",
+      "background": "https://image.tmdb.org/t/p/original/oYeWPNV0QZri8eRNmyRTeC57ijx.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 79,
+        "popcorn": 84,
+        "tmdb": 79,
+        "mdblist": 78
+      }
+    },
+    {
+      "id": "tt4276624",
+      "type": "series",
+      "name": "Krypton",
+      "poster": "https://image.tmdb.org/t/p/w500/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg",
+      "releaseInfo": "2018",
+      "description": "Exciting sci-fi space fantasy exploring Superman's legendary home planet history.",
+      "background": "https://image.tmdb.org/t/p/original/yNSctb6v56i89nhkr8GR25yb0xW.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "metacritic": 53,
+        "metacriticuser": 5.9,
+        "trakt": 67,
+        "tomatoes": 80,
+        "popcorn": 69,
+        "tmdb": 71,
+        "mdblist": 68
+      }
+    },
+    {
+      "id": "tt1666278",
+      "type": "series",
+      "name": "ThunderCats",
+      "poster": "https://image.tmdb.org/t/p/w500/9DRhh5eRLtg6lNBCahEfLtyE0Sp.jpg",
+      "releaseInfo": "2011",
+      "description": "Epic feline warriors questing across fantasy lands with mystic swords.",
+      "background": "https://image.tmdb.org/t/p/original/3dZ5tX1LaTrFKc8k2WNuviGg2SO.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacriticuser": 7.4,
+        "trakt": 74,
+        "popcorn": 95,
+        "tmdb": 79,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt8435344",
+      "type": "series",
+      "name": "ThunderCats Roar",
+      "poster": "https://image.tmdb.org/t/p/w500/ixXYN0ODQ1NtObDYXVfh6enuxbo.jpg",
+      "releaseInfo": "2020",
+      "description": "Fast-paced slapstick cartoon humor on a weird and colorful planet.",
+      "background": "https://image.tmdb.org/t/p/original/gaLhSPFtrlfsDrQtmxz0cxqA3YS.jpg",
+      "imdbRating": "2.2",
+      "rating": 2.2,
+      "ratings": {
+        "imdb": 2.2,
+        "trakt": 54,
+        "popcorn": 20,
+        "tmdb": 27,
+        "mdblist": 16
+      }
+    },
+    {
+      "id": "tt11465278",
+      "type": "series",
+      "name": "He-Man and the Masters of the Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/khU0nt0PAbX0t6IpBBvTxm1uzoZ.jpg",
+      "releaseInfo": "2021",
+      "description": "High-powered CGI sword and sorcery battles defending mystical Castle Grayskull.",
+      "background": "https://image.tmdb.org/t/p/original/A4KK6HthXvDMYRJekrM1GF6sH7y.jpg",
+      "imdbRating": "5.9",
+      "rating": 5.9,
+      "ratings": {
+        "imdb": 5.9,
+        "metacriticuser": 4.8,
+        "trakt": 62,
+        "tomatoes": 100,
+        "popcorn": 90,
+        "tmdb": 71,
+        "mdblist": 67
+      }
+    },
+    {
+      "id": "tt10826054",
+      "type": "series",
+      "name": "Masters of the Universe: Revelation",
+      "poster": "https://image.tmdb.org/t/p/w500/y93cJr4fCYt9j5f23j5p3TXv5Ar.jpg",
+      "releaseInfo": "2021",
+      "description": "Thrilling, action-packed fantasy warfare fighting to restore magical balance.",
+      "background": "https://image.tmdb.org/t/p/original/eOLKWXXbcZJg91Jf1Fn7odUirl3.jpg",
+      "imdbRating": "5.6",
+      "rating": 5.6,
+      "ratings": {
+        "imdb": 5.6,
+        "metacritic": 72,
+        "metacriticuser": 2.0,
+        "trakt": 64,
+        "tomatoes": 95,
+        "popcorn": 52,
+        "tmdb": 66,
+        "mdblist": 67
+      }
+    },
+    {
+      "id": "tt1055335",
+      "type": "series",
+      "name": "Transformers: Animated",
+      "poster": "https://image.tmdb.org/t/p/w500/kZkn34WF6AIYlPP2w1iR6g0gcIZ.jpg",
+      "releaseInfo": "2007",
+      "description": "Dynamic comic superhero energy with transforming robotic car heroes.",
+      "background": "https://image.tmdb.org/t/p/original/oMSLTx2LcQug67O2OD06lLB0xNS.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "trakt": 74,
+        "popcorn": 91,
+        "tmdb": 80,
+        "mdblist": 64
+      }
+    },
+    {
+      "id": "tt1871731",
+      "type": "series",
+      "name": "Ninjago: Masters of Spinjitzu",
+      "poster": "https://image.tmdb.org/t/p/w500/wz6ZqlyndVpdRayZi1gbYHWcqFi.jpg",
+      "releaseInfo": "2011",
+      "description": "Elemental spinning martial arts ninjas fighting dragons and dark armies.",
+      "background": "https://image.tmdb.org/t/p/original/ptEtIr3rVuAJpmbwaLJJqND6HVq.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "trakt": 75,
+        "popcorn": 85,
+        "tmdb": 80,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt27502465",
+      "type": "series",
+      "name": "Ninjago: Dragons Rising",
+      "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
+      "releaseInfo": "2023",
+      "description": "A newly merged universe brings exciting dragon quests and ninjas.",
+      "background": "https://image.tmdb.org/t/p/original/4vubgrPvqDKNFP1kNvHpd3do9hd.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "trakt": 75,
+        "popcorn": 83,
+        "tmdb": 81,
+        "mdblist": 65
+      }
+    },
+    {
+      "id": "tt12415378",
+      "type": "series",
+      "name": "LEGO Monkie Kid",
+      "poster": "https://image.tmdb.org/t/p/w500/mwkdJncS60B1QMjK2BdyDG4Bs8L.jpg",
+      "releaseInfo": "2020",
+      "description": "Breathtaking kinetic animation inspired by classic Journey to the West legends.",
+      "background": "https://image.tmdb.org/t/p/original/xN9waTugj6Kn9sTrFw2buEUyply.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "trakt": 75,
+        "popcorn": 98,
+        "tmdb": 86,
+        "mdblist": 55
+      }
+    },
+    {
+      "id": "tt5459566",
+      "type": "series",
+      "name": "LEGO Star Wars: The Freemaker Adventures",
+      "poster": "https://image.tmdb.org/t/p/w500/wmY6axhpMkZJhLY4agymOlZ2xHx.jpg",
+      "releaseInfo": "2016",
+      "description": "Scavenger sibling fun rebuilding broken starships and discovering the Force.",
+      "background": "https://image.tmdb.org/t/p/original/ruia2cz93lpAZ55ri3Jk1ZPUZVS.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "trakt": 68,
+        "popcorn": 81,
+        "tmdb": 68,
+        "mdblist": 50
+      }
+    },
+    {
+      "id": "tt4855868",
+      "type": "series",
+      "name": "LEGO Star Wars: Droid Tales",
+      "poster": "https://image.tmdb.org/t/p/w500/kwEtB6toMVkmoqEoG5Hl63KP9NL.jpg",
+      "releaseInfo": "2015",
+      "description": "Hilarious brick-built retellings of legendary galaxy-wide outer space battles.",
+      "background": "https://image.tmdb.org/t/p/original/usaquP4FFZE3XYaiHESmzz8DFkS.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 62,
+        "popcorn": 100,
+        "tmdb": 66,
+        "letterboxd": 6.8,
+        "mdblist": 52
+      }
+    },
+    {
+      "id": "tt9297164",
+      "type": "series",
+      "name": "LEGO Star Wars: All-Stars",
+      "poster": "https://image.tmdb.org/t/p/w500/97dmYYI7TACdGvXWQd2sIyMq16n.jpg",
+      "releaseInfo": "2018",
+      "description": "Lighthearted, goofy galactic adventures spanning multiple eras of Star Wars.",
+      "background": "https://image.tmdb.org/t/p/original/kQO87aSNVhcOgIfEPQIY24bGWh3.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "trakt": 59,
+        "popcorn": 75,
+        "tmdb": 60,
+        "letterboxd": 6.4,
+        "mdblist": 34
+      }
+    },
+    {
+      "id": "tt13961348",
+      "type": "series",
+      "name": "Sonic Prime",
+      "poster": "https://image.tmdb.org/t/p/w500/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",
+      "releaseInfo": "2022",
+      "description": "Supersonic speed dashes through multiverse realities to save broken worlds.",
+      "background": "https://image.tmdb.org/t/p/original/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacriticuser": 8.0,
+        "trakt": 72,
+        "popcorn": 81,
+        "tmdb": 82,
+        "mdblist": 76
+      }
+    },
+    {
+      "id": "tt3232262",
+      "type": "series",
+      "name": "Sonic Boom",
+      "poster": "https://image.tmdb.org/t/p/w500/d8m6CBrCjcLsIH8iGV3sKdLkoAg.jpg",
+      "releaseInfo": "2014",
+      "description": "Sharply witty meta-comedy and robotic battles on an island beach.",
+      "background": "https://image.tmdb.org/t/p/original/wkiP6KZIE9HiB13k8R8l6XmkKgi.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 68,
+        "popcorn": 74,
+        "tmdb": 75,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt0367413",
+      "type": "series",
+      "name": "Sonic X",
+      "poster": "https://image.tmdb.org/t/p/w500/1EFqCQv0td8LMogXCpNEAW3uxgL.jpg",
+      "releaseInfo": "2003",
+      "description": "Blue hedgehog speedster teleporting to Earth to hunt Chaos Emeralds.",
+      "background": "https://image.tmdb.org/t/p/original/8Ep5ppQvqFvaMQrX3ENmM4jpNPI.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "metacriticuser": 8.0,
+        "trakt": 69,
+        "popcorn": 85,
+        "tmdb": 76,
+        "myanimelist": 6.6,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt10611608",
+      "type": "series",
+      "name": "The Cuphead Show!",
+      "poster": "https://image.tmdb.org/t/p/w500/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
+      "releaseInfo": "2022",
+      "description": "Rubberhose retro animation full of slapstick musical chaos and laughs.",
+      "background": "https://image.tmdb.org/t/p/original/hdA9Tz16tfwfW1k7x66APoLrkdk.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "metacritic": 69,
+        "trakt": 73,
+        "popcorn": 87,
+        "tmdb": 79,
+        "mdblist": 76
+      }
+    },
+    {
+      "id": "tt12027896",
+      "type": "series",
+      "name": "Angry Birds: Summer Madness",
+      "poster": "https://image.tmdb.org/t/p/w500/6ko4jfA5BrcRADDaAfMagZ4ZGpG.jpg",
+      "releaseInfo": "2022",
+      "description": "Explosive summer camp feather chaos, sling launches, and competitive fun.",
+      "background": "https://image.tmdb.org/t/p/original/gBy4Wv2rwXatdjLUcQw8WQLg1sO.jpg",
+      "imdbRating": "5.6",
+      "rating": 5.6,
+      "ratings": {
+        "imdb": 5.6,
+        "trakt": 54,
+        "popcorn": 68,
+        "tmdb": 72,
+        "mdblist": 42
+      }
+    },
+    {
+      "id": "tt5916218",
+      "type": "series",
+      "name": "Skylanders Academy",
+      "poster": "https://image.tmdb.org/t/p/w500/jh1RVeQaiT9qjWYm6DOyWkotnd9.jpg",
+      "releaseInfo": "2016",
+      "description": "Young monster heroes learning battle teamwork to defend Skylands realm.",
+      "background": "https://image.tmdb.org/t/p/original/4Lgk1eAW1w1ch76cagXfxABbHA7.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "trakt": 61,
+        "popcorn": 84,
+        "tmdb": 66,
+        "mdblist": 49
+      }
+    },
+    {
+      "id": "tt11645760",
+      "type": "series",
+      "name": "Digimon Adventure",
+      "poster": "https://image.tmdb.org/t/p/w500/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
+      "releaseInfo": "1999",
+      "description": "Digital monsters evolving to protect summer camp kids inside cyberspace.",
+      "background": "https://image.tmdb.org/t/p/original/xsEMAdrDprq3Ldre56Rm0zqbfCA.jpg",
+      "imdbRating": "6.7",
+      "rating": 6.7,
+      "ratings": {
+        "imdb": 6.7,
+        "trakt": 71,
+        "popcorn": 77,
+        "tmdb": 76,
+        "myanimelist": 6.5,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt8787772",
+      "type": "series",
+      "name": "Maya and the Three",
+      "poster": "https://image.tmdb.org/t/p/w500/jcsxTF3ymZ6yyyvrTjRkLaMu0RQ.jpg",
+      "releaseInfo": "2021",
+      "description": "Gorgeous mythological warrior princess quest celebrating vibrant Mesoamerican folklore.",
+      "background": "https://image.tmdb.org/t/p/original/vmLt0tC5KeLd4K5ASLG5s0Ho7op.jpg",
+      "imdbRating": "8.0",
+      "rating": 8.0,
+      "ratings": {
+        "imdb": 8.0,
+        "metacritic": 90,
+        "metacriticuser": 6.8,
+        "trakt": 75,
+        "tomatoes": 100,
+        "popcorn": 91,
+        "tmdb": 78,
+        "letterboxd": 7.8,
+        "mdblist": 85
+      }
+    },
+    {
+      "id": "tt10332508",
+      "type": "series",
+      "name": "Primal",
+      "poster": "https://image.tmdb.org/t/p/w500/mf12pRakr3eYdJtv6klQtoznnbU.jpg",
+      "releaseInfo": "2019",
+      "description": "Visually arresting, unspoken prehistoric bond between caveman and faithful dinosaur.",
+      "background": "https://image.tmdb.org/t/p/original/zBfnpI8883yeQkXK2kpLavHv9Yw.jpg",
+      "imdbRating": "8.6",
+      "rating": 8.6,
+      "ratings": {
+        "imdb": 8.6,
+        "metacritic": 90,
         "trakt": 85,
-        "tmdb": 84,
+        "tomatoes": 100,
+        "popcorn": 90,
+        "tmdb": 86,
+        "letterboxd": 8.8,
+        "mdblist": 89
+      }
+    },
+    {
+      "id": "tt13373182",
+      "type": "series",
+      "name": "Unicorn: Warriors Eternal",
+      "poster": "https://image.tmdb.org/t/p/w500/w0uHVrvCQYAWA4gj4j1GOCFM54a.jpg",
+      "releaseInfo": "2023",
+      "description": "Mystical immortal warriors reincarnating through centuries to conquer dark cosmic evil.",
+      "background": "https://image.tmdb.org/t/p/original/mkhT6YETfnvcox56THaVon6NrKF.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacriticuser": 5.0,
+        "trakt": 69,
+        "tomatoes": 100,
+        "popcorn": 87,
+        "tmdb": 71,
+        "letterboxd": 7.2,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt0417373",
+      "type": "series",
+      "name": "The Venture Bros.",
+      "poster": "https://image.tmdb.org/t/p/w500/ckQE1aLYQkRpp2HmHljiELAiOr1.jpg",
+      "releaseInfo": "2003",
+      "description": "Super-science gadgets and hilarious retro comic parody adventuring with family.",
+      "background": "https://image.tmdb.org/t/p/original/pP3z3VS68PFRqTmypsYJWhWRkrG.jpg",
+      "imdbRating": "8.6",
+      "rating": 8.6,
+      "ratings": {
+        "imdb": 8.6,
+        "trakt": 84,
+        "tomatoes": 92,
+        "popcorn": 95,
+        "tmdb": 78,
+        "mdblist": 87
+      }
+    },
+    {
+      "id": "tt0057730",
+      "type": "series",
+      "name": "Jonny Quest",
+      "poster": "https://image.tmdb.org/t/p/w500/r2KUXlkfGdUz8wKir0gznnXymsh.jpg",
+      "releaseInfo": "1964",
+      "description": "Globe-trotting scientific mystery missions facing exotic perils and ancient secrets.",
+      "background": "https://image.tmdb.org/t/p/original/RzL0xt6aOyzhLyqVgiGxQCf0Gf.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "trakt": 73,
+        "popcorn": 76,
+        "tmdb": 80,
+        "mdblist": 65
+      }
+    },
+    {
+      "id": "tt0061300",
+      "type": "series",
+      "name": "Speed Racer",
+      "poster": "https://image.tmdb.org/t/p/w500/7o9x0cdLjNXLeKfPM7p8h7DBL9B.jpg",
+      "releaseInfo": "1967",
+      "description": "Iconic high-speed futuristic race car stunts navigating hazardous mountain courses.",
+      "background": "https://image.tmdb.org/t/p/original/yOCxMtJ3wgQyXjP9j8zUhoixPrU.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacriticuser": 8.3,
+        "trakt": 65,
+        "tomatoes": 88,
+        "popcorn": 81,
+        "tmdb": 74,
+        "letterboxd": 7.2,
+        "myanimelist": 6.7,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0053502",
+      "type": "series",
+      "name": "The Flintstones",
+      "poster": "https://image.tmdb.org/t/p/w500/30P6ifagQ3fguTsI33KMmDLTAx6.jpg",
+      "releaseInfo": "1960",
+      "description": "Stone-age dinosaur appliances, foot-powered cars, and timeless family neighborhood humor.",
+      "background": "https://image.tmdb.org/t/p/original/wtIJW0ee02l9FDnklPIMAuYdhqS.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "metacriticuser": 7.3,
+        "trakt": 72,
+        "popcorn": 78,
+        "tmdb": 74,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt0055683",
+      "type": "series",
+      "name": "The Jetsons",
+      "poster": "https://image.tmdb.org/t/p/w500/9e2wgxZpAu22yR77fRXzHwOtw9z.jpg",
+      "releaseInfo": "1962",
+      "description": "Flying cars, robotic maids, and futuristic family sky-city fun.",
+      "background": "https://image.tmdb.org/t/p/original/b3C1vl4JhhU1HkjCSS0B5cYDOQ2.jpg",
+      "imdbRating": "7.0",
+      "rating": 7.0,
+      "ratings": {
+        "imdb": 7.0,
+        "metacriticuser": 7.8,
+        "trakt": 69,
+        "popcorn": 76,
+        "tmdb": 73,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt0255768",
+      "type": "series",
+      "name": "Yogi Bear",
+      "poster": "https://image.tmdb.org/t/p/w500/alDnwQ75JZu3V3aoa4F5w7LoyL7.jpg",
+      "releaseInfo": "1961",
+      "description": "Picnic-basket-snatching bear outsmarting forest rangers in Jellystone National Park.",
+      "background": "https://image.tmdb.org/t/p/original/nBGYEPVOPsq9qyNGnZzIXPzVWxr.jpg",
+      "imdbRating": "6.6",
+      "rating": 6.6,
+      "ratings": {
+        "imdb": 6.6,
+        "trakt": 66,
+        "popcorn": 44,
+        "tmdb": 70,
+        "mdblist": 61
+      }
+    },
+    {
+      "id": "tt0063950",
+      "type": "series",
+      "name": "Scooby-Doo, Where Are You!",
+      "poster": "https://image.tmdb.org/t/p/w500/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
+      "releaseInfo": "1969",
+      "description": "Classic spooky ghost unravelings by snack-loving hound and mystery gang.",
+      "background": "https://image.tmdb.org/t/p/original/tZq2fV8nmbVcjB7jEAh9Trog0P7.jpg",
+      "imdbRating": "7.9",
+      "rating": 7.9,
+      "ratings": {
+        "imdb": 7.9,
+        "trakt": 77,
+        "popcorn": 92,
+        "tmdb": 78,
+        "mdblist": 82
+      }
+    },
+    {
+      "id": "tt1660055",
+      "type": "series",
+      "name": "Scooby-Doo! Mystery Incorporated",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+      "releaseInfo": "2010",
+      "description": "Clever overarching town mysteries, spooky cryptids, and hilarious dog snacks.",
+      "background": "https://image.tmdb.org/t/p/original/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
+      "imdbRating": "8.2",
+      "rating": 8.2,
+      "ratings": {
+        "imdb": 8.2,
+        "trakt": 82,
+        "popcorn": 96,
+        "tmdb": 82,
+        "mdblist": 85
+      }
+    },
+    {
+      "id": "tt0306274",
+      "type": "series",
+      "name": "What's New, Scooby-Doo?",
+      "poster": "https://image.tmdb.org/t/p/w500/qP3DZrKLSPe5WR2N066BIfB2dIq.jpg",
+      "releaseInfo": "2002",
+      "description": "Catchy pop-punk tunes, modern gadgets, and fun monster-unmasking mysteries.",
+      "background": "https://image.tmdb.org/t/p/original/azYkdfJEkhn94jozR87t46LeCst.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 77,
+        "popcorn": 96,
+        "tmdb": 78,
+        "mdblist": 81
+      }
+    },
+    {
+      "id": "tt0094531",
+      "type": "series",
+      "name": "A Pup Named Scooby-Doo",
+      "poster": "https://image.tmdb.org/t/p/w500/1KLZCKbql421IIORH1GGQn1R5Qh.jpg",
+      "releaseInfo": "1988",
+      "description": "Zany slapstick elementary-school ghost hunts with adorable kid detectives.",
+      "background": "https://image.tmdb.org/t/p/original/tnGkk8SH68n6DbcFg3J4oVKA5Ml.jpg",
+      "imdbRating": "6.8",
+      "rating": 6.8,
+      "ratings": {
+        "imdb": 6.8,
+        "metacriticuser": 7.0,
+        "trakt": 70,
+        "popcorn": 85,
+        "tmdb": 75,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt4215734",
+      "type": "series",
+      "name": "Be Cool, Scooby-Doo!",
+      "poster": "https://image.tmdb.org/t/p/w500/rJksJvJnvrVQL9dMdqy1XwjD5KQ.jpg",
+      "releaseInfo": "2015",
+      "description": "High-energy comedic dialogue and absurd detective antics solving weird crimes.",
+      "background": "https://image.tmdb.org/t/p/original/cbX2t9bg9rhpmABQYI5tLbxT3xD.jpg",
+      "imdbRating": "6.7",
+      "rating": 6.7,
+      "ratings": {
+        "imdb": 6.7,
+        "trakt": 67,
+        "popcorn": 86,
+        "tmdb": 80,
+        "mdblist": 65
+      }
+    },
+    {
+      "id": "tt0220880",
+      "type": "series",
+      "name": "Courage the Cowardly Dog",
+      "poster": "https://image.tmdb.org/t/p/w500/uJQsBgzlrgZpjeB5fHBtJQA04nS.jpg",
+      "releaseInfo": "1999",
+      "description": "Frightened pink pup facing creepy surreal monsters to protect owners.",
+      "background": "https://image.tmdb.org/t/p/original/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
+      "imdbRating": "8.3",
+      "rating": 8.3,
+      "ratings": {
+        "imdb": 8.3,
+        "trakt": 79,
+        "popcorn": 89,
+        "tmdb": 82,
         "mdblist": 83
+      }
+    },
+    {
+      "id": "tt0184111",
+      "type": "series",
+      "name": "Ed, Edd n Eddy",
+      "poster": "https://image.tmdb.org/t/p/w500/nfKenwmfmdtoXGhaYiDIftrBchw.jpg",
+      "releaseInfo": "1999",
+      "description": "Inventive cul-de-sac scams, jawbreaker obsessions, and wild cartoon slapstick.",
+      "background": "https://image.tmdb.org/t/p/original/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 74,
+        "popcorn": 93,
+        "tmdb": 78,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt0118289",
+      "type": "series",
+      "name": "Cow and Chicken",
+      "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
+      "releaseInfo": "1997",
+      "description": "Surreal, laugh-out-loud farm animal sibling absurdism with ridiculous cartoon antics.",
+      "background": "https://image.tmdb.org/t/p/original/iohe4KtMpFKYzuA3QIBRrcbJIbz.jpg",
+      "imdbRating": "6.5",
+      "rating": 6.5,
+      "ratings": {
+        "imdb": 6.5,
+        "metacriticuser": 6.9,
+        "trakt": 66,
+        "popcorn": 62,
+        "tmdb": 71,
+        "mdblist": 66
+      }
+    },
+    {
+      "id": "tt0291672",
+      "type": "series",
+      "name": "Time Squad",
+      "poster": "https://image.tmdb.org/t/p/w500/kDxN48XVDN4fRruZQq7d9AZybD8.jpg",
+      "releaseInfo": "2001",
+      "description": "Hilarious historical corrections ensuring famous figures do not lose course.",
+      "background": "https://image.tmdb.org/t/p/original/vDzGyOk6S6F7hk3rehmfuJ5Y3NR.jpg",
+      "imdbRating": "7.4",
+      "rating": 7.4,
+      "ratings": {
+        "imdb": 7.4,
+        "trakt": 68,
+        "popcorn": 70,
+        "tmdb": 60,
+        "mdblist": 46
+      }
+    },
+    {
+      "id": "tt0312109",
+      "type": "series",
+      "name": "Codename: Kids Next Door",
+      "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
+      "releaseInfo": "2002",
+      "description": "High-tech two-by-four treehouse technology fighting unfair adult and teen rules.",
+      "background": "https://image.tmdb.org/t/p/original/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacriticuser": 9.1,
+        "trakt": 74,
+        "popcorn": 96,
+        "tmdb": 81,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt0419326",
+      "type": "series",
+      "name": "Foster's Home for Imaginary Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/aerZJVODYwji4BnyWrHFmF3JxhX.jpg",
+      "releaseInfo": "2004",
+      "description": "Wildly creative imaginary creatures living together in a giant mansion.",
+      "background": "https://image.tmdb.org/t/p/original/r6NeRD3diZI7dWEFrRhrwYWoxyB.jpg",
+      "imdbRating": "7.5",
+      "rating": 7.5,
+      "ratings": {
+        "imdb": 7.5,
+        "metacriticuser": 8.1,
+        "trakt": 73,
+        "popcorn": 96,
+        "tmdb": 78,
+        "mdblist": 80
+      }
+    },
+    {
+      "id": "tt0419315",
+      "type": "series",
+      "name": "Camp Lazlo!",
+      "poster": "https://image.tmdb.org/t/p/w500/9fZXdQbYeDMBTBtMNnsF2K2YWBh.jpg",
+      "releaseInfo": "2005",
+      "description": "Cheery monkey scout shaking up a strict summer lakeside camp.",
+      "background": "https://image.tmdb.org/t/p/original/vhU1AMY3x4QPL0LRGHS8dEYN75e.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "metacriticuser": 6.7,
+        "trakt": 62,
+        "popcorn": 92,
+        "tmdb": 69,
+        "mdblist": 71
+      }
+    },
+    {
+      "id": "tt0292800",
+      "type": "series",
+      "name": "The Grim Adventures of Billy & Mandy",
+      "poster": "https://image.tmdb.org/t/p/w500/kbFIKt6NGppNr7OOn288A8gBObs.jpg",
+      "releaseInfo": "2001",
+      "description": "Spooky supernatural comedy featuring the Grim Reaper stuck with kids.",
+      "background": "https://image.tmdb.org/t/p/original/7aWytAE9Gcf6UZXcS6ejJEdEhEb.jpg",
+      "imdbRating": "7.6",
+      "rating": 7.6,
+      "ratings": {
+        "imdb": 7.6,
+        "metacriticuser": 8.0,
+        "trakt": 76,
+        "popcorn": 73,
+        "tmdb": 80,
+        "mdblist": 76
+      }
+    },
+    {
+      "id": "tt1140100",
+      "type": "series",
+      "name": "Chowder",
+      "poster": "https://image.tmdb.org/t/p/w500/4H5diUE5bKp9dxcisJ3wbZzvAg7.jpg",
+      "releaseInfo": "2007",
+      "description": "Magical culinary recipes gone wrong with delightfully bizarre fourth-wall humor.",
+      "background": "https://image.tmdb.org/t/p/original/zzaV28kJHg87Gw0aWHmYy5qjnXC.jpg",
+      "imdbRating": "7.3",
+      "rating": 7.3,
+      "ratings": {
+        "imdb": 7.3,
+        "metacriticuser": 7.7,
+        "trakt": 71,
+        "popcorn": 93,
+        "tmdb": 82,
+        "mdblist": 79
+      }
+    },
+    {
+      "id": "tt1178180",
+      "type": "series",
+      "name": "The Marvelous Misadventures of Flapjack",
+      "poster": "https://image.tmdb.org/t/p/w500/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+      "releaseInfo": "2008",
+      "description": "Seafaring boy and pirate hunting mythical candied islands across oceans.",
+      "background": "https://image.tmdb.org/t/p/original/80KgNNF0bpoDvU5iNXT07Lgb2wL.jpg",
+      "imdbRating": "7.8",
+      "rating": 7.8,
+      "ratings": {
+        "imdb": 7.8,
+        "metacriticuser": 7.9,
+        "trakt": 76,
+        "popcorn": 93,
+        "tmdb": 80,
+        "mdblist": 83
+      }
+    },
+    {
+      "id": "tt3061050",
+      "type": "series",
+      "name": "Clarence",
+      "poster": "https://image.tmdb.org/t/p/w500/qZkAyOlDAxHtQreQE4ZzGfrSQl8.jpg",
+      "releaseInfo": "2014",
+      "description": "Pure, innocent, joyful neighborhood outdoor fun and messy childhood adventures.",
+      "background": "https://image.tmdb.org/t/p/original/1kTVbczFhMDA2dyJO4GvoMwWu38.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "trakt": 71,
+        "popcorn": 76,
+        "tmdb": 80,
+        "mdblist": 74
+      }
+    },
+    {
+      "id": "tt8019790",
+      "type": "series",
+      "name": "Apple & Onion",
+      "poster": "https://image.tmdb.org/t/p/w500/dtCfVYJUJrHnQzrO426hZbYHhXK.jpg",
+      "releaseInfo": "2018",
+      "description": "Whimsical food pals navigating quirky big city life with songs.",
+      "background": "https://image.tmdb.org/t/p/original/8SKDZikrolOhMcRN5u3IovLCszG.jpg",
+      "imdbRating": "6.4",
+      "rating": 6.4,
+      "ratings": {
+        "imdb": 6.4,
+        "trakt": 61,
+        "popcorn": 82,
+        "tmdb": 66,
+        "mdblist": 53
+      }
+    },
+    {
+      "id": "tt0131664",
+      "type": "series",
+      "name": "Angry Beavers",
+      "poster": "https://image.tmdb.org/t/p/w500/9KYUA9tZrVNVXk2LTaYNMqGpHUj.jpg",
+      "releaseInfo": "1997",
+      "description": "Bachelor beaver brothers clashing over dam ownership and wacky schemes.",
+      "background": "https://image.tmdb.org/t/p/original/ta4Py9F1nHmttpAYEg4vB8wN08z.jpg",
+      "imdbRating": "7.1",
+      "rating": 7.1,
+      "ratings": {
+        "imdb": 7.1,
+        "metacriticuser": 6.6,
+        "trakt": 70,
+        "popcorn": 79,
+        "tmdb": 69,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt21107718",
+      "type": "series",
+      "name": "Oddballs",
+      "poster": "https://image.tmdb.org/t/p/w500/cCJ60PDEXgavJ1vxWAjW1PMuZd6.jpg",
+      "releaseInfo": "2022",
+      "description": "Eccentric bubble boy raging comically against minor everyday life annoyances.",
+      "background": "https://image.tmdb.org/t/p/original/5N7a8wieLVLo56wXxyTbWlS1zEQ.jpg",
+      "imdbRating": "6.3",
+      "rating": 6.3,
+      "ratings": {
+        "imdb": 6.3,
+        "trakt": 64,
+        "popcorn": 58,
+        "tmdb": 72,
+        "mdblist": 48
+      }
+    },
+    {
+      "id": "tt12642764",
+      "type": "series",
+      "name": "Dead End: Paranormal Park",
+      "poster": "https://image.tmdb.org/t/p/w500/hWN2Y6smsfxffPUCYPHihXDqbnP.jpg",
+      "releaseInfo": "2022",
+      "description": "Spooky theme park employees battling demons while discovering chosen family.",
+      "background": "https://image.tmdb.org/t/p/original/zyYjhlRqJrsUfNxNUJazPkiOUSf.jpg",
+      "imdbRating": "6.0",
+      "rating": 6.0,
+      "ratings": {
+        "imdb": 6.0,
+        "trakt": 74,
+        "tomatoes": 100,
+        "popcorn": 62,
+        "tmdb": 71,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt10050740",
+      "type": "series",
+      "name": "Battle Kitty",
+      "poster": "https://image.tmdb.org/t/p/w500/Askif8sipMKNXDfelOFuKdnYHPv.jpg",
+      "releaseInfo": "2022",
+      "description": "Fierce interactive video game warrior kitten battling monsters on battle island.",
+      "background": "https://image.tmdb.org/t/p/original/2OGIHu0auSJk21tWtkzaVieZCjl.jpg",
+      "imdbRating": "6.3",
+      "rating": 6.3,
+      "ratings": {
+        "imdb": 6.3,
+        "trakt": 50,
+        "popcorn": 76,
+        "tmdb": 75,
+        "mdblist": 0
+      }
+    },
+    {
+      "id": "tt12923792",
+      "type": "series",
+      "name": "Captain Fall",
+      "poster": "https://image.tmdb.org/t/p/w500/qJk5ks6g9FYT2nQ82UzkJDTKRDW.jpg",
+      "releaseInfo": "2023",
+      "description": "Clueless gullible ship captain navigating wild maritime misadventures with charm.",
+      "background": "https://image.tmdb.org/t/p/original/ufm91i5QkOUjBVmZ5KfLdaclsPn.jpg",
+      "imdbRating": "6.9",
+      "rating": 6.9,
+      "ratings": {
+        "imdb": 6.9,
+        "metacriticuser": 5.1,
+        "trakt": 68,
+        "tomatoes": 80,
+        "popcorn": 80,
+        "tmdb": 66,
+        "mdblist": 72
+      }
+    },
+    {
+      "id": "tt10231312",
+      "type": "series",
+      "name": "Inside Job",
+      "poster": "https://image.tmdb.org/t/p/w500/qwJUDMJ4i3KBYjeUFK9Js87iJEa.jpg",
+      "releaseInfo": "2021",
+      "description": "Bizarre tech inventions and hilarious secret-society boardroom workplace comedy.",
+      "background": "https://image.tmdb.org/t/p/original/tiLJNqQuCwIIgK30iavU6x0SFQj.jpg",
+      "imdbRating": "7.7",
+      "rating": 7.7,
+      "ratings": {
+        "imdb": 7.7,
+        "metacritic": 67,
+        "metacriticuser": 7.6,
+        "trakt": 78,
+        "tmdb": 81,
+        "mdblist": 75
+      }
+    },
+    {
+      "id": "tt11948642",
+      "type": "series",
+      "name": "Mulligan",
+      "poster": "https://image.tmdb.org/t/p/w500/t4jMaK7u5S4p5sEW76GmBNQfE90.jpg",
+      "releaseInfo": "2023",
+      "description": "Quirky survivors rebuilding society after comic alien invasion wreckage.",
+      "background": "https://image.tmdb.org/t/p/original/zC9f51fXB2v5WMScK27q6mOqNWh.jpg",
+      "imdbRating": "5.0",
+      "rating": 5.0,
+      "ratings": {
+        "imdb": 5.0,
+        "metacritic": 49,
+        "metacriticuser": 2.9,
+        "trakt": 57,
+        "tomatoes": 43,
+        "popcorn": 49,
+        "tmdb": 54,
+        "mdblist": 43
+      }
+    },
+    {
+      "id": "tt5363918",
+      "type": "series",
+      "name": "Disenchantment",
+      "poster": "https://image.tmdb.org/t/p/w500/1WynayCqKRzrl4cFZR8NOfiDwd6.jpg",
+      "releaseInfo": "2018",
+      "description": "Rebellious fantasy princess dodging royal duties alongside mischievous demon friend.",
+      "background": "https://image.tmdb.org/t/p/original/hHEqDPbO6z4Xje5tOf3Wm1mdMtI.jpg",
+      "imdbRating": "7.2",
+      "rating": 7.2,
+      "ratings": {
+        "imdb": 7.2,
+        "metacritic": 56,
+        "metacriticuser": 6.8,
+        "trakt": 72,
+        "tomatoes": 67,
+        "popcorn": 80,
+        "tmdb": 73,
+        "mdblist": 70
+      }
+    },
+    {
+      "id": "tt15614372",
+      "type": "series",
+      "name": "Tear Along the Dotted Line",
+      "poster": "https://image.tmdb.org/t/p/w500/jD8abZSQ9zMOsqr1M7zButnzCuz.jpg",
+      "releaseInfo": "2021",
+      "description": "Witty animated comic reflections on friendship, growing up, and life.",
+      "background": "https://image.tmdb.org/t/p/original/myb7MZ8L1YxX2MFSHuxann6pVxk.jpg",
+      "imdbRating": "8.5",
+      "rating": 8.5,
+      "ratings": {
+        "imdb": 8.5,
+        "trakt": 85,
+        "tomatoes": 100,
+        "popcorn": 97,
+        "tmdb": 84,
+        "letterboxd": 8.8,
+        "mdblist": 90
       }
     }
   ]
